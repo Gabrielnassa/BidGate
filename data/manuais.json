@@ -1,0 +1,16 @@
+{
+  "_leia": "Lotes fixados à mão (aparecem em todos os aparelhos). Copie o modelo abaixo para dentro de 'lotes'. fonte: copart | sodre | freitas. veiculo: um 'id' de config/watchlist.json. data no formato AAAA-MM-DD; depois dessa data o lote vai para o Histórico.",
+  "_modelo": {
+    "url": "https://www.copart.com.br/lot/0000000",
+    "descricao": "Chevrolet Opala Comodoro 4.1, 1990",
+    "fonte": "copart",
+    "veiculo": "chevrolet-opala",
+    "ano": 1990,
+    "valor": 15000,
+    "data": "2026-12-20",
+    "hora": "10:00",
+    "imagem": "",
+    "condicao": "Financeira · sem sinistro"
+  },
+  "lotes": []
+}

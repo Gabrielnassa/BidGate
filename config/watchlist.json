@@ -1,0 +1,154 @@
+{
+  "_leia": "Lista de veículos acompanhados. 'buscas' são os termos enviados ao leiloeiro; 'padrao' é uma expressão regular aplicada à descrição do lote (em MAIÚSCULAS, sem acentos e sem pontuação). Lotes que não casam com 'padrao' ou ficam fora de anoMin/anoMax são descartados. 'sugestao': true marca itens extras que você pode apagar.",
+
+  "leiloeiros": {
+    "freitas": {
+      "nome": "Freitas Leiloeiro",
+      "site": "https://www.freitasleiloeiro.com.br",
+      "busca": "https://www.freitasleiloeiro.com.br/Leiloes/Pesquisar?query={q}&categoria=1",
+      "coleta": true
+    },
+    "copart": {
+      "nome": "Copart",
+      "site": "https://www.copart.com.br",
+      "busca": "https://www.copart.com.br/search/{slug}/",
+      "coleta": false
+    },
+    "sodre": {
+      "nome": "Sodré Santoro",
+      "site": "https://www.sodresantoro.com.br",
+      "busca": "https://www.sodresantoro.com.br/veiculos/lotes?search={q}&sort=auction_date_init_asc",
+      "coleta": false
+    }
+  },
+
+  "veiculos": [
+    {
+      "id": "civic-ej1",
+      "nome": "Honda Civic Coupé (EJ1)",
+      "marca": "Honda",
+      "tipo": "carro",
+      "geracao": "EJ1 · 1992–1996",
+      "busca": "civic",
+      "buscas": ["civic"],
+      "padrao": "CIVIC",
+      "anoMin": 1991,
+      "anoMax": 1996
+    },
+    {
+      "id": "bmw-s1000",
+      "nome": "BMW S 1000 RR / R / XR",
+      "marca": "BMW",
+      "tipo": "moto",
+      "geracao": "todas",
+      "busca": "s1000",
+      "buscas": ["s1000", "s 1000"],
+      "padrao": "S ?1000"
+    },
+    {
+      "id": "honda-cbr600",
+      "nome": "Honda CBR 600",
+      "marca": "Honda",
+      "tipo": "moto",
+      "geracao": "F / RR",
+      "busca": "cbr 600",
+      "buscas": ["cbr 600", "cbr600"],
+      "padrao": "CBR ?600"
+    },
+    {
+      "id": "ford-ranger-splash",
+      "nome": "Ford Ranger Splash",
+      "marca": "Ford",
+      "tipo": "carro",
+      "geracao": "1994–1998",
+      "busca": "ranger",
+      "buscas": ["ranger"],
+      "padrao": "RANGER",
+      "anoMin": 1993,
+      "anoMax": 1998
+    },
+    {
+      "id": "chevrolet-opala",
+      "nome": "Chevrolet Opala",
+      "marca": "Chevrolet",
+      "tipo": "carro",
+      "geracao": "1969–1992",
+      "busca": "opala",
+      "buscas": ["opala"],
+      "padrao": "OPALA"
+    },
+    {
+      "id": "audi-a3-8l",
+      "nome": "Audi A3 (8L)",
+      "marca": "Audi",
+      "tipo": "carro",
+      "geracao": "8L · 1999–2006",
+      "busca": "audi a3",
+      "buscas": ["audi", "a3"],
+      "padrao": "AUDI.*\\bA3\\b|\\bA3\\b.*AUDI|^I? ?AUDI A3",
+      "anoMin": 1998,
+      "anoMax": 2006
+    },
+
+    {
+      "id": "chevrolet-caravan",
+      "nome": "Chevrolet Caravan",
+      "marca": "Chevrolet",
+      "tipo": "carro",
+      "geracao": "1975–1992",
+      "busca": "caravan",
+      "buscas": ["caravan"],
+      "padrao": "CARAVAN",
+      "anoMax": 1992,
+      "sugestao": true
+    },
+    {
+      "id": "vw-gol-gti",
+      "nome": "VW Gol GTi / GTS",
+      "marca": "Volkswagen",
+      "tipo": "carro",
+      "geracao": "quadrado e bola",
+      "busca": "gol gti",
+      "buscas": ["gol gti", "gol gts"],
+      "padrao": "GOL GT[IS]",
+      "anoMax": 1999,
+      "sugestao": true
+    },
+    {
+      "id": "ford-escort-xr3",
+      "nome": "Ford Escort XR3",
+      "marca": "Ford",
+      "tipo": "carro",
+      "geracao": "1983–1996",
+      "busca": "xr3",
+      "buscas": ["xr3", "escort"],
+      "padrao": "XR ?3",
+      "anoMax": 1997,
+      "sugestao": true
+    },
+    {
+      "id": "bmw-serie3-e36-e46",
+      "nome": "BMW Série 3 (E36 / E46)",
+      "marca": "BMW",
+      "tipo": "carro",
+      "geracao": "1992–2006",
+      "busca": "bmw 325",
+      "buscas": ["bmw"],
+      "padrao": "BMW.*\\b3[1-3][0-9] ?(I|CI|TI|IA)?\\b|\\bM3\\b",
+      "anoMin": 1992,
+      "anoMax": 2006,
+      "sugestao": true
+    },
+    {
+      "id": "yamaha-r1-r6",
+      "nome": "Yamaha YZF R1 / R6",
+      "marca": "Yamaha",
+      "tipo": "moto",
+      "geracao": "todas",
+      "busca": "yzf r1",
+      "buscas": ["yzf", "r1", "r6"],
+      "padrao": "YZF ?R ?[16]\\b|YAMAHA.*\\bR ?[16]\\b",
+      "sugestao": true
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+ "atualizadoEm": "2026-12-10T22:43:19.488Z",
+ "fontes": {
+  "freitas": {
+   "coleta": true,
+   "ok": true,
+   "analisados": 35,
+   "erros": []
+  },
+  "copart": {
+   "coleta": false
+  },
+  "sodre": {
+   "coleta": false
+  }
+ },
+ "entraram24h": 18,
+ "sairam24h": 0,
+ "lotes": [
+  {
+   "id": "freitas-8224-17",
+   "fonte": "freitas",
+   "leilaoId": "8224",
+   "lote": "017",
+   "descricao": "HONDA/CIVIC LXR, 14/15, PLACA: F__-___3, GASOL/ALC, CINZA",
+   "ano": 2015,
+   "valor": 30000,
+   "valorTexto": "R$ 30.000,00",
+   "valorRotulo": "Maior lance",
+   "condicao": "SEGURADORA · SINISTRO/MÉDIA MONTA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-11",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8224&loteNumero=17",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8224/FOTOS/017/LT017_01.JPG",
+   "veiculo": "civic-ej1",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 30000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8224-207",
+   "fonte": "freitas",
+   "leilaoId": "8224",
+   "lote": "207",
+   "descricao": "HONDA/CIVIC EXS, 06/07, PLACA: D__-___3, GASOLINA, PRETA",
+   "ano": 2007,
+   "valor": 18000,
+   "valorTexto": "R$ 18.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "FINANCEIRA · SINISTRO",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-11",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8224&loteNumero=207",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8224/FOTOS/207/LT207_01.JPG",
+   "veiculo": "civic-ej1",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 18000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8224-304",
+   "fonte": "freitas",
+   "leilaoId": "8224",
+   "lote": "304",
+   "descricao": "HONDA/CIVIC LXS FLEX, 08/08, PLACA: H__-___7, GASOL/ALC, PRETA",
+   "ano": 2008,
+   "valor": 17000,
+   "valorTexto": "R$ 17.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-11",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8224&loteNumero=304",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8224/FOTOS/304/LT304_01.JPG",
+   "veiculo": "civic-ej1",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 17000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8216-18",
+   "fonte": "freitas",
+   "leilaoId": "8216",
+   "lote": "018",
+   "descricao": "HONDA/CIVIC LXS, 06/07, PLACA: D__-___0, GASOLINA, VERDE",
+   "ano": 2007,
+   "valor": 15000,
+   "valorTexto": "R$ 15.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "FINANCEIRA · SINISTRO",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-12",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8216&loteNumero=18",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/018/LT018_01.JPG",
+   "veiculo": "civic-ej1",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 15000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8216-31",
+   "fonte": "freitas",
+   "leilaoId": "8216",
+   "lote": "031",
+   "descricao": "HONDA/CIVIC LXS FLEX, 08/08, PLACA: N__-___0, GASOL/ALC, CINZA",
+   "ano": 2008,
+   "valor": 21500,
+   "valorTexto": "R$ 21.500,00",
+   "valorRotulo": "Maior lance",
+   "condicao": "FINANCEIRA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-12",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8216&loteNumero=31",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/031/LT031_01.JPG",
+   "veiculo": "civic-ej1",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 21500
+    }
+   ]
+  },
+  {
+   "id": "freitas-8216-45",
+   "fonte": "freitas",
+   "leilaoId": "8216",
+   "lote": "045",
+   "descricao": "HONDA/CIVIC LXL FLEX, 10/10, PLACA: E__-___0, GASOL/ALC, PRETA",
+   "ano": 2010,
+   "valor": 17000,
+   "valorTexto": "R$ 17.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "SEGURADORA · SINISTRO/MÉDIA MONTA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-12",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8216&loteNumero=45",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/045/LT045_01.JPG",
+   "veiculo": "civic-ej1",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 17000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8216-169",
+   "fonte": "freitas",
+   "leilaoId": "8216",
+   "lote": "169",
+   "descricao": "HONDA/CIVIC LXS, 13/14, PLACA: F__-___3, GASOL/ALC, PRETA",
+   "ano": 2014,
+   "valor": 33000,
+   "valorTexto": "R$ 33.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "FINANCEIRA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-12",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8216&loteNumero=169",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/169/LT169_01.JPG",
+   "veiculo": "civic-ej1",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 33000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8216-241",
+   "fonte": "freitas",
+   "leilaoId": "8216",
+   "lote": "241",
+   "descricao": "HONDA/CIVIC LXS FLEX, 08/08, PLACA: K__-___8, GASOL/ALC, PRATA",
+   "ano": 2008,
+   "valor": 18000,
+   "valorTexto": "R$ 18.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "FINANCEIRA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-12",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8216&loteNumero=241",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/241/LT241_01.JPG",
+   "veiculo": "civic-ej1",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 18000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8216-275",
+   "fonte": "freitas",
+   "leilaoId": "8216",
+   "lote": "275",
+   "descricao": "HONDA/CIVIC LXS FLEX, 08/08, PLACA: A__-___7, GASOL/ALC, PRETA",
+   "ano": 2008,
+   "valor": 18000,
+   "valorTexto": "R$ 18.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "FINANCEIRA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-12",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8216&loteNumero=275",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/275/LT275_01.JPG",
+   "veiculo": "civic-ej1",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 18000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8216-302",
+   "fonte": "freitas",
+   "leilaoId": "8216",
+   "lote": "302",
+   "descricao": "HONDA/CIVIC EXS, 12/13, PLACA: E__-___6, GASOL/ALC, BRANCA",
+   "ano": 2013,
+   "valor": 31000,
+   "valorTexto": "R$ 31.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "FINANCEIRA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-12",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8216&loteNumero=302",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/302/LT302_01.JPG",
+   "veiculo": "civic-ej1",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 31000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8216-40",
+   "fonte": "freitas",
+   "leilaoId": "8216",
+   "lote": "040",
+   "descricao": "I/FORD RANGER XLSCD2D4A, 25/26, PLACA: U__-___0, DIESEL, AZUL",
+   "ano": 2026,
+   "valor": 62000,
+   "valorTexto": "R$ 62.000,00",
+   "valorRotulo": "Maior lance",
+   "condicao": "SEGURADORA · SINISTRO/MÉDIA MONTA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-12",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8216&loteNumero=40",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/040/LT040_01.JPG",
+   "veiculo": "ford-ranger-splash",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 62000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8216-220",
+   "fonte": "freitas",
+   "leilaoId": "8216",
+   "lote": "220",
+   "descricao": "I/FORD RANGER XLT CD4 32, 12/13, PLACA: F__-___7, DIESEL, PRATA",
+   "ano": 2013,
+   "valor": 38000,
+   "valorTexto": "R$ 38.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "FINANCEIRA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-12",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8216&loteNumero=220",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/220/LT220_01.JPG",
+   "veiculo": "ford-ranger-splash",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 38000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8229-65",
+   "fonte": "freitas",
+   "leilaoId": "8229",
+   "lote": "065",
+   "descricao": "I/FORD RANGER XLS CS2 25, 13/13, PLACA: O__-___8, GASOL/ALC, PRATA",
+   "ano": 2013,
+   "valor": 38000,
+   "valorTexto": "R$ 38.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "FINANCEIRA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-16",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8229&loteNumero=65",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8229/FOTOS/065/LT065_01.JPG",
+   "veiculo": "ford-ranger-splash",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 38000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8224-315",
+   "fonte": "freitas",
+   "leilaoId": "8224",
+   "lote": "315",
+   "descricao": "I/AUDI A3 SPB 122CV, 15/15, PLACA: F__-___2, GASOLINA, BRANCA",
+   "ano": 2015,
+   "valor": 24000,
+   "valorTexto": "R$ 24.000,00",
+   "valorRotulo": "Maior lance",
+   "condicao": "SEGURADORA · SINISTRO/MÉDIA MONTA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-11",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8224&loteNumero=315",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8224/FOTOS/315/LT315_01.JPG",
+   "veiculo": "audi-a3-8l",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 24000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8216-5",
+   "fonte": "freitas",
+   "leilaoId": "8216",
+   "lote": "005",
+   "descricao": "I/AUDI A3 SPB 1.4TFSI, 13/14, PLACA: O__-___0, GASOLINA, BRANCA",
+   "ano": 2014,
+   "valor": 33000,
+   "valorTexto": "R$ 33.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "FINANCEIRA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-12",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8216&loteNumero=5",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/005/LT005_01.JPG",
+   "veiculo": "audi-a3-8l",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 33000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8224-57",
+   "fonte": "freitas",
+   "leilaoId": "8224",
+   "lote": "057",
+   "descricao": "I/BMW 328I 3A51, 12/13, PLACA: B__-___3, GASOLINA, BRANCA",
+   "ano": 2013,
+   "valor": 40000,
+   "valorTexto": "R$ 40.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "SEGURADORA · SINISTRO/PEQUENA MONTA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-11",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8224&loteNumero=57",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8224/FOTOS/057/LT057_01.JPG",
+   "veiculo": "bmw-serie3-e36-e46",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 40000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8224-58",
+   "fonte": "freitas",
+   "leilaoId": "8224",
+   "lote": "058",
+   "descricao": "I/BMW 328I 3A51, 12/13, PLACA: F__-___6, GASOLINA, PRETA",
+   "ano": 2013,
+   "valor": 36500,
+   "valorTexto": "R$ 36.500,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "SEGURADORA · SINISTRO/PEQUENA MONTA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-11",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8224&loteNumero=58",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8224/FOTOS/058/LT058_01.JPG",
+   "veiculo": "bmw-serie3-e36-e46",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 36500
+    }
+   ]
+  },
+  {
+   "id": "freitas-8216-77",
+   "fonte": "freitas",
+   "leilaoId": "8216",
+   "lote": "077",
+   "descricao": "I/BMW 320I 3B11, 13/14, PLACA: A__-___1, GASOLINA, BRANCA",
+   "ano": 2014,
+   "valor": 34000,
+   "valorTexto": "R$ 34.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "FINANCEIRA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-12",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8216&loteNumero=77",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/077/LT077_01.JPG",
+   "veiculo": "bmw-serie3-e36-e46",
+   "exato": false,
+   "primeiraVez": "2026-12-10T22:43:19.488Z",
+   "atualizadoEm": "2026-12-10T22:43:19.488Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T22:43:19.488Z",
+     "valor": 34000
+    }
+   ]
+  }
+ ]
+}
