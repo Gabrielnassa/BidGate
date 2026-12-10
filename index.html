@@ -174,13 +174,16 @@
 
   <template id="tpl-card">
     <article class="card">
-      <a class="card-foto" target="_blank" rel="noopener">
+      <div class="card-foto">
         <img loading="lazy" referrerpolicy="no-referrer" alt="">
         <span class="selo selo-fonte"></span>
         <span class="selo selo-estado"></span>
-      </a>
+        <button class="foto-seta ant" type="button" aria-label="Foto anterior">‹</button>
+        <button class="foto-seta prox" type="button" aria-label="Próxima foto">›</button>
+        <span class="foto-cont"></span>
+      </div>
       <div class="card-corpo">
-        <h3 class="card-titulo"></h3>
+        <h3 class="card-titulo"><a class="card-link" target="_blank" rel="noopener"></a></h3>
         <p class="card-desc"></p>
         <p class="card-cond"></p>
         <div class="card-valor"><strong></strong><span></span></div>
@@ -195,6 +198,20 @@
       </div>
     </article>
   </template>
+
+  <div class="galeria" id="galeria" hidden role="dialog" aria-modal="true" aria-label="Fotos">
+    <div class="gal-topo">
+      <div class="gal-titulo"><b id="gal-titulo"></b><span id="gal-cont"></span></div>
+      <a class="botao" id="gal-link" target="_blank" rel="noopener">Ver anúncio ↗</a>
+      <button class="gal-fechar" id="gal-fechar" type="button" aria-label="Fechar">✕</button>
+    </div>
+    <div class="gal-palco">
+      <button class="gal-seta ant" id="gal-ant" type="button" aria-label="Foto anterior">‹</button>
+      <img id="gal-img" referrerpolicy="no-referrer" alt="">
+      <button class="gal-seta prox" id="gal-prox" type="button" aria-label="Próxima foto">›</button>
+    </div>
+    <div class="gal-mini" id="gal-mini"></div>
+  </div>
 
   <script src="assets/app.js"></script>
 </body>

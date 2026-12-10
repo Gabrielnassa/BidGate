@@ -302,6 +302,94 @@
     $('#f-texto').value = f.texto;
   }
 
+  // ---------------------------------------------------------------- fotos
+
+  const fotosDe = (l) => (l.imagens?.length ? l.imagens : l.imagem ? [l.imagem] : []);
+  // Mobiauto entrega a mesma foto em vários tamanhos; na galeria usa a maior.
+  const fotoGrande = (u) => u.replace(/,w_\d+$/, ',w_1280');
+
+  function montarCarrossel(foto, fotos, titulo, url) {
+    const img = $('img', foto);
+    const cont = $('.foto-cont', foto);
+    if (!fotos.length) {
+      img.remove();
+      foto.classList.add('sem-foto');
+      $$('.foto-seta', foto).forEach((b) => b.remove());
+      return;
+    }
+    let i = 0;
+    img.alt = titulo;
+    img.addEventListener('load', () => { img.classList.add('carregou'); foto.classList.remove('sem-foto'); });
+    img.addEventListener('error', () => { img.classList.add('falhou'); foto.classList.add('sem-foto'); });
+    const mostrar = (n) => {
+      i = (n + fotos.length) % fotos.length;
+      img.classList.remove('carregou', 'falhou');
+      img.src = fotos[i];
+      cont.textContent = fotos.length > 1 ? `${i + 1}/${fotos.length}` : '';
+      if (fotos.length > 1) new Image().src = fotos[(i + 1) % fotos.length];
+    };
+    mostrar(0);
+    if (fotos.length < 2) $$('.foto-seta', foto).forEach((b) => b.remove());
+    $('.foto-seta.ant', foto)?.addEventListener('click', (e) => { e.stopPropagation(); mostrar(i - 1); });
+    $('.foto-seta.prox', foto)?.addEventListener('click', (e) => { e.stopPropagation(); mostrar(i + 1); });
+    deslizar(foto, (dir) => mostrar(i + dir));
+    img.addEventListener('click', () => abrirGaleria(fotos, i, titulo, url));
+  }
+
+  // Arrastar o dedo para o lado troca a foto.
+  function deslizar(el, aoMudar) {
+    let x0 = null; let y0 = null;
+    el.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    el.addEventListener('touchend', (e) => {
+      if (x0 == null) return;
+      const dx = e.changedTouches[0].clientX - x0;
+      const dy = e.changedTouches[0].clientY - y0;
+      x0 = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) aoMudar(dx < 0 ? 1 : -1);
+    }, { passive: true });
+  }
+
+  const gal = { fotos: [], i: 0 };
+  function abrirGaleria(fotos, i, titulo, url) {
+    gal.fotos = fotos; gal.i = i;
+    $('#gal-titulo').textContent = titulo;
+    const link = $('#gal-link');
+    link.href = url || '#';
+    link.hidden = !url;
+    $('#gal-mini').innerHTML = fotos.map((f, n) =>
+      `<button type="button" data-n="${n}" aria-label="Foto ${n + 1}"><img loading="lazy" referrerpolicy="no-referrer" src="${esc(f)}" alt=""></button>`).join('');
+    $('#galeria').hidden = false;
+    document.body.classList.add('travado');
+    mostrarGaleria(i);
+  }
+  function mostrarGaleria(n) {
+    const total = gal.fotos.length;
+    gal.i = (n + total) % total;
+    $('#gal-img').src = fotoGrande(gal.fotos[gal.i]);
+    $('#gal-cont').textContent = `${gal.i + 1} de ${total}`;
+    $$('#gal-mini button').forEach((b, k) => b.classList.toggle('atual', k === gal.i));
+    $(`#gal-mini button[data-n="${gal.i}"]`)?.scrollIntoView({ block: 'nearest', inline: 'center' });
+    if (total > 1) new Image().src = fotoGrande(gal.fotos[(gal.i + 1) % total]);
+    $('#gal-ant').hidden = $('#gal-prox').hidden = total < 2;
+  }
+  function fecharGaleria() {
+    $('#galeria').hidden = true;
+    $('#gal-img').removeAttribute('src');
+    document.body.classList.remove('travado');
+  }
+  $('#gal-ant').addEventListener('click', () => mostrarGaleria(gal.i - 1));
+  $('#gal-prox').addEventListener('click', () => mostrarGaleria(gal.i + 1));
+  $('#gal-fechar').addEventListener('click', fecharGaleria);
+  $('#gal-mini').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) mostrarGaleria(+b.dataset.n); });
+  $('#galeria').addEventListener('click', (e) => { if (e.target.id === 'galeria' || e.target.classList.contains('gal-palco')) fecharGaleria(); });
+  deslizar($('.gal-palco'), (dir) => mostrarGaleria(gal.i + dir));
+  document.addEventListener('keydown', (e) => {
+    if ($('#galeria').hidden) return;
+    if (e.key === 'Escape') fecharGaleria();
+    if (e.key === 'ArrowLeft') mostrarGaleria(gal.i - 1);
+    if (e.key === 'ArrowRight') mostrarGaleria(gal.i + 1);
+  });
+
   // ---------------------------------------------------------------- cards
 
   function criarCard(l, { historico = false } = {}) {
@@ -325,17 +413,7 @@
     }
 
     const foto = $('.card-foto', no);
-    foto.href = l.url;
-    const img = $('img', foto);
-    if (l.imagem) {
-      img.src = l.imagem;
-      img.alt = titulo;
-      img.addEventListener('load', () => img.classList.add('carregou'));
-      img.addEventListener('error', () => { img.classList.add('falhou'); foto.classList.add('sem-foto'); });
-    } else {
-      img.remove();
-      foto.classList.add('sem-foto');
-    }
+    montarCarrossel(foto, fotosDe(l), titulo, l.url);
 
     const sf = $('.selo-fonte', foto);
     sf.textContent = anuncio && l.uf ? `${l.uf}` : (NOMES_FONTE[l.fonte] || l.fonte);
@@ -349,7 +427,9 @@
     else if (destaque) { se.textContent = v.destaqueNome || 'Destaque'; se.classList.add('novo'); }
     else if (!historico && l._novo) { se.textContent = 'Novo'; se.classList.add('novo'); }
 
-    $('.card-titulo', no).textContent = titulo;
+    const link = $('.card-link', no);
+    link.textContent = titulo;
+    link.href = l.url;
     $('.card-desc', no).textContent = linhaDesc;
     $('.card-cond', no).textContent = linhaCond;
 
@@ -438,10 +518,19 @@
       const faixa = v.anoMin || v.anoMax ? `${v.anoMin || '…'}–${v.anoMax || 'hoje'}` : 'qualquer ano';
       const links = linksModelo(v, modo).map(([k, url]) =>
         `<a class="botao" target="_blank" rel="noopener" href="${esc(url)}"><i class="ponto" style="background:${COR_FONTE[k] || '#fff'}"></i>${esc(NOME_CURTO[k] || NOMES_FONTE[k] || k)} ↗</a>`).join('');
+      const comFoto = d.ativos
+        .filter((l) => l.veiculo === v.id && fotosDe(l).length)
+        .sort((a, b) => (b.exato !== false) - (a.exato !== false) || fotosDe(b).length - fotosDe(a).length)
+        .slice(0, 4);
+      const fotosHtml = comFoto.length
+        ? `<div class="veiculo-fotos n${comFoto.length}">${comFoto.map((l) =>
+            `<button type="button" data-galeria="${esc(l.id)}" title="${esc(l.titulo || l.descricao)} · ${fotosDe(l).length} fotos"><img loading="lazy" referrerpolicy="no-referrer" src="${esc(fotosDe(l)[0])}" alt=""><span>${fotosDe(l).length}</span></button>`).join('')}</div>`
+        : '';
       const num = exatos
         ? `<b>${exatos}</b>${exatos === 1 ? um : varios}`
         : parec ? `<b>0</b>+${parec} fora do ano` : '<b>0</b>nenhum agora';
       return `<article class="veiculo">
+        ${fotosHtml}
         <div class="veiculo-topo">
           <span class="veiculo-ico">${v.tipo === 'moto' ? ICONE_MOTO : ICONE_CARRO}</span>
           <div>
@@ -456,6 +545,11 @@
   }
 
   function ligarModelos(cont) {
+    $$('[data-galeria]', cont).forEach((b) => b.addEventListener('click', () => {
+      const l = Object.values(estado.dados).flatMap((d) => d.ativos).find((x) => x.id === b.dataset.galeria);
+      if (l) abrirGaleria(fotosDe(l), 0, l.titulo || quebrarDescricao(l.descricao).titulo, l.url);
+    }));
+    $$('.veiculo-fotos img', cont).forEach((im) => im.addEventListener('error', () => im.closest('button').remove()));
     $$('[data-ver]', cont).forEach((a) => a.addEventListener('click', (ev) => {
       const modo = a.dataset.modo;
       const f = filtrosPorModo[modo];

@@ -115,7 +115,21 @@ async function buscarFreitas(termo) {
   return todos;
 }
 
+// Todas as fotos de um lote (a página do lote carrega essa lista à parte).
+async function fotosFreitas(lote) {
+  const qs = new URLSearchParams({ leilaoId: lote.leilaoId, loteNumero: String(parseInt(lote.lote, 10) || lote.lote) });
+  const r = await fetch(`${FREITAS}/Leiloes/ListarFotosLote?${qs}`, {
+    headers: { 'User-Agent': UA, 'X-Requested-With': 'XMLHttpRequest', Accept: 'text/html' },
+    signal: AbortSignal.timeout(30000),
+  });
+  if (!r.ok) throw new Error(`HTTP ${r.status} nas fotos`);
+  const html = await r.text();
+  const urls = [...html.matchAll(/src="(https:\/\/[^"]+\/FOTOS\/[^"]+\.(?:jpe?g|png|webp))"/gi)].map((m) => m[1]);
+  return [...new Set(urls)];
+}
+
 const COLETORES = { freitas: buscarFreitas };
+const FOTOS = { freitas: fotosFreitas };
 
 // ---------------------------------------------------------------- casamento
 
@@ -178,7 +192,9 @@ function converterMobiauto(d, links, urlBusca) {
   const marca = t.make?.name || '';
   const modelo = t.model?.name || '';
   if (!marca || !modelo) return null;
-  const foto = [...(d.images || [])].sort((a, b) => a.position - b.position)[0];
+  const imagens = [...(d.images || [])]
+    .sort((a, b) => a.position - b.position)
+    .map((f) => `https://image1.mobiauto.com.br/images/api/images/v1.0/${f.imageId}/transform/fl_progressive,f_webp,q_70,w_600`);
   const loc = d.dealer?.location || {};
   return {
     id: `mobiauto-${d.id}`,
@@ -198,7 +214,8 @@ function converterMobiauto(d, links, urlBusca) {
     loja: d.dealer?.name || '',
     cidade: loc.city || '',
     uf: loc.state || '',
-    imagem: foto ? `https://image1.mobiauto.com.br/images/api/images/v1.0/${foto.imageId}/transform/fl_progressive,f_webp,q_70,w_600` : null,
+    imagem: imagens[0] || null,
+    imagens,
     url: links.get(String(d.id)) || urlBusca,
   };
 }
@@ -276,6 +293,20 @@ async function coletarLeiloes(cfg, veiculos) {
       await dormir(PAUSA_MS);
     }
     fontes[chave] = { coleta: true, ok: erros.length < termos.length, analisados: brutos, erros };
+  }
+
+  const anterior = new Map((await lerJson('data/lotes.json', { lotes: [] })).lotes.map((l) => [l.id, l]));
+  for (const l of encontrados.values()) {
+    const conhecidas = anterior.get(l.id)?.imagens;
+    if (conhecidas?.length) { l.imagens = conhecidas; continue; }
+    if (!FOTOS[l.fonte]) continue;
+    try {
+      l.imagens = await FOTOS[l.fonte](l);
+      await dormir(PAUSA_MS / 2);
+    } catch (e) {
+      console.warn(`[${l.fonte}] fotos de ${l.id}: ${e.message}`);
+    }
+    if (!l.imagens?.length && l.imagem) l.imagens = [l.imagem];
   }
   return { encontrados, fontes };
 }

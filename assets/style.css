@@ -159,7 +159,7 @@ select.campo {
 .card:hover { border-color: var(--borda-forte); transform: translateY(-2px); }
 .card.parecido { opacity: .72; }
 .card.parecido:hover { opacity: 1; }
-.card-foto { position: relative; display: block; aspect-ratio: 4 / 3; background: #0a0c11 center / 46px no-repeat; overflow: hidden; }
+.card-foto { position: relative; display: block; aspect-ratio: 4 / 3; user-select: none; background: #0a0c11 center / 46px no-repeat; overflow: hidden; }
 .card-foto.sem-foto { background-image: url("icone.svg"); }
 .card-foto img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0; transition: opacity .3s; }
 .card-foto img.carregou { opacity: 1; }
@@ -203,12 +203,67 @@ select.campo {
 .vazio p { margin: 4px 0; }
 .vazio .botao { margin-top: 12px; }
 
+.card-foto img { cursor: zoom-in; }
+.foto-seta {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 32px; height: 32px; border-radius: 50%; border: 0; cursor: pointer;
+  background: rgba(5, 6, 8, .72); color: #fff; font-size: 22px; line-height: 30px; padding: 0;
+  opacity: 0; transition: opacity .15s;
+}
+.foto-seta.ant { left: 8px; }
+.foto-seta.prox { right: 8px; }
+.card-foto:hover .foto-seta, .foto-seta:focus-visible { opacity: 1; }
+.foto-seta:hover { background: var(--estoril); }
+.foto-cont {
+  position: absolute; right: 10px; bottom: 10px; font-size: 11px; font-family: var(--mono);
+  background: rgba(5, 6, 8, .72); padding: 2px 7px; border-radius: 99px; color: var(--texto-2);
+}
+.foto-cont:empty { display: none; }
+.card-link { color: inherit; text-decoration: none; }
+.card-link:hover { color: var(--estoril-claro); }
+
+/* ------------------------------------------------------------ galeria */
+body.travado { overflow: hidden; }
+.galeria {
+  position: fixed; inset: 0; z-index: 50; background: rgba(3, 4, 6, .97);
+  display: grid; grid-template-rows: auto minmax(0, 1fr) auto; backdrop-filter: blur(6px);
+}
+.gal-topo { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-bottom: 1px solid var(--borda); }
+.gal-titulo { flex: 1; min-width: 0; display: grid; }
+.gal-titulo b { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gal-titulo span { color: var(--texto-3); font-size: 12px; }
+.gal-fechar { background: none; border: 0; color: var(--texto-2); font-size: 20px; cursor: pointer; padding: 6px 10px; border-radius: 8px; }
+.gal-fechar:hover { background: var(--superficie-2); color: #fff; }
+.gal-palco { position: relative; display: grid; place-items: center; min-height: 0; padding: 12px 64px; }
+.gal-palco img { max-width: 100%; max-height: calc(100vh - 170px); max-height: calc(100dvh - 170px); object-fit: contain; border-radius: 6px; }
+.gal-seta {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--borda-forte); cursor: pointer;
+  background: rgba(13, 16, 22, .85); color: #fff; font-size: 28px; line-height: 42px; padding: 0;
+}
+.gal-seta:hover { background: var(--estoril); border-color: var(--estoril); }
+.gal-seta.ant { left: 12px; }
+.gal-seta.prox { right: 12px; }
+.gal-mini { display: flex; gap: 6px; overflow-x: auto; padding: 10px 18px 16px; justify-content: safe center; }
+.gal-mini button { flex: none; width: 74px; height: 54px; padding: 0; border: 2px solid transparent; border-radius: 6px; overflow: hidden; background: var(--superficie); cursor: pointer; opacity: .55; }
+.gal-mini button.atual { border-color: var(--estoril-claro); opacity: 1; }
+.gal-mini button:hover { opacity: 1; }
+.gal-mini img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
 /* ------------------------------------------------------------ minha lista */
 .lista-veiculos { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
 .veiculo {
   background: var(--superficie); border: 1px solid var(--borda); border-radius: var(--raio);
   padding: 16px; display: grid; gap: 12px;
 }
+.veiculo-fotos { display: grid; gap: 4px; margin: -16px -16px 0; border-radius: var(--raio) var(--raio) 0 0; overflow: hidden; height: 128px; }
+.veiculo-fotos.n2 { grid-template-columns: 1fr 1fr; }
+.veiculo-fotos.n3 { grid-template-columns: 2fr 1fr 1fr; }
+.veiculo-fotos.n4 { grid-template-columns: 2fr 1fr 1fr 1fr; }
+.veiculo-fotos button { position: relative; padding: 0; border: 0; background: #0a0c11; cursor: zoom-in; overflow: hidden; }
+.veiculo-fotos img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .25s; }
+.veiculo-fotos button:hover img { transform: scale(1.05); }
+.veiculo-fotos span { position: absolute; right: 6px; bottom: 6px; font-size: 10px; font-family: var(--mono); background: rgba(5,6,8,.75); color: var(--texto-2); padding: 1px 6px; border-radius: 99px; }
 .veiculo-topo { display: flex; gap: 12px; align-items: flex-start; }
 .veiculo-ico { width: 38px; height: 38px; border-radius: 9px; display: grid; place-items: center; background: var(--estoril-brilho); color: var(--estoril-claro); flex: none; }
 .veiculo-ico svg { width: 20px; height: 20px; }
@@ -263,6 +318,10 @@ select.campo {
   .lista-veiculos.compacta .veiculo { scroll-snap-align: start; }
   .form-fixar { grid-template-columns: 1fr; }
   .form-fixar .largo { grid-column: auto; }
+  .foto-seta { opacity: .85; width: 28px; height: 28px; font-size: 18px; line-height: 26px; }
+  .gal-palco { padding: 8px; }
+  .gal-seta { display: none; }
+  .veiculo-fotos { height: 110px; }
   .menu-celular {
     display: grid; grid-template-columns: repeat(4, 1fr);
     position: fixed; inset: auto 0 0 0; z-index: 10;

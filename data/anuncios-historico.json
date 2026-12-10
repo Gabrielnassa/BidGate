@@ -1,4 +1,69 @@
 {
- "atualizadoEm": "2026-12-10T23:07:31.978Z",
- "lotes": []
+ "atualizadoEm": "2026-12-10T23:25:06.285Z",
+ "lotes": [
+  {
+   "id": "mobiauto-23242300",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 RR RR",
+   "marca": "BMW",
+   "modelo": "S 1000 RR",
+   "versao": "RR",
+   "ano": 2016,
+   "anoFab": 2015,
+   "km": 35000,
+   "valor": 76900,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "WOLF MOTOS",
+   "cidade": "Caxias do Sul",
+   "uf": "RS",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/611479858/transform/fl_progressive,f_webp,q_70,w_600",
+   "url": "https://www.mobiauto.com.br/comprar/motos/rs-caxias-do-sul/bmw/s-1000-rr/2016/rr/detalhes/23242300",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-10T23:07:31.978Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 76900
+    }
+   ],
+   "saiuEm": "2026-12-10T23:25:06.285Z"
+  },
+  {
+   "id": "mobiauto-29091862",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 R R",
+   "marca": "BMW",
+   "modelo": "S 1000 R",
+   "versao": "R",
+   "ano": 2015,
+   "anoFab": 2015,
+   "km": 35000,
+   "valor": 50000,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "CARECA MOTO SPORT",
+   "cidade": "Rio Claro",
+   "uf": "SP",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/651535387/transform/fl_progressive,f_webp,q_70,w_600",
+   "url": "https://www.mobiauto.com.br/comprar/motos/sp-rio-claro/bmw/s-1000-r/2015/r/detalhes/29091862",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-10T23:07:31.978Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 50000
+    }
+   ],
+   "saiuEm": "2026-12-10T23:25:06.285Z"
+  }
+ ]
 }
