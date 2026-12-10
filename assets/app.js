@@ -1,4 +1,4 @@
-/* Estoril — radar de leilões. Site estático: lê data/*.json gerados pelo GitHub Actions. */
+/* Radar de leilões. Site estático: lê data/*.json gerados pelo GitHub Actions. */
 (() => {
   'use strict';
 
@@ -6,9 +6,9 @@
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-  const CHAVE_FAV = 'estoril:favoritos';
-  const CHAVE_FIX = 'estoril:fixados';
-  const CHAVE_FILTROS = 'estoril:filtros';
+  const CHAVE_FAV = 'radar:favoritos';
+  const CHAVE_FIX = 'radar:fixados';
+  const CHAVE_FILTROS = 'radar:filtros';
 
   const NOMES_FONTE = { freitas: 'Freitas', copart: 'Copart', sodre: 'Sodré Santoro' };
   const COR_FONTE = { freitas: 'var(--cor-freitas)', copart: 'var(--cor-copart)', sodre: 'var(--cor-sodre)' };
@@ -149,7 +149,7 @@
 
   // ---------------------------------------------------------------- filtros
 
-  const filtros = { texto: '', fonte: '', tipo: '', veiculo: '', parecidos: false, ordem: 'data', ...ler(CHAVE_FILTROS, {}) };
+  const filtros = { texto: '', fonte: '', tipo: '', veiculo: '', parecidos: true, ordem: 'data', ...ler(CHAVE_FILTROS, {}) };
   filtros.texto = '';
 
   function aplicar(lista, ignorar = '') {
@@ -322,42 +322,62 @@
       }
     }
 
+    const topo = $('#modelos-topo');
+    topo.innerHTML = htmlModelos(estado.cfg.veiculos.filter((v) => !filtros.tipo || v.tipo === filtros.tipo));
+    ligarModelos(topo);
+
     const info = $('#info-24h');
     info.innerHTML = estado.atualizadoEm
       ? `Últimas 24 h: <span class="mais">+${estado.entraram24h} entraram</span> · <span class="menos">−${estado.sairam24h} saíram</span> · atualizado ${esc(haQuanto(estado.atualizadoEm))}`
       : '';
   }
 
-  function renderLista() {
-    const cont = $('#lista-veiculos');
-    const { leiloeiros, veiculos } = estado.cfg;
-    const iconeCarro = '<svg viewBox="0 0 24 24"><path d="M5 17h14M6 17l1.5-5.5A2 2 0 0 1 9.4 10h5.2a2 2 0 0 1 1.9 1.5L18 17M7 17v2M17 17v2M8.5 14h.01M15.5 14h.01"/></svg>';
-    const iconeMoto = '<svg viewBox="0 0 24 24"><circle cx="6" cy="16" r="3"/><circle cx="18" cy="16" r="3"/><path d="M6 16h4l3-6h3l2 6M13 10l-2-3H9M15 7h2"/></svg>';
+  const ICONE_CARRO = '<svg viewBox="0 0 24 24"><path d="M5 17h14M6 17l1.5-5.5A2 2 0 0 1 9.4 10h5.2a2 2 0 0 1 1.9 1.5L18 17M7 17v2M17 17v2M8.5 14h.01M15.5 14h.01"/></svg>';
+  const ICONE_MOTO = '<svg viewBox="0 0 24 24"><circle cx="6" cy="16" r="3"/><circle cx="18" cy="16" r="3"/><path d="M6 16h4l3-6h3l2 6M13 10l-2-3H9M15 7h2"/></svg>';
 
-    cont.innerHTML = veiculos.map((v) => {
+  function htmlModelos(veiculos) {
+    const { leiloeiros } = estado.cfg;
+    return veiculos.map((v) => {
       const exatos = estado.ativos.filter((l) => l.veiculo === v.id && l.exato !== false).length;
       const parec = estado.ativos.filter((l) => l.veiculo === v.id && l.exato === false).length;
       const faixa = v.anoMin || v.anoMax ? `${v.anoMin || '…'}–${v.anoMax || 'hoje'}` : 'qualquer ano';
       const links = Object.entries(leiloeiros).map(([k, info]) =>
         `<a class="botao" target="_blank" rel="noopener" href="${esc(urlBusca(info.busca, v.busca))}"><i class="ponto ${esc(k)}"></i>${esc(k === 'sodre' ? 'Sodré' : NOMES_FONTE[k] || info.nome)} ↗</a>`).join('');
+      const num = exatos
+        ? `<b>${exatos}</b>${exatos === 1 ? 'lote' : 'lotes'}`
+        : parec ? `<b>0</b>+${parec} fora do ano` : '<b>0</b>nenhum agora';
       return `<article class="veiculo">
         <div class="veiculo-topo">
-          <span class="veiculo-ico">${v.tipo === 'moto' ? iconeMoto : iconeCarro}</span>
+          <span class="veiculo-ico">${v.tipo === 'moto' ? ICONE_MOTO : ICONE_CARRO}</span>
           <div>
             <h3>${esc(v.nome)}${v.sugestao ? '<span class="tag">sugestão</span>' : ''}</h3>
             <p class="sub">${esc(v.geracao || '')} · radar: ${esc(faixa)}</p>
           </div>
-          <a class="veiculo-num" href="#lotes" data-ver="${esc(v.id)}" title="Ver lotes"><b>${exatos}</b>${parec ? `+${parec} parecidos` : 'no radar'}</a>
+          <a class="veiculo-num" href="#lotes" data-ver="${esc(v.id)}" title="Ver lotes deste modelo">${num}</a>
         </div>
         <div class="links">${links}</div>
       </article>`;
     }).join('');
+  }
 
-    $$('[data-ver]', cont).forEach((a) => a.addEventListener('click', () => {
-      filtros.veiculo = a.dataset.ver; filtros.fonte = ''; filtros.tipo = '';
+  function ligarModelos(cont) {
+    $$('[data-ver]', cont).forEach((a) => a.addEventListener('click', (ev) => {
+      filtros.veiculo = a.dataset.ver; filtros.fonte = ''; filtros.parecidos = true;
       estado.aba = 'ativos';
       salvarFiltros();
+      if (rotaAtual() === 'lotes') {
+        ev.preventDefault();
+        renderLotes();
+        $('#grade').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     }));
+  }
+
+  function renderLista() {
+    const cont = $('#lista-veiculos');
+    cont.innerHTML = htmlModelos(estado.cfg.veiculos);
+    ligarModelos(cont);
+    const { veiculos } = estado.cfg;
 
     const sel = $('#fixar-veiculo');
     if (!sel.options.length) {

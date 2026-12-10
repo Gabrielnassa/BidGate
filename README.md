@@ -1,6 +1,6 @@
-# Estoril — radar de leilões
+# Radar de leilões
 
-Site pessoal que acompanha carros e motos específicos nos leilões da **Freitas Leiloeiro**, **Copart** e **Sodré Santoro**. Visual escuro em Estoril Blue II e preto, hospedado de graça no GitHub Pages.
+Site pessoal que acompanha carros e motos específicos nos leilões da **Freitas Leiloeiro**, **Copart** e **Sodré Santoro**. Visual escuro em azul Estoril II e preto, hospedado de graça no GitHub Pages.
 
 - **Lotes**: o que o radar encontrou, com foto, lance, data do leilão, condição (financeira, sinistro…) e final da placa. Abas *Ativos* e *Histórico* (lotes que saíram, com o último lance visto).
 - **Minha lista**: os modelos procurados, cada um com botões que abrem a busca pronta na Freitas, na Copart e na Sodré.

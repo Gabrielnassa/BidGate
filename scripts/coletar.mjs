@@ -11,7 +11,7 @@ import path from 'node:path';
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const arq = (p) => path.join(RAIZ, p);
 
-const UA = 'Mozilla/5.0 (compatible; radar-estoril/1.0; uso pessoal)';
+const UA = 'Mozilla/5.0 (compatible; radar-leiloes/1.0; uso pessoal)';
 const PAUSA_MS = 1500;          // intervalo entre requisições, para não sobrecarregar o site
 const MAX_PAGINAS = 5;          // páginas por termo (40 lotes cada)
 const MAX_HISTORICO = 800;

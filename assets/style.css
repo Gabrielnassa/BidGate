@@ -1,4 +1,4 @@
-/* Paleta: Estoril Blue II + preto */
+/* Paleta: azul Estoril II + preto */
 :root {
   --preto: #050608;
   --fundo: #08090c;
@@ -208,7 +208,11 @@ select.campo {
 .veiculo h3 { margin: 0; font-size: 15px; font-weight: 600; }
 .veiculo .sub { margin: 1px 0 0; color: var(--texto-3); font-size: 12px; }
 .veiculo .tag { font-size: 10px; text-transform: uppercase; letter-spacing: .12em; color: var(--texto-3); border: 1px solid var(--borda-forte); border-radius: 4px; padding: 1px 5px; margin-left: 6px; vertical-align: 2px; }
-.veiculo-num { text-decoration: none; margin-left: auto; text-align: right; font-size: 12px; color: var(--texto-3); white-space: nowrap; }
+.secao-titulo { display: flex; align-items: baseline; justify-content: space-between; margin: 26px 0 12px; }
+.secao-titulo h2 { margin: 0; font-size: 17px; font-weight: 600; }
+.secao-titulo a { font-size: 13px; color: var(--texto-3); }
+.lista-veiculos.compacta { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.veiculo-num { text-decoration: none; margin-left: auto; text-align: right; font-size: 11px; line-height: 1.3; color: var(--texto-3); max-width: 78px; flex: none; }
 .veiculo-num:hover { color: var(--estoril-claro); }
 .veiculo-num b { display: block; font-size: 18px; color: var(--texto); font-weight: 600; line-height: 1.2; }
 .links { display: flex; gap: 8px; flex-wrap: wrap; }
