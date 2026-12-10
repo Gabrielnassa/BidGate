@@ -1,29 +1,66 @@
-/* Radar de leilões. Site estático: lê data/*.json gerados pelo GitHub Actions. */
+/* Radar de carros. Site estático: lê data/*.json gerados pelo GitHub Actions.
+   Duas vitrines na mesma tela: Anúncios (lojas e particulares) e Leilões. */
 (() => {
   'use strict';
 
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const semAcento = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
   const CHAVE_FAV = 'radar:favoritos';
   const CHAVE_FIX = 'radar:fixados';
-  const CHAVE_FILTROS = 'radar:filtros';
+  const CHAVE_FILTROS = 'radar:filtros2';
 
-  const NOMES_FONTE = { freitas: 'Freitas', copart: 'Copart', sodre: 'Sodré Santoro' };
-  const COR_FONTE = { freitas: 'var(--cor-freitas)', copart: 'var(--cor-copart)', sodre: 'var(--cor-sodre)' };
+  const NOMES_FONTE = {
+    freitas: 'Freitas', copart: 'Copart', sodre: 'Sodré Santoro',
+    mobiauto: 'Mobiauto', olx: 'OLX', mercadolivre: 'Mercado Livre',
+  };
+  const NOME_CURTO = { sodre: 'Sodré', mercadolivre: 'Mercado Livre' };
+  const COR_FONTE = {
+    freitas: 'var(--cor-freitas)', copart: 'var(--cor-copart)', sodre: 'var(--cor-sodre)',
+    mobiauto: 'var(--cor-mobiauto)', olx: 'var(--cor-olx)', mercadolivre: 'var(--cor-ml)',
+  };
 
   const reais = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+  const numero = new Intl.NumberFormat('pt-BR');
+
+  // Textos e opções que mudam entre as duas vitrines.
+  const MODOS = {
+    anuncios: {
+      titulo: 'Anúncios no Brasil',
+      sub: 'Carros e motos da sua lista à venda em lojas e com particulares. Atualizado a cada 4 horas.',
+      abaAtivos: 'Anunciados',
+      filtro1: 'Estado',
+      todos1: 'Todo o Brasil',
+      aviso: 'A Mobiauto é lida automaticamente. OLX, Webmotors e Mercado Livre bloqueiam leitura automática: os botões de cada modelo abrem a busca pronta no site deles.',
+      secao: 'Anúncios encontrados',
+      unidade: ['anúncio', 'anúncios'],
+      ordens: [['novos', 'Entraram por último'], ['menor', 'Menor preço'], ['maior', 'Maior preço'], ['ano', 'Mais antigos (ano)'], ['km', 'Menos rodados']],
+      vazioHist: 'Quando um anúncio some (vendido ou retirado), ele vem para cá com o último preço visto.',
+    },
+    leiloes: {
+      titulo: 'Leilões',
+      sub: 'Lotes da sua lista na Freitas, Copart e Sodré Santoro. A Freitas é lida automaticamente a cada 4 horas.',
+      abaAtivos: 'Ativos',
+      filtro1: 'Leiloeiro',
+      todos1: 'Todos os leiloeiros',
+      aviso: 'Copart e Sodré Santoro bloqueiam leitura automática: os botões de cada modelo abrem a busca pronta no site deles, e você pode fixar um lote de lá em Minha lista.',
+      secao: 'Lotes encontrados',
+      unidade: ['lote', 'lotes'],
+      ordens: [['data', 'Leilão mais próximo'], ['novos', 'Entraram por último'], ['menor', 'Menor valor'], ['maior', 'Maior valor'], ['ano', 'Mais antigos (ano)']],
+      vazioHist: 'Quando um lote sai do leilão, ele vem para cá com o último lance visto.',
+    },
+  };
 
   const estado = {
-    cfg: { leiloeiros: {}, veiculos: [] },
-    ativos: [],
-    historico: [],
-    atualizadoEm: null,
-    entraram24h: 0,
-    sairam24h: 0,
-    fontes: {},
-    aba: 'ativos',
+    cfg: { leiloeiros: {}, classificados: {}, veiculos: [] },
+    dados: {
+      anuncios: { ativos: [], passados: [], info: {} },
+      leiloes: { ativos: [], passados: [], info: {} },
+    },
+    modo: 'anuncios',
+    aba: { anuncios: 'ativos', leiloes: 'ativos' },
     favs: ler(CHAVE_FAV, {}),
     fixados: ler(CHAVE_FIX, []),
   };
@@ -46,7 +83,7 @@
     }
   }
 
-  // ---------------------------------------------------------------- utilidades de texto
+  // ---------------------------------------------------------------- texto
 
   const SIGLAS_MINUSCULAS = new Set(['GOL', 'UNO', 'KA', 'UP', 'FOX', 'ONIX']);
   function capitalizar(palavra) {
@@ -54,7 +91,7 @@
     return palavra.charAt(0) + palavra.slice(1).toLowerCase();
   }
 
-  // "I/FORD RANGER XLT CD4 32, 12/13, PLACA: F__-___7, DIESEL, PRATA"
+  // Leilão: "I/FORD RANGER XLT CD4 32, 12/13, PLACA: F__-___7, DIESEL, PRATA"
   function quebrarDescricao(desc = '') {
     const partes = desc.split(',').map((p) => p.trim()).filter(Boolean);
     if (partes.length < 2) return { titulo: desc, detalhes: [], placa: '' };
@@ -67,6 +104,14 @@
       detalhes.push(p.split(/\s+/).map((w) => capitalizar(w.toUpperCase())).join(' '));
     }
     return { titulo: modelo, detalhes, placa };
+  }
+
+  // Anúncio: marca + modelo + versão sem repetir o modelo ("Audi A3 A3 1.8" -> "Audi A3 1.8")
+  function tituloAnuncio(a) {
+    const primeira = semAcento((a.modelo || '').split(/\s+/)[0]);
+    const versao = a.versao || '';
+    if (primeira && semAcento(versao).startsWith(primeira)) return `${a.marca} ${versao}`.trim();
+    return `${a.marca} ${a.modelo} ${versao}`.trim();
   }
 
   function dataBR(iso, comAno = false) {
@@ -88,10 +133,14 @@
     return `há ${Math.round(h / 24)} dias`;
   }
   function urlBusca(modelo, termo) {
-    const slug = termo.toLowerCase().trim().replace(/\s+/g, '_');
-    return modelo.replace('{q}', encodeURIComponent(termo)).replace('{slug}', encodeURIComponent(slug));
+    const t = termo.toLowerCase().trim();
+    return modelo
+      .replace('{q}', encodeURIComponent(t))
+      .replace('{slug}', encodeURIComponent(t.replace(/\s+/g, '_')))
+      .replace('{hifen}', encodeURIComponent(t.replace(/\s+/g, '-')));
   }
   const veiculoPorId = (id) => estado.cfg.veiculos.find((v) => v.id === id);
+  const dadosModo = () => estado.dados[estado.modo];
 
   // ---------------------------------------------------------------- dados
 
@@ -118,50 +167,80 @@
     };
   }
 
+  // O primeiro dia de coleta marca tudo como "novo"; só é novo o que entrou depois dele.
+  function marcarNovos(lista) {
+    const vezes = lista.map((l) => Date.parse(l.primeiraVez)).filter(Number.isFinite);
+    const inicio = vezes.length ? Math.min(...vezes) : 0;
+    const limite = Date.now() - 48 * 3600e3;
+    lista.forEach((l) => {
+      const t = Date.parse(l.primeiraVez);
+      l._novo = Number.isFinite(t) && t > inicio + 3600e3 && t > limite;
+    });
+  }
+
   async function carregar() {
-    const [cfg, lotes, hist, manuais] = await Promise.all([
-      json('config/watchlist.json', { leiloeiros: {}, veiculos: [] }),
+    const [cfg, lotes, hist, manuais, anuncios, anunciosHist] = await Promise.all([
+      json('config/watchlist.json', { leiloeiros: {}, classificados: {}, veiculos: [] }),
       json('data/lotes.json', null),
       json('data/historico.json', { lotes: [] }),
       json('data/manuais.json', { lotes: [] }),
+      json('data/anuncios.json', null),
+      json('data/anuncios-historico.json', { lotes: [] }),
     ]);
-    estado.cfg = cfg;
-    estado.semDados = !lotes;
-    const base = lotes || { lotes: [] };
-    estado.atualizadoEm = base.atualizadoEm || null;
-    estado.entraram24h = base.entraram24h || 0;
-    estado.sairam24h = base.sairam24h || 0;
-    estado.fontes = base.fontes || {};
-    estado.coletados = base.lotes;
-    estado.historico = hist.lotes || [];
-    estado.manuais = (manuais.lotes || []).map((m) => prepararFixado(m, 'arquivo'));
-    montarAtivos();
+    estado.cfg = { classificados: {}, ...cfg };
+
+    const L = estado.dados.leiloes;
+    L.info = lotes || { semDados: true };
+    L.coletados = lotes?.lotes || [];
+    L.historico = hist.lotes || [];
+    L.manuais = (manuais.lotes || []).map((m) => prepararFixado(m, 'arquivo'));
+    montarLeiloes();
+
+    const A = estado.dados.anuncios;
+    A.info = anuncios || { semDados: true };
+    A.ativos = (anuncios?.lotes || []).map((a) => ({ ...a, titulo: tituloAnuncio(a) }));
+    A.passados = (anunciosHist.lotes || []).map((a) => ({ ...a, titulo: tituloAnuncio(a) }));
+    marcarNovos(A.ativos);
   }
 
-  function montarAtivos() {
+  function montarLeiloes() {
+    const L = estado.dados.leiloes;
     const hoje = hojeISO();
-    const fixados = [...estado.manuais, ...estado.fixados.map((f) => prepararFixado(f, 'local'))];
-    const fixAtivos = fixados.filter((f) => !f.data || f.data >= hoje);
-    const fixPassados = fixados.filter((f) => f.data && f.data < hoje).map((f) => ({ ...f, saiuEm: f.data }));
-    estado.ativos = [...estado.coletados, ...fixAtivos];
-    estado.passados = [...fixPassados, ...estado.historico];
+    const fixados = [...L.manuais, ...estado.fixados.map((f) => prepararFixado(f, 'local'))];
+    L.ativos = [...L.coletados, ...fixados.filter((f) => !f.data || f.data >= hoje)];
+    L.passados = [...fixados.filter((f) => f.data && f.data < hoje).map((f) => ({ ...f, saiuEm: f.data })), ...L.historico];
+    marcarNovos(L.coletados);
   }
 
   // ---------------------------------------------------------------- filtros
 
-  const filtros = { texto: '', fonte: '', tipo: '', veiculo: '', parecidos: true, ordem: 'data', ...ler(CHAVE_FILTROS, {}) };
-  filtros.texto = '';
+  const padraoFiltros = (modo) => ({ texto: '', grupo: '', tipo: '', veiculo: '', parecidos: true, ordem: MODOS[modo].ordens[0][0] });
+  const salvos = ler(CHAVE_FILTROS, {});
+  const filtrosPorModo = {
+    anuncios: { ...padraoFiltros('anuncios'), ...(salvos.anuncios || {}), texto: '' },
+    leiloes: { ...padraoFiltros('leiloes'), ...(salvos.leiloes || {}), texto: '' },
+  };
+  const F = () => filtrosPorModo[estado.modo];
+
+  function salvarFiltros() {
+    const limpar = ({ texto, ...resto }) => resto;
+    gravar(CHAVE_FILTROS, { anuncios: limpar(filtrosPorModo.anuncios), leiloes: limpar(filtrosPorModo.leiloes) });
+  }
+
+  // "grupo" é o 1º filtro: UF nos anúncios, leiloeiro nos leilões.
+  const grupoDe = (l) => (estado.modo === 'anuncios' ? l.uf || '' : l.fonte);
 
   function aplicar(lista, ignorar = '') {
-    const q = filtros.texto.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    const f = F();
+    const q = semAcento(f.texto);
     return lista.filter((l) => {
-      if (!filtros.parecidos && l.exato === false) return false;
-      if (ignorar !== 'fonte' && filtros.fonte && l.fonte !== filtros.fonte) return false;
-      if (ignorar !== 'veiculo' && filtros.veiculo && l.veiculo !== filtros.veiculo) return false;
-      if (ignorar !== 'tipo' && filtros.tipo && veiculoPorId(l.veiculo)?.tipo !== filtros.tipo) return false;
+      if (!f.parecidos && l.exato === false) return false;
+      if (ignorar !== 'grupo' && f.grupo && grupoDe(l) !== f.grupo) return false;
+      if (ignorar !== 'veiculo' && f.veiculo && l.veiculo !== f.veiculo) return false;
+      if (ignorar !== 'tipo' && f.tipo && veiculoPorId(l.veiculo)?.tipo !== f.tipo) return false;
       if (q) {
-        const alvo = `${l.descricao} ${l.condicao} ${l.lote} ${veiculoPorId(l.veiculo)?.nome || ''} ${NOMES_FONTE[l.fonte]}`
-          .normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+        const alvo = semAcento([l.titulo, l.descricao, l.condicao, l.lote, l.loja, l.cidade, l.uf, l.cambio,
+          veiculoPorId(l.veiculo)?.nome, NOMES_FONTE[l.fonte]].filter(Boolean).join(' '));
         if (!q.split(/\s+/).every((p) => alvo.includes(p))) return false;
       }
       return true;
@@ -169,38 +248,58 @@
   }
 
   function ordenar(lista) {
+    const f = F();
     const v = (l) => (l.valor == null ? NaN : l.valor);
+    const historico = estado.aba[estado.modo] === 'historico';
     const porData = (a, b) => `${a.data || '9999'}${a.hora || ''}`.localeCompare(`${b.data || '9999'}${b.hora || ''}`);
-    const f = {
-      data: estado.aba === 'historico' ? (a, b) => String(b.saiuEm || '').localeCompare(String(a.saiuEm || '')) : porData,
-      novos: (a, b) => String(b.primeiraVez || '').localeCompare(String(a.primeiraVez || '')),
+    const porNovos = (a, b) => String(b.primeiraVez || '').localeCompare(String(a.primeiraVez || '')) || (a.ano || 0) - (b.ano || 0);
+    const fn = {
+      data: historico ? (a, b) => String(b.saiuEm || '').localeCompare(String(a.saiuEm || '')) : porData,
+      novos: historico ? (a, b) => String(b.saiuEm || '').localeCompare(String(a.saiuEm || '')) : porNovos,
       menor: (a, b) => (isNaN(v(a)) ? 1 : isNaN(v(b)) ? -1 : v(a) - v(b)),
       maior: (a, b) => (isNaN(v(a)) ? 1 : isNaN(v(b)) ? -1 : v(b) - v(a)),
       ano: (a, b) => (a.ano || 9999) - (b.ano || 9999),
-    }[filtros.ordem] || porData;
-    return [...lista].sort(f);
+      km: (a, b) => kmValido(a) - kmValido(b),
+    }[f.ordem] || porNovos;
+    return [...lista].sort(fn);
   }
+  // km 0 ou 1 costuma significar "não informado"
+  const kmValido = (l) => (l.km > 10 ? l.km : Infinity);
 
   function preencherSelects() {
-    const base = estado.aba === 'ativos' ? estado.ativos : estado.passados;
+    const f = F();
+    const m = MODOS[estado.modo];
+    const d = dadosModo();
+    const base = estado.aba[estado.modo] === 'ativos' ? d.ativos : d.passados;
 
-    const porFonte = aplicar(base, 'fonte');
-    const sFonte = $('#f-fonte');
-    sFonte.innerHTML = `<option value="">Todos os leiloeiros (${porFonte.length})</option>` +
-      Object.keys(NOMES_FONTE).map((k) => `<option value="${k}">${NOMES_FONTE[k]} (${porFonte.filter((l) => l.fonte === k).length})</option>`).join('');
-    sFonte.value = filtros.fonte;
+    $('#rotulo-grupo').textContent = m.filtro1;
+    const porGrupo = aplicar(base, 'grupo');
+    let grupos;
+    if (estado.modo === 'anuncios') {
+      grupos = [...new Set(porGrupo.map((l) => l.uf).filter(Boolean))].sort().map((uf) => [uf, uf]);
+    } else {
+      grupos = ['freitas', 'copart', 'sodre'].map((k) => [k, NOMES_FONTE[k]]);
+    }
+    if (f.grupo && !grupos.some(([k]) => k === f.grupo)) grupos.push([f.grupo, f.grupo]);
+    const sGrupo = $('#f-grupo');
+    sGrupo.innerHTML = `<option value="">${m.todos1} (${porGrupo.length})</option>` +
+      grupos.map(([k, nome]) => `<option value="${esc(k)}">${esc(nome)} (${porGrupo.filter((l) => grupoDe(l) === k).length})</option>`).join('');
+    sGrupo.value = f.grupo;
 
     const porVeic = aplicar(base, 'veiculo');
     const sVeic = $('#f-veiculo');
-    const veics = estado.cfg.veiculos.filter((v) => !filtros.tipo || v.tipo === filtros.tipo);
+    const veics = estado.cfg.veiculos.filter((v) => !f.tipo || v.tipo === f.tipo);
     sVeic.innerHTML = `<option value="">Todos os veículos (${porVeic.length})</option>` +
       veics.map((v) => `<option value="${esc(v.id)}">${esc(v.nome)} (${porVeic.filter((l) => l.veiculo === v.id).length})</option>`).join('');
-    if (filtros.veiculo && !veics.some((v) => v.id === filtros.veiculo)) filtros.veiculo = '';
-    sVeic.value = filtros.veiculo;
+    if (f.veiculo && !veics.some((v) => v.id === f.veiculo)) f.veiculo = '';
+    sVeic.value = f.veiculo;
 
-    $('#f-tipo').value = filtros.tipo;
-    $('#f-ordem').value = filtros.ordem;
-    $('#f-parecidos').checked = filtros.parecidos;
+    $('#f-ordem').innerHTML = m.ordens.map(([k, nome]) => `<option value="${k}">${nome}</option>`).join('');
+    if (!m.ordens.some(([k]) => k === f.ordem)) f.ordem = m.ordens[0][0];
+    $('#f-ordem').value = f.ordem;
+    $('#f-tipo').value = f.tipo;
+    $('#f-parecidos').checked = f.parecidos;
+    $('#f-texto').value = f.texto;
   }
 
   // ---------------------------------------------------------------- cards
@@ -208,9 +307,22 @@
   function criarCard(l, { historico = false } = {}) {
     const no = $('#tpl-card').content.firstElementChild.cloneNode(true);
     const v = veiculoPorId(l.veiculo);
-    const { titulo, detalhes, placa } = l.fixado ? { titulo: l.descricao, detalhes: [], placa: '' } : quebrarDescricao(l.descricao);
-
+    const anuncio = l.fonte === 'mobiauto';
     if (l.exato === false) no.classList.add('parecido');
+
+    let titulo; let linhaDesc; let linhaCond; let linhaLote;
+    if (anuncio) {
+      titulo = l.titulo || tituloAnuncio(l);
+      linhaDesc = [l.ano, l.km > 10 ? `${numero.format(l.km)} km` : 'Km não informado', l.cambio].filter(Boolean).join(' · ');
+      linhaCond = [l.loja, l.cidade && `${l.cidade}/${l.uf}`].filter(Boolean).join(' · ');
+      linhaLote = l.primeiraVez ? `No radar desde ${dataBR(l.primeiraVez)}` : '';
+    } else {
+      const q = l.fixado ? { titulo: l.descricao, detalhes: [], placa: '' } : quebrarDescricao(l.descricao);
+      titulo = q.titulo;
+      linhaDesc = [l.ano, ...q.detalhes].filter(Boolean).join(' · ') || (v?.nome ?? '');
+      linhaCond = l.condicao || '';
+      linhaLote = [l.lote && `Lote ${l.lote}`, q.placa && `placa final ${q.placa}`].filter(Boolean).join(' · ');
+    }
 
     const foto = $('.card-foto', no);
     foto.href = l.url;
@@ -226,30 +338,32 @@
     }
 
     const sf = $('.selo-fonte', foto);
-    sf.textContent = NOMES_FONTE[l.fonte] || l.fonte;
+    sf.textContent = anuncio && l.uf ? `${l.uf}` : (NOMES_FONTE[l.fonte] || l.fonte);
     sf.style.setProperty('--c', COR_FONTE[l.fonte] || '#fff');
+    sf.title = NOMES_FONTE[l.fonte] || '';
 
     const se = $('.selo-estado', foto);
-    const novo = !historico && l.primeiraVez && Date.now() - Date.parse(l.primeiraVez) < 48 * 3600e3 && !l.fixado;
+    const destaque = v?.destaque && new RegExp(v.destaque, 'i').test(semAcento(l.descricao).toUpperCase());
     if (l.exato === false) { se.textContent = 'Fora do ano'; se.title = `Modelo certo (${v?.nome || ''}), mas o ano está fora da faixa da sua lista`; }
     else if (l.fixado) se.textContent = 'Fixado';
-    else if (novo) { se.textContent = 'Novo'; se.classList.add('novo'); }
+    else if (destaque) { se.textContent = v.destaqueNome || 'Destaque'; se.classList.add('novo'); }
+    else if (!historico && l._novo) { se.textContent = 'Novo'; se.classList.add('novo'); }
 
     $('.card-titulo', no).textContent = titulo;
-    $('.card-desc', no).textContent = [l.ano, ...detalhes].filter(Boolean).join(' · ') || (v?.nome ?? '');
-    $('.card-cond', no).textContent = l.condicao || '';
+    $('.card-desc', no).textContent = linhaDesc;
+    $('.card-cond', no).textContent = linhaCond;
 
     const valor = $('.card-valor', no);
-    $('strong', valor).textContent = l.valor != null ? reais.format(l.valor) : 'Sem lance';
+    $('strong', valor).textContent = l.valor != null ? reais.format(l.valor) : (anuncio ? 'Preço a consultar' : 'Sem lance');
     $('span', valor).textContent = l.valorRotulo || '';
+    if (/super|bom/i.test(l.valorRotulo || '')) $('span', valor).classList.add('bom-preco');
 
-    const partesLote = [];
-    if (l.lote) partesLote.push(`Lote ${l.lote}`);
-    if (placa) partesLote.push(`placa final ${placa}`);
-    $('.card-lote', no).textContent = partesLote.join(' · ') || ' ';
+    $('.card-lote', no).textContent = linhaLote || ' ';
 
     const dataEl = $('.card-data', no);
-    if (historico) {
+    if (anuncio) {
+      dataEl.textContent = historico ? `Saiu ${haQuanto(l.saiuEm)}` : (NOMES_FONTE[l.fonte] || '');
+    } else if (historico) {
       dataEl.innerHTML = l.data ? `Leilão <b>${esc(dataBR(l.data, true))}</b>` : `Saiu ${esc(haQuanto(l.saiuEm))}`;
     } else if (l.data) {
       const hoje = l.data === hojeISO();
@@ -260,15 +374,20 @@
 
     const extra = $('.card-extra', no);
     const hv = l.historicoValor || [];
+    const dif = hv.length > 1 ? hv.at(-1).valor - hv[0].valor : 0;
     if (l.fixado === 'local') {
       const b = document.createElement('button');
       b.className = 'remover'; b.type = 'button'; b.textContent = 'Remover';
       b.addEventListener('click', () => removerFixado(l.url));
       extra.append(b);
-    } else if (hv.length > 1 && hv.at(-1).valor > hv[0].valor) {
-      extra.textContent = `↗ +${reais.format(hv.at(-1).valor - hv[0].valor)}`;
+    } else if (dif < 0) {
+      extra.textContent = `↘ Baixou ${reais.format(-dif)}`;
+      extra.classList.add('baixou');
+      extra.title = 'Quanto o preço caiu desde que entrou no radar';
+    } else if (dif > 0) {
+      extra.textContent = `↗ +${reais.format(dif)}`;
       extra.classList.add('subiu');
-      extra.title = 'Quanto o lance subiu desde que o lote entrou no radar';
+      extra.title = anuncio ? 'Quanto o preço subiu desde que entrou no radar' : 'Quanto o lance subiu desde que o lote entrou no radar';
     } else if (!historico && /aberto/i.test(l.status || '')) {
       extra.textContent = 'Aberto';
       extra.classList.add('aberto');
@@ -289,62 +408,38 @@
     return no;
   }
 
-  // ---------------------------------------------------------------- vistas
-
-  function renderLotes() {
-    const conta = (lista) => lista.filter((l) => filtros.parecidos || l.exato !== false).length;
-    $('#n-ativos').textContent = conta(estado.ativos);
-    $('#n-hist').textContent = conta(estado.passados);
-    $$('.aba').forEach((a) => a.classList.toggle('ativa', a.dataset.aba === estado.aba));
-    preencherSelects();
-
-    const historico = estado.aba === 'historico';
-    const lista = ordenar(aplicar(historico ? estado.passados : estado.ativos));
-    const grade = $('#grade');
-    grade.replaceChildren(...lista.map((l) => criarCard(l, { historico })));
-    $('#contagem').textContent = `${lista.length} ${lista.length === 1 ? 'lote' : 'lotes'}`;
-
-    const vazio = $('#vazio');
-    vazio.hidden = lista.length > 0;
-    if (!lista.length) {
-      const base = historico ? estado.passados : estado.ativos;
-      const parecidos = base.filter((l) => l.exato === false).length;
-      if (estado.semDados) {
-        vazio.innerHTML = '<p><b>Ainda não há dados coletados.</b></p><p>Rode o workflow “Atualizar lotes” na aba Actions do GitHub, ou abra o site pelo link do GitHub Pages (abrir o arquivo direto do computador não carrega os dados).</p>';
-      } else if (historico) {
-        vazio.innerHTML = '<p>Nada no histórico com esses filtros ainda.</p><p>Quando um lote sai do leilão, ele vem para cá com o último lance visto.</p>';
-      } else {
-        vazio.innerHTML = `<p><b>Nenhum lote da sua lista com esses filtros agora.</b></p>
-          <p>Para clássicos isso é normal: o radar continua procurando a cada atualização.</p>
-          ${!filtros.parecidos && parecidos ? `<button class="botao" type="button" id="ver-parecidos">Ver ${parecidos} parecido${parecidos > 1 ? 's' : ''}</button> ` : ''}
-          <a class="botao fantasma" href="#lista">Buscar na Copart e na Sodré</a>`;
-        $('#ver-parecidos')?.addEventListener('click', () => { filtros.parecidos = true; salvarFiltros(); renderLotes(); });
-      }
-    }
-
-    const topo = $('#modelos-topo');
-    topo.innerHTML = htmlModelos(estado.cfg.veiculos.filter((v) => !filtros.tipo || v.tipo === filtros.tipo));
-    ligarModelos(topo);
-
-    const info = $('#info-24h');
-    info.innerHTML = estado.atualizadoEm
-      ? `Últimas 24 h: <span class="mais">+${estado.entraram24h} entraram</span> · <span class="menos">−${estado.sairam24h} saíram</span> · atualizado ${esc(haQuanto(estado.atualizadoEm))}`
-      : '';
-  }
+  // ---------------------------------------------------------------- cartões dos modelos
 
   const ICONE_CARRO = '<svg viewBox="0 0 24 24"><path d="M5 17h14M6 17l1.5-5.5A2 2 0 0 1 9.4 10h5.2a2 2 0 0 1 1.9 1.5L18 17M7 17v2M17 17v2M8.5 14h.01M15.5 14h.01"/></svg>';
   const ICONE_MOTO = '<svg viewBox="0 0 24 24"><circle cx="6" cy="16" r="3"/><circle cx="18" cy="16" r="3"/><path d="M6 16h4l3-6h3l2 6M13 10l-2-3H9M15 7h2"/></svg>';
 
-  function htmlModelos(veiculos) {
-    const { leiloeiros } = estado.cfg;
+  function linksModelo(v, modo) {
+    if (modo === 'anuncios') {
+      const links = [];
+      const cam = (v.mobiauto || [])[0];
+      if (cam) {
+        const [tipo, ...resto] = cam.split('/');
+        links.push(['mobiauto', `https://www.mobiauto.com.br/comprar/${tipo}/brasil/${resto.join('/')}`]);
+      }
+      for (const [k, info] of Object.entries(estado.cfg.classificados || {})) {
+        if (info.busca) links.push([k, urlBusca(info.busca, v.busca)]);
+      }
+      return links;
+    }
+    return Object.entries(estado.cfg.leiloeiros || {}).map(([k, info]) => [k, urlBusca(info.busca, v.busca)]);
+  }
+
+  function htmlModelos(veiculos, modo) {
+    const d = estado.dados[modo];
+    const [um, varios] = MODOS[modo].unidade;
     return veiculos.map((v) => {
-      const exatos = estado.ativos.filter((l) => l.veiculo === v.id && l.exato !== false).length;
-      const parec = estado.ativos.filter((l) => l.veiculo === v.id && l.exato === false).length;
+      const exatos = d.ativos.filter((l) => l.veiculo === v.id && l.exato !== false).length;
+      const parec = d.ativos.filter((l) => l.veiculo === v.id && l.exato === false).length;
       const faixa = v.anoMin || v.anoMax ? `${v.anoMin || '…'}–${v.anoMax || 'hoje'}` : 'qualquer ano';
-      const links = Object.entries(leiloeiros).map(([k, info]) =>
-        `<a class="botao" target="_blank" rel="noopener" href="${esc(urlBusca(info.busca, v.busca))}"><i class="ponto ${esc(k)}"></i>${esc(k === 'sodre' ? 'Sodré' : NOMES_FONTE[k] || info.nome)} ↗</a>`).join('');
+      const links = linksModelo(v, modo).map(([k, url]) =>
+        `<a class="botao" target="_blank" rel="noopener" href="${esc(url)}"><i class="ponto" style="background:${COR_FONTE[k] || '#fff'}"></i>${esc(NOME_CURTO[k] || NOMES_FONTE[k] || k)} ↗</a>`).join('');
       const num = exatos
-        ? `<b>${exatos}</b>${exatos === 1 ? 'lote' : 'lotes'}`
+        ? `<b>${exatos}</b>${exatos === 1 ? um : varios}`
         : parec ? `<b>0</b>+${parec} fora do ano` : '<b>0</b>nenhum agora';
       return `<article class="veiculo">
         <div class="veiculo-topo">
@@ -353,7 +448,7 @@
             <h3>${esc(v.nome)}${v.sugestao ? '<span class="tag">sugestão</span>' : ''}</h3>
             <p class="sub">${esc(v.geracao || '')} · radar: ${esc(faixa)}</p>
           </div>
-          <a class="veiculo-num" href="#lotes" data-ver="${esc(v.id)}" title="Ver lotes deste modelo">${num}</a>
+          <a class="veiculo-num" href="#${modo}" data-ver="${esc(v.id)}" data-modo="${modo}" title="Ver só este modelo">${num}</a>
         </div>
         <div class="links">${links}</div>
       </article>`;
@@ -362,35 +457,95 @@
 
   function ligarModelos(cont) {
     $$('[data-ver]', cont).forEach((a) => a.addEventListener('click', (ev) => {
-      filtros.veiculo = a.dataset.ver; filtros.fonte = ''; filtros.parecidos = true;
-      estado.aba = 'ativos';
+      const modo = a.dataset.modo;
+      const f = filtrosPorModo[modo];
+      f.veiculo = a.dataset.ver; f.grupo = ''; f.parecidos = true;
+      estado.aba[modo] = 'ativos';
       salvarFiltros();
-      if (rotaAtual() === 'lotes') {
+      if (rotaAtual() === modo) {
         ev.preventDefault();
-        renderLotes();
+        renderVitrine();
         $('#grade').scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     }));
   }
 
+  // ---------------------------------------------------------------- vistas
+
+  function renderVitrine() {
+    const modo = estado.modo;
+    const m = MODOS[modo];
+    const f = F();
+    const d = dadosModo();
+    const abaAtual = estado.aba[modo];
+    const historico = abaAtual === 'historico';
+
+    $('#v-titulo').textContent = m.titulo;
+    $('#v-sub').textContent = m.sub;
+    $('#v-aviso').textContent = m.aviso;
+    $('#v-secao').textContent = m.secao;
+    $('#rotulo-ativos').textContent = m.abaAtivos;
+    $('#v-fixar').hidden = modo !== 'leiloes';
+    $('#f-texto').placeholder = modo === 'leiloes' ? 'Buscar modelo, placa final, cor ou texto' : 'Buscar versão, cidade, loja ou texto';
+
+    const conta = (lista) => lista.filter((l) => f.parecidos || l.exato !== false).length;
+    $('#n-ativos').textContent = numero.format(conta(d.ativos));
+    $('#n-hist').textContent = numero.format(conta(d.passados));
+    $$('.aba').forEach((a) => a.classList.toggle('ativa', a.dataset.aba === abaAtual));
+    preencherSelects();
+
+    const lista = ordenar(aplicar(historico ? d.passados : d.ativos));
+    $('#grade').replaceChildren(...lista.map((l) => criarCard(l, { historico })));
+    $('#contagem').textContent = `${numero.format(lista.length)} ${lista.length === 1 ? m.unidade[0] : m.unidade[1]}`;
+
+    const vazio = $('#vazio');
+    vazio.hidden = lista.length > 0;
+    if (!lista.length) {
+      const base = historico ? d.passados : d.ativos;
+      const parecidos = base.filter((l) => l.exato === false).length;
+      if (d.info.semDados) {
+        vazio.innerHTML = '<p><b>Ainda não há dados coletados.</b></p><p>Rode o workflow “Atualizar lotes e publicar” na aba Actions do GitHub.</p>';
+      } else if (historico) {
+        vazio.innerHTML = `<p>Nada no histórico com esses filtros ainda.</p><p>${esc(m.vazioHist)}</p>`;
+      } else {
+        vazio.innerHTML = `<p><b>Nada da sua lista com esses filtros agora.</b></p>
+          <p>Para clássicos isso é normal: o radar continua procurando a cada atualização.</p>
+          ${!f.parecidos && parecidos ? `<button class="botao" type="button" id="ver-parecidos">Ver ${parecidos} fora do ano</button>` : ''}`;
+        $('#ver-parecidos')?.addEventListener('click', () => { f.parecidos = true; salvarFiltros(); renderVitrine(); });
+      }
+    }
+
+    const topo = $('#modelos-topo');
+    topo.innerHTML = htmlModelos(estado.cfg.veiculos.filter((v) => !f.tipo || v.tipo === f.tipo), modo);
+    ligarModelos(topo);
+
+    const info = d.info;
+    $('#info-24h').innerHTML = info.atualizadoEm
+      ? `Últimas 24 h: <span class="mais">+${info.entraram24h || 0} entraram</span> · <span class="menos">−${info.sairam24h || 0} saíram</span> · atualizado ${esc(haQuanto(info.atualizadoEm))}`
+      : '';
+  }
+
   function renderLista() {
     const cont = $('#lista-veiculos');
-    cont.innerHTML = htmlModelos(estado.cfg.veiculos);
+    cont.innerHTML = htmlModelos(estado.cfg.veiculos, 'anuncios');
     ligarModelos(cont);
-    const { veiculos } = estado.cfg;
+    const cont2 = $('#lista-veiculos-leiloes');
+    cont2.innerHTML = htmlModelos(estado.cfg.veiculos, 'leiloes');
+    ligarModelos(cont2);
 
     const sel = $('#fixar-veiculo');
     if (!sel.options.length) {
-      sel.innerHTML = '<option value="">— nenhum —</option>' + veiculos.map((v) => `<option value="${esc(v.id)}">${esc(v.nome)}</option>`).join('');
+      sel.innerHTML = '<option value="">— nenhum —</option>' + estado.cfg.veiculos.map((v) => `<option value="${esc(v.id)}">${esc(v.nome)}</option>`).join('');
     }
   }
 
   function renderFavoritos() {
-    const atuais = new Map([...estado.ativos, ...estado.passados].map((l) => [l.id, l]));
+    const todos = Object.values(estado.dados).flatMap((d) => [...d.ativos, ...d.passados]);
+    const atuais = new Map(todos.map((l) => [l.id, l]));
+    const ativosIds = new Set(Object.values(estado.dados).flatMap((d) => d.ativos.map((l) => l.id)));
     const lista = Object.values(estado.favs)
       .map((f) => atuais.get(f.id) || f)
-      .sort((a, b) => String(a.data || '9999').localeCompare(String(b.data || '9999')));
-    const ativosIds = new Set(estado.ativos.map((l) => l.id));
+      .sort((a, b) => String(b.favoritadoEm || '').localeCompare(String(a.favoritadoEm || '')));
     $('#grade-fav').replaceChildren(...lista.map((l) => criarCard(l, { historico: !ativosIds.has(l.id) })));
     $('#vazio-fav').hidden = lista.length > 0;
   }
@@ -402,10 +557,16 @@
 
   function renderStatus() {
     const el = $('#status-coleta');
-    if (estado.semDados) { el.textContent = 'Sem dados coletados ainda'; return; }
-    const f = estado.fontes.freitas;
-    el.innerHTML = `Atualizado <b>${esc(haQuanto(estado.atualizadoEm))}</b>` +
-      (f && f.coleta ? `<br>${f.ok ? `${f.analisados} lotes lidos na Freitas` : 'Freitas não respondeu'}` : '');
+    const a = estado.dados.anuncios.info;
+    const l = estado.dados.leiloes.info;
+    const quando = a.atualizadoEm || l.atualizadoEm;
+    if (!quando) { el.textContent = 'Sem dados coletados ainda'; return; }
+    const linhas = [`Atualizado <b>${esc(haQuanto(quando))}</b>`];
+    const fm = a.fontes?.mobiauto;
+    if (fm) linhas.push(fm.ok ? `${numero.format(fm.analisados)} anúncios lidos` : 'Mobiauto não respondeu');
+    const ff = l.fontes?.freitas;
+    if (ff) linhas.push(ff.ok ? `${numero.format(ff.analisados)} lotes lidos na Freitas` : 'Freitas não respondeu');
+    el.innerHTML = linhas.join('<br>');
   }
 
   // ---------------------------------------------------------------- fixar lote
@@ -413,7 +574,7 @@
   function removerFixado(url) {
     estado.fixados = estado.fixados.filter((f) => f.url !== url);
     gravar(CHAVE_FIX, estado.fixados);
-    montarAtivos();
+    montarLeiloes();
     renderTudo();
   }
 
@@ -425,40 +586,42 @@
     dados.criadoEm = new Date().toISOString();
     estado.fixados = [...estado.fixados.filter((f) => f.url !== dados.url), dados];
     gravar(CHAVE_FIX, estado.fixados);
-    montarAtivos();
+    montarLeiloes();
     ev.target.reset();
     let ok = $('.aviso-ok', ev.target);
     if (!ok) { ok = document.createElement('span'); ok.className = 'aviso-ok'; $('.form-acoes', ev.target).append(ok); }
-    ok.textContent = 'Lote fixado. Ele aparece em Lotes.';
+    ok.textContent = 'Lote fixado. Ele aparece em Leilões.';
     setTimeout(() => ok.remove(), 4000);
     renderTudo();
   });
 
   // ---------------------------------------------------------------- eventos de filtro
 
-  function salvarFiltros() {
-    const { texto, ...resto } = filtros;
-    gravar(CHAVE_FILTROS, resto);
-  }
-
-  $$('.aba').forEach((a) => a.addEventListener('click', () => { estado.aba = a.dataset.aba; renderLotes(); }));
-  $('#f-texto').addEventListener('input', (e) => { filtros.texto = e.target.value.trim(); renderLotes(); });
-  $('#f-fonte').addEventListener('change', (e) => { filtros.fonte = e.target.value; salvarFiltros(); renderLotes(); });
-  $('#f-tipo').addEventListener('change', (e) => { filtros.tipo = e.target.value; salvarFiltros(); renderLotes(); });
-  $('#f-veiculo').addEventListener('change', (e) => { filtros.veiculo = e.target.value; salvarFiltros(); renderLotes(); });
-  $('#f-ordem').addEventListener('change', (e) => { filtros.ordem = e.target.value; salvarFiltros(); renderLotes(); });
-  $('#f-parecidos').addEventListener('change', (e) => { filtros.parecidos = e.target.checked; salvarFiltros(); renderLotes(); });
+  $$('.aba').forEach((a) => a.addEventListener('click', () => { estado.aba[estado.modo] = a.dataset.aba; renderVitrine(); }));
+  $('#f-texto').addEventListener('input', (e) => { F().texto = e.target.value.trim(); renderVitrine(); });
+  $('#f-grupo').addEventListener('change', (e) => { F().grupo = e.target.value; salvarFiltros(); renderVitrine(); });
+  $('#f-tipo').addEventListener('change', (e) => { F().tipo = e.target.value; salvarFiltros(); renderVitrine(); });
+  $('#f-veiculo').addEventListener('change', (e) => { F().veiculo = e.target.value; salvarFiltros(); renderVitrine(); });
+  $('#f-ordem').addEventListener('change', (e) => { F().ordem = e.target.value; salvarFiltros(); renderVitrine(); });
+  $('#f-parecidos').addEventListener('change', (e) => { F().parecidos = e.target.checked; salvarFiltros(); renderVitrine(); });
 
   // ---------------------------------------------------------------- rotas
 
-  const ROTAS = ['lotes', 'lista', 'favoritos'];
-  const rotaAtual = () => (ROTAS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'lotes');
+  const ROTAS = ['anuncios', 'leiloes', 'lista', 'favoritos'];
+  const APELIDOS = { lotes: 'leiloes' }; // links antigos
+  const rotaAtual = () => {
+    const h = location.hash.slice(1);
+    return ROTAS.includes(h) ? h : APELIDOS[h] || 'anuncios';
+  };
 
   function irPara() {
     const r = rotaAtual();
-    ROTAS.forEach((n) => { $(`#vista-${n}`).hidden = n !== r; });
+    const vitrine = r === 'anuncios' || r === 'leiloes';
+    $('#vista-vitrine').hidden = !vitrine;
+    $('#vista-lista').hidden = r !== 'lista';
+    $('#vista-favoritos').hidden = r !== 'favoritos';
     $$('[data-rota]').forEach((a) => a.classList.toggle('ativo', a.dataset.rota === r));
-    if (r === 'lotes') renderLotes();
+    if (vitrine) { estado.modo = r; renderVitrine(); }
     if (r === 'lista') renderLista();
     if (r === 'favoritos') renderFavoritos();
     window.scrollTo(0, 0);

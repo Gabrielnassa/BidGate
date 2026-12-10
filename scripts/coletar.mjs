@@ -139,16 +139,119 @@ async function lerJson(p, padrao) {
   try { return JSON.parse(await readFile(arq(p), 'utf8')); } catch { return padrao; }
 }
 
-async function main() {
-  const cfg = await lerJson('config/watchlist.json');
-  const veiculos = cfg.veiculos.map((v) => ({ ...v, _re: new RegExp(v.padrao) }));
-  const anterior = await lerJson('data/lotes.json', { lotes: [] });
-  const historico = await lerJson('data/historico.json', { lotes: [] });
-  const agora = new Date().toISOString();
 
+// ---------------------------------------------------------------- Mobiauto (anúncios de venda)
+
+const MOBIAUTO = 'https://www.mobiauto.com.br';
+const PAUSA_ANUNCIOS_MS = 1200;
+const MAX_ANOS_POR_MODELO = 20;
+const SELOS_PRECO = { SUPER_PRICE: 'Super preço', GOOD_PRICE: 'Bom preço', FAIR_PRICE: 'Preço justo' };
+
+function lerNextData(html) {
+  const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+  if (!m) throw new Error('página sem dados');
+  return JSON.parse(m[1]).props?.pageProps || {};
+}
+
+// caminho: "carros/honda/civic" ; sufixo opcional: "/ano-1994"
+async function paginaMobiauto(caminho, sufixo = '') {
+  const [tipo, ...resto] = caminho.split('/');
+  const url = `${MOBIAUTO}/comprar/${tipo}/brasil/${resto.join('/')}${sufixo}`;
+  const r = await fetch(url, {
+    headers: { 'User-Agent': UA, Accept: 'text/html', 'Accept-Language': 'pt-BR' },
+    redirect: 'manual',
+    signal: AbortSignal.timeout(30000),
+  });
+  // Modelo sem nenhum anúncio no catálogo: a Mobiauto redireciona para a página geral.
+  if (r.status >= 300 && r.status < 400) return { total: 0, anuncios: [], url };
+  if (!r.ok) throw new Error(`HTTP ${r.status} em ${caminho}${sufixo}`);
+  const html = await r.text();
+  const deals = lerNextData(html).deals || {};
+  const links = new Map();
+  for (const m of html.matchAll(/href="(https:\/\/www\.mobiauto\.com\.br\/comprar\/[^"?#]*\/detalhes\/(\d+))/g)) links.set(m[2], m[1]);
+  const anuncios = (deals.results || []).map((d) => converterMobiauto(d, links, url)).filter(Boolean);
+  return { total: deals.numResults ?? anuncios.length, anuncios, url };
+}
+
+function converterMobiauto(d, links, urlBusca) {
+  const t = d.trim || {};
+  const marca = t.make?.name || '';
+  const modelo = t.model?.name || '';
+  if (!marca || !modelo) return null;
+  const foto = [...(d.images || [])].sort((a, b) => a.position - b.position)[0];
+  const loc = d.dealer?.location || {};
+  return {
+    id: `mobiauto-${d.id}`,
+    fonte: 'mobiauto',
+    descricao: `${marca} ${modelo} ${t.name || ''}`.trim(),
+    marca,
+    modelo,
+    versao: t.name || '',
+    ano: t.model?.year || null,
+    anoFab: t.productionYear || null,
+    km: d.km ?? null,
+    valor: d.price ?? null,
+    valorRotulo: SELOS_PRECO[d.priceTag] || '',
+    cambio: t.transmission?.name || '',
+    combustivel: t.fuel?.name || '',
+    zeroKm: !!d.deal0km,
+    loja: d.dealer?.name || '',
+    cidade: loc.city || '',
+    uf: loc.state || '',
+    imagem: foto ? `https://image1.mobiauto.com.br/images/api/images/v1.0/${foto.imageId}/transform/fl_progressive,f_webp,q_70,w_600` : null,
+    url: links.get(String(d.id)) || urlBusca,
+  };
+}
+
+async function coletarAnuncios(cfg, veiculos) {
+  const encontrados = new Map();
+  let analisados = 0; let pedidos = 0; const erros = [];
+
+  const guardar = (a, v, { soExatos }) => {
+    analisados++;
+    const m = casar(a, [v]);
+    if (!m || (soExatos && !m.exato)) return;
+    const ja = encontrados.get(a.id);
+    if (!ja || (m.exato && !ja.exato)) encontrados.set(a.id, { ...a, ...m });
+  };
+
+  for (const v of veiculos) {
+    for (const caminho of v.mobiauto || []) {
+      try {
+        const base = await paginaMobiauto(caminho); pedidos++;
+        await dormir(PAUSA_ANUNCIOS_MS);
+        const faltam = base.total > base.anuncios.length;
+        const span = v.anoMin && v.anoMax ? v.anoMax - v.anoMin + 1 : 0;
+
+        if (faltam && span && span <= MAX_ANOS_POR_MODELO) {
+          // Muitos anúncios no total: pergunta ano a ano dentro da faixa da lista.
+          let porAno = 0;
+          for (let ano = v.anoMin; ano <= v.anoMax; ano++) {
+            const pg = await paginaMobiauto(caminho, `/ano-${ano}`); pedidos++;
+            pg.anuncios.forEach((a) => guardar(a, v, { soExatos: true }));
+            porAno += pg.anuncios.length;
+            await dormir(PAUSA_ANUNCIOS_MS);
+          }
+          base.anuncios.forEach((a) => guardar(a, v, { soExatos: true }));
+          console.log(`[mobiauto] ${caminho}: ${base.total} no total, ${porAno} lidos ano a ano (${v.anoMin}–${v.anoMax})`);
+        } else {
+          base.anuncios.forEach((a) => guardar(a, v, { soExatos: false }));
+          console.log(`[mobiauto] ${caminho}: ${base.total} anúncios`);
+        }
+      } catch (e) {
+        erros.push(`${caminho}: ${e.message}`);
+        console.warn(`[mobiauto] erro em ${caminho}: ${e.message}`);
+      }
+    }
+  }
+  return { encontrados, fontes: { mobiauto: { coleta: true, ok: pedidos > 0, analisados, erros } } };
+}
+
+// ---------------------------------------------------------------- leilões
+
+async function coletarLeiloes(cfg, veiculos) {
   const encontrados = new Map();
   const fontes = {};
-
   for (const [chave, info] of Object.entries(cfg.leiloeiros)) {
     if (!info.coleta || !COLETORES[chave]) {
       fontes[chave] = { coleta: false };
@@ -174,27 +277,31 @@ async function main() {
     }
     fontes[chave] = { coleta: true, ok: erros.length < termos.length, analisados: brutos, erros };
   }
+  return { encontrados, fontes };
+}
 
+// ---------------------------------------------------------------- gravação
+
+async function salvar({ encontrados, fontes }, arqAtivos, arqHist, agora, rotulo) {
   // Se a coleta falhou por completo, mantém os dados anteriores em vez de zerar a vitrine.
-  const algumaOk = Object.values(fontes).some((f) => f.coleta && f.ok);
-  if (!algumaOk) {
-    console.error('Nenhuma fonte respondeu; dados anteriores mantidos.');
-    process.exitCode = 1;
-    return;
+  if (!Object.values(fontes).some((f) => f.coleta && f.ok)) {
+    console.error(`[${rotulo}] nenhuma fonte respondeu; dados anteriores mantidos.`);
+    return false;
   }
+  const anterior = await lerJson(arqAtivos, { lotes: [] });
+  const historico = await lerJson(arqHist, { lotes: [] });
 
   const antes = new Map(anterior.lotes.map((l) => [l.id, l]));
   const lotes = [...encontrados.values()].map((l) => {
     const old = antes.get(l.id);
-    const visto = old?.primeiraVez || agora;
     const historicoValor = old?.historicoValor || [];
-    if (l.valor != null && (historicoValor.at(-1)?.valor !== l.valor)) historicoValor.push({ em: agora, valor: l.valor });
-    return { ...l, primeiraVez: visto, atualizadoEm: agora, historicoValor: historicoValor.slice(-20) };
+    if (l.valor != null && historicoValor.at(-1)?.valor !== l.valor) historicoValor.push({ em: agora, valor: l.valor });
+    return { ...l, primeiraVez: old?.primeiraVez || agora, atualizadoEm: agora, historicoValor: historicoValor.slice(-20) };
   });
 
-  // Lotes que sumiram da busca vão para o histórico com o último valor visto.
+  // O que sumiu da busca vai para o histórico com o último valor visto.
   const atuais = new Set(lotes.map((l) => l.id));
-  const sairam = anterior.lotes.filter((l) => !atuais.has(l.id) && l.fonte in fontes && fontes[l.fonte].coleta);
+  const sairam = anterior.lotes.filter((l) => !atuais.has(l.id) && fontes[l.fonte]?.coleta);
   const novosHist = [
     ...sairam.map((l) => ({ ...l, saiuEm: agora })),
     ...historico.lotes.filter((h) => !atuais.has(h.id) && !sairam.some((s) => s.id === h.id)),
@@ -204,9 +311,22 @@ async function main() {
   const entraram24h = lotes.filter((l) => Date.parse(l.primeiraVez) > ontem).length;
   const sairam24h = novosHist.filter((l) => Date.parse(l.saiuEm) > ontem).length;
 
-  await writeFile(arq('data/lotes.json'), JSON.stringify({ atualizadoEm: agora, fontes, entraram24h, sairam24h, lotes }, null, 1) + '\n');
-  await writeFile(arq('data/historico.json'), JSON.stringify({ atualizadoEm: agora, lotes: novosHist }, null, 1) + '\n');
-  console.log(`OK: ${lotes.length} lotes na lista, ${sairam.length} foram para o histórico.`);
+  await writeFile(arq(arqAtivos), JSON.stringify({ atualizadoEm: agora, fontes, entraram24h, sairam24h, lotes }, null, 1) + '\n');
+  await writeFile(arq(arqHist), JSON.stringify({ atualizadoEm: agora, lotes: novosHist }, null, 1) + '\n');
+  console.log(`[${rotulo}] OK: ${lotes.length} na lista, ${sairam.length} foram para o histórico.`);
+  return true;
+}
+
+async function main() {
+  const cfg = await lerJson('config/watchlist.json');
+  const veiculos = cfg.veiculos.map((v) => ({ ...v, _re: new RegExp(v.padrao) }));
+  const agora = new Date().toISOString();
+  const so = process.argv[2]; // "anuncios" ou "leiloes" para rodar só uma parte
+
+  let ok = false;
+  if (so !== 'anuncios') ok = (await salvar(await coletarLeiloes(cfg, veiculos), 'data/lotes.json', 'data/historico.json', agora, 'leilões')) || ok;
+  if (so !== 'leiloes') ok = (await salvar(await coletarAnuncios(cfg, veiculos), 'data/anuncios.json', 'data/anuncios-historico.json', agora, 'anúncios')) || ok;
+  if (!ok) process.exitCode = 1;
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

@@ -1,16 +1,19 @@
 # Radar de leilões
 
-Site pessoal que acompanha carros e motos específicos nos leilões da **Freitas Leiloeiro**, **Copart** e **Sodré Santoro**. Visual escuro em azul Estoril II e preto, hospedado de graça no GitHub Pages.
+Site pessoal que acompanha carros e motos específicos **à venda no Brasil** (lojas e particulares) e nos leilões da **Freitas Leiloeiro**, **Copart** e **Sodré Santoro**. Visual escuro em azul Estoril II e preto, hospedado de graça no GitHub Pages.
 
-- **Lotes**: o que o radar encontrou, com foto, lance, data do leilão, condição (financeira, sinistro…) e final da placa. Abas *Ativos* e *Histórico* (lotes que saíram, com o último lance visto).
-- **Minha lista**: os modelos procurados, cada um com botões que abrem a busca pronta na Freitas, na Copart e na Sodré.
+- **Anúncios**: carros e motos da lista à venda, com foto, preço, km, câmbio, loja e cidade. Abas *Anunciados* e *Histórico* (anúncios que saíram do ar, com o último preço). Mostra quando o preço baixa.
+- **Leilões**: lotes com foto, lance, data do leilão, condição (financeira, sinistro…) e final da placa. Abas *Ativos* e *Histórico*.
+- **Minha lista**: os modelos procurados, cada um com botões que abrem a busca pronta na Mobiauto, OLX, Mercado Livre, Freitas, Copart e Sodré.
 - **Favoritos**: lotes marcados com a estrela (ficam no seu navegador).
 - **Fixar lote**: cole um lote da Copart ou da Sodré para ele aparecer junto com os outros.
 
 ## Como os dados chegam
 
-| Leiloeiro | Como funciona |
+| Site | Como funciona |
 |---|---|
+| Mobiauto (anúncios) | Lida automaticamente a cada 4 horas. Para modelos com muitos anúncios, o coletor pergunta ano a ano dentro da faixa da lista. |
+| OLX, Mercado Livre, Webmotors | Bloqueiam leitura automática. O site gera o link de busca pronto. |
 | Freitas | Lida automaticamente a cada 4 horas pelo GitHub Actions (`scripts/coletar.mjs`). |
 | Copart | O site bloqueia leitura automática. O radar gera o link de busca pronto; lotes interessantes você fixa à mão. |
 | Sodré Santoro | Mesmo caso da Copart. |
@@ -35,6 +38,8 @@ Edite `config/watchlist.json` (dá para editar pelo próprio site do GitHub, no 
 | `nome`, `geracao`, `tipo` | Como aparece no site. `tipo` é `carro` ou `moto`. |
 | `busca` | Termo usado nos botões da Copart, Sodré e Freitas. |
 | `buscas` | Termos que o coletor pesquisa na Freitas. |
+| `mobiauto` | Páginas de modelo na Mobiauto, no formato `carros/marca/modelo` (copie do endereço do site, ex.: `mobiauto.com.br/comprar/carros/brasil/chevrolet/opala` vira `carros/chevrolet/opala`). |
+| `destaque`, `destaqueNome` | Opcional: põe um selo nos anúncios cuja descrição casa com a expressão (ex.: `SPLASH` → selo “Splash”). |
 | `padrao` | Expressão regular aplicada à descrição do lote (maiúsculas, sem acento nem pontuação). Ex.: `CBR ?600` pega “CBR600” e “CBR 600”. |
 | `anoMin`, `anoMax` | Faixa de ano-modelo. Fora dela o lote vira “Fora do ano”. |
 | `sugestao` | Marca os extras que vieram de sugestão (Caravan, Gol GTi, XR3, BMW E36/E46, R1/R6). Apague o bloco inteiro se não quiser. |
@@ -63,9 +68,11 @@ Depois abra `http://localhost:8000`. Abrir o `index.html` direto (duplo clique) 
 index.html               página
 assets/                  estilo, script e ícone
 config/watchlist.json    o que procurar e onde
+data/anuncios.json       anúncios ativos (gerado)
+data/anuncios-historico.json  anúncios que saíram (gerado)
 data/lotes.json          lotes ativos (gerado)
 data/historico.json      lotes que saíram (gerado)
 data/manuais.json        lotes fixados à mão
-scripts/coletar.mjs      coletor da Freitas
+scripts/coletar.mjs      coletor da Mobiauto e da Freitas
 .github/workflows/       atualização automática + publicação
 ```

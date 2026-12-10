@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Radar de leilões</title>
-  <meta name="description" content="Lotes acompanhados na Freitas, Copart e Sodré Santoro.">
+  <meta name="description" content="Carros e motos da lista à venda no Brasil e nos leilões da Freitas, Copart e Sodré Santoro.">
   <meta name="theme-color" content="#050608">
   <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,16 +14,20 @@
 </head>
 <body>
   <aside class="lateral">
-    <a class="marca" href="#lotes" aria-label="Radar de leilões — início">
+    <a class="marca" href="#anuncios" aria-label="Radar — início">
       <span class="marca-faixa" aria-hidden="true"></span>
       <span class="marca-nome">RADAR</span>
-      <span class="marca-sub">de leilões</span>
+      <span class="marca-sub">anúncios e leilões</span>
     </a>
 
     <nav class="menu">
-      <a href="#lotes" data-rota="lotes">
-        <svg viewBox="0 0 24 24"><path d="M5 17h14M6 17l1.5-5.5A2 2 0 0 1 9.4 10h5.2a2 2 0 0 1 1.9 1.5L18 17M7 17v2M17 17v2M8.5 14h.01M15.5 14h.01"/></svg>
-        Lotes
+      <a href="#anuncios" data-rota="anuncios">
+        <svg viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20H4z"/><path d="M9 20v-6h6v6"/></svg>
+        Anúncios
+      </a>
+      <a href="#leiloes" data-rota="leiloes">
+        <svg viewBox="0 0 24 24"><path d="m14 4 6 6M11 7l6 6M8.5 9.5l6 6M12.5 5.5l-6 6 6 6M4 20h9"/></svg>
+        Leilões
       </a>
       <a href="#lista" data-rota="lista">
         <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.2-4.2"/></svg>
@@ -38,6 +42,7 @@
     <div class="lateral-rodape">
       <div class="status-coleta" id="status-coleta">Carregando…</div>
       <div class="fontes-mini">
+        <span><i class="ponto mobiauto"></i>Mobiauto</span>
         <span><i class="ponto freitas"></i>Freitas</span>
         <span><i class="ponto copart"></i>Copart</span>
         <span><i class="ponto sodre"></i>Sodré Santoro</span>
@@ -46,24 +51,24 @@
   </aside>
 
   <main class="conteudo">
-    <!-- ======================================================= LOTES -->
-    <section class="vista" id="vista-lotes">
+    <!-- ======================================================= ANÚNCIOS / LEILÕES -->
+    <section class="vista" id="vista-vitrine">
       <header class="topo">
-        <h1>Lotes nos leilões</h1>
-        <p>Carros e motos da sua lista na Freitas, Copart e Sodré Santoro. A Freitas é lida automaticamente várias vezes por dia.</p>
+        <h1 id="v-titulo">Anúncios no Brasil</h1>
+        <p id="v-sub"></p>
       </header>
 
       <div class="barra">
         <div class="abas" role="tablist">
-          <button role="tab" class="aba ativa" data-aba="ativos">Ativos · <b id="n-ativos">0</b></button>
+          <button role="tab" class="aba ativa" data-aba="ativos"><span id="rotulo-ativos">Anunciados</span> · <b id="n-ativos">0</b></button>
           <button role="tab" class="aba" data-aba="historico">Histórico · <b id="n-hist">0</b></button>
         </div>
-        <input type="search" class="campo busca" id="f-texto" placeholder="Buscar modelo, placa final, cor ou texto">
+        <input type="search" class="campo busca" id="f-texto" placeholder="Buscar versão, cidade, loja ou texto">
       </div>
 
       <div class="filtros">
-        <label class="filtro"><span>Leiloeiro</span>
-          <select class="campo" id="f-fonte"></select></label>
+        <label class="filtro"><span id="rotulo-grupo">Estado</span>
+          <select class="campo" id="f-grupo"></select></label>
         <label class="filtro"><span>Tipo</span>
           <select class="campo" id="f-tipo">
             <option value="">Carros e motos</option>
@@ -77,7 +82,8 @@
       <p class="linha-info" id="info-24h"></p>
       <p class="linha-info">
         <svg class="ico-p" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
-        Copart e Sodré Santoro bloqueiam leitura automática: os botões em <a href="#lista">Minha lista</a> abrem a busca pronta no site deles, e você pode fixar um lote de lá por aqui.
+        <span id="v-aviso"></span>
+        <a href="#lista" id="v-fixar" hidden>Fixar lote</a>
       </p>
 
       <div class="secao-titulo">
@@ -88,18 +94,12 @@
 
       <hr class="divisor">
 
-      <div class="secao-titulo"><h2>Lotes encontrados</h2></div>
+      <div class="secao-titulo"><h2 id="v-secao">Anúncios encontrados</h2></div>
       <div class="barra barra-grade">
-        <span class="contagem" id="contagem">0 lotes</span>
+        <span class="contagem" id="contagem">0</span>
         <div class="barra-dir">
-          <label class="alternar"><input type="checkbox" id="f-parecidos"><span></span>Mostrar parecidos <em>(modelo certo, ano fora da faixa)</em></label>
-          <select class="campo campo-ordem" id="f-ordem">
-            <option value="data">Leilão mais próximo</option>
-            <option value="novos">Entraram por último</option>
-            <option value="menor">Menor valor</option>
-            <option value="maior">Maior valor</option>
-            <option value="ano">Mais antigos (ano)</option>
-          </select>
+          <label class="alternar"><input type="checkbox" id="f-parecidos"><span></span>Mostrar fora do ano <em>(modelo certo, ano fora da faixa)</em></label>
+          <select class="campo campo-ordem" id="f-ordem"></select>
         </div>
       </div>
 
@@ -111,16 +111,20 @@
     <section class="vista" id="vista-lista" hidden>
       <header class="topo">
         <h1>Minha lista</h1>
-        <p>Os modelos que o radar procura. Cada um tem a busca pronta nos três leiloeiros.</p>
+        <p>Os modelos que o radar procura, com a busca pronta em cada site. Para mudar a lista, edite <code>config/watchlist.json</code> no GitHub.</p>
       </header>
 
+      <div class="secao-titulo"><h2>Nos anúncios</h2></div>
       <div class="lista-veiculos" id="lista-veiculos"></div>
+
+      <div class="secao-titulo"><h2>Nos leilões</h2></div>
+      <div class="lista-veiculos" id="lista-veiculos-leiloes"></div>
 
       <hr class="divisor">
 
       <header class="topo topo-menor">
         <h2>Fixar lote da Copart ou da Sodré</h2>
-        <p>Achou algo lá? Cole o link e ele aparece junto com os outros lotes. Fica salvo neste navegador; para fixar em todos os aparelhos, use o arquivo <code>data/manuais.json</code> no GitHub.</p>
+        <p>Achou algo lá? Cole o link e ele aparece em Leilões junto com os outros lotes. Fica salvo neste navegador; para fixar em todos os aparelhos, use o arquivo <code>data/manuais.json</code> no GitHub.</p>
       </header>
 
       <form class="form-fixar" id="form-fixar" autocomplete="off">
@@ -154,16 +158,17 @@
     <section class="vista" id="vista-favoritos" hidden>
       <header class="topo">
         <h1>Favoritos</h1>
-        <p>Lotes que você marcou com a estrela. Ficam guardados neste navegador mesmo depois que o leilão acaba.</p>
+        <p>Anúncios e lotes que você marcou com a estrela. Ficam guardados neste navegador mesmo depois que saem do ar.</p>
       </header>
       <div class="grade" id="grade-fav"></div>
-      <div class="vazio" id="vazio-fav" hidden>Nenhum favorito ainda. Toque na estrela de um lote para guardar.</div>
+      <div class="vazio" id="vazio-fav" hidden>Nenhum favorito ainda. Toque na estrela de um anúncio ou lote para guardar.</div>
     </section>
   </main>
 
   <nav class="menu-celular">
-    <a href="#lotes" data-rota="lotes">Lotes</a>
-    <a href="#lista" data-rota="lista">Minha lista</a>
+    <a href="#anuncios" data-rota="anuncios">Anúncios</a>
+    <a href="#leiloes" data-rota="leiloes">Leilões</a>
+    <a href="#lista" data-rota="lista">Lista</a>
     <a href="#favoritos" data-rota="favoritos">Favoritos</a>
   </nav>
 

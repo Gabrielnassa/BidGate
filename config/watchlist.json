@@ -1,6 +1,5 @@
 {
-  "_leia": "Lista de veículos acompanhados. 'buscas' são os termos enviados ao leiloeiro; 'padrao' é uma expressão regular aplicada à descrição do lote (em MAIÚSCULAS, sem acentos e sem pontuação). Lotes que não casam com 'padrao' ou ficam fora de anoMin/anoMax são descartados. 'sugestao': true marca itens extras que você pode apagar.",
-
+  "_leia": "Lista de veículos acompanhados. 'buscas' são os termos enviados aos leiloeiros; 'mobiauto' são as páginas de modelo na Mobiauto (tipo/marca/modelo, como aparecem no endereço do site). 'padrao' é uma expressão regular aplicada à descrição (em MAIÚSCULAS, sem acentos e sem pontuação). Fora de anoMin/anoMax o item vira 'fora do ano'. 'sugestao': true marca itens extras que você pode apagar. 'destaque' (opcional) marca com um selo os itens cuja descrição casa com a expressão.",
   "leiloeiros": {
     "freitas": {
       "nome": "Freitas Leiloeiro",
@@ -21,7 +20,25 @@
       "coleta": false
     }
   },
-
+  "classificados": {
+    "mobiauto": {
+      "nome": "Mobiauto",
+      "site": "https://www.mobiauto.com.br",
+      "coleta": true
+    },
+    "olx": {
+      "nome": "OLX",
+      "site": "https://www.olx.com.br",
+      "busca": "https://www.olx.com.br/brasil?q={q}",
+      "coleta": false
+    },
+    "mercadolivre": {
+      "nome": "Mercado Livre",
+      "site": "https://www.mercadolivre.com.br",
+      "busca": "https://lista.mercadolivre.com.br/veiculos/{hifen}",
+      "coleta": false
+    }
+  },
   "veiculos": [
     {
       "id": "civic-ej1",
@@ -30,10 +47,17 @@
       "tipo": "carro",
       "geracao": "EJ1 · 1992–1996",
       "busca": "civic",
-      "buscas": ["civic"],
+      "buscas": [
+        "civic"
+      ],
+      "mobiauto": [
+        "carros/honda/civic"
+      ],
       "padrao": "CIVIC",
       "anoMin": 1991,
-      "anoMax": 1996
+      "anoMax": 1996,
+      "destaque": "COUPE|CPE|EJ1",
+      "destaqueNome": "Coupé"
     },
     {
       "id": "bmw-s1000",
@@ -42,7 +66,15 @@
       "tipo": "moto",
       "geracao": "todas",
       "busca": "s1000",
-      "buscas": ["s1000", "s 1000"],
+      "buscas": [
+        "s1000",
+        "s 1000"
+      ],
+      "mobiauto": [
+        "motos/bmw/s-1000-rr",
+        "motos/bmw/s-1000-r",
+        "motos/bmw/s-1000-xr"
+      ],
       "padrao": "S ?1000"
     },
     {
@@ -52,7 +84,14 @@
       "tipo": "moto",
       "geracao": "F / RR",
       "busca": "cbr 600",
-      "buscas": ["cbr 600", "cbr600"],
+      "buscas": [
+        "cbr 600",
+        "cbr600"
+      ],
+      "mobiauto": [
+        "motos/honda/cbr-600rr",
+        "motos/honda/cbr-600f"
+      ],
       "padrao": "CBR ?600"
     },
     {
@@ -62,10 +101,17 @@
       "tipo": "carro",
       "geracao": "1994–1998",
       "busca": "ranger",
-      "buscas": ["ranger"],
+      "buscas": [
+        "ranger"
+      ],
+      "mobiauto": [
+        "carros/ford/ranger-cabine-simples"
+      ],
       "padrao": "RANGER",
       "anoMin": 1993,
-      "anoMax": 1998
+      "anoMax": 1998,
+      "destaque": "SPLASH",
+      "destaqueNome": "Splash"
     },
     {
       "id": "chevrolet-opala",
@@ -74,7 +120,12 @@
       "tipo": "carro",
       "geracao": "1969–1992",
       "busca": "opala",
-      "buscas": ["opala"],
+      "buscas": [
+        "opala"
+      ],
+      "mobiauto": [
+        "carros/chevrolet/opala"
+      ],
       "padrao": "OPALA"
     },
     {
@@ -84,12 +135,17 @@
       "tipo": "carro",
       "geracao": "8L · 1999–2006",
       "busca": "audi a3",
-      "buscas": ["audi", "a3"],
+      "buscas": [
+        "audi",
+        "a3"
+      ],
+      "mobiauto": [
+        "carros/audi/a3"
+      ],
       "padrao": "AUDI.*\\bA3\\b|\\bA3\\b.*AUDI|^I? ?AUDI A3",
       "anoMin": 1998,
       "anoMax": 2006
     },
-
     {
       "id": "chevrolet-caravan",
       "nome": "Chevrolet Caravan",
@@ -97,7 +153,12 @@
       "tipo": "carro",
       "geracao": "1975–1992",
       "busca": "caravan",
-      "buscas": ["caravan"],
+      "buscas": [
+        "caravan"
+      ],
+      "mobiauto": [
+        "carros/chevrolet/caravan"
+      ],
       "padrao": "CARAVAN",
       "anoMax": 1992,
       "sugestao": true
@@ -109,10 +170,19 @@
       "tipo": "carro",
       "geracao": "quadrado e bola",
       "busca": "gol gti",
-      "buscas": ["gol gti", "gol gts"],
+      "buscas": [
+        "gol gti",
+        "gol gts"
+      ],
+      "mobiauto": [
+        "carros/volkswagen/gol"
+      ],
       "padrao": "GOL GT[IS]",
+      "anoMin": 1988,
       "anoMax": 1999,
-      "sugestao": true
+      "sugestao": true,
+      "destaque": "GTI|GTS",
+      "destaqueNome": "GTi"
     },
     {
       "id": "ford-escort-xr3",
@@ -121,7 +191,13 @@
       "tipo": "carro",
       "geracao": "1983–1996",
       "busca": "xr3",
-      "buscas": ["xr3", "escort"],
+      "buscas": [
+        "xr3",
+        "escort"
+      ],
+      "mobiauto": [
+        "carros/ford/escort"
+      ],
       "padrao": "XR ?3",
       "anoMax": 1997,
       "sugestao": true
@@ -133,7 +209,16 @@
       "tipo": "carro",
       "geracao": "1992–2006",
       "busca": "bmw 325",
-      "buscas": ["bmw"],
+      "buscas": [
+        "bmw"
+      ],
+      "mobiauto": [
+        "carros/bmw/318i",
+        "carros/bmw/323i",
+        "carros/bmw/325i",
+        "carros/bmw/328i",
+        "carros/bmw/m3"
+      ],
       "padrao": "BMW.*\\b3[1-3][0-9] ?(I|CI|TI|IA)?\\b|\\bM3\\b",
       "anoMin": 1992,
       "anoMax": 2006,
@@ -146,7 +231,15 @@
       "tipo": "moto",
       "geracao": "todas",
       "busca": "yzf r1",
-      "buscas": ["yzf", "r1", "r6"],
+      "buscas": [
+        "yzf",
+        "r1",
+        "r6"
+      ],
+      "mobiauto": [
+        "motos/yamaha/yzf-r1",
+        "motos/yamaha/yzf-r6"
+      ],
       "padrao": "YZF ?R ?[16]\\b|YAMAHA.*\\bR ?[16]\\b",
       "sugestao": true
     }
