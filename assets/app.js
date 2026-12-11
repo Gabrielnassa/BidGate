@@ -218,16 +218,16 @@
 
   // ---------------------------------------------------------------- filtros
 
-  const padraoFiltros = (modo) => ({ texto: '', marca: '', veiculo: '', versao: '', grupo: '', tipo: '', parecidos: true, ordem: MODOS[modo].ordens[0][0] });
+  const padraoFiltros = (modo) => ({ texto: '', marca: '', modelo: '', veiculo: '', versao: '', grupo: '', tipo: '', parecidos: true, ordem: MODOS[modo].ordens[0][0] });
   const salvos = ler(CHAVE_FILTROS, {});
   const filtrosPorModo = {
-    anuncios: { ...padraoFiltros('anuncios'), ...(salvos.anuncios || {}), texto: '' },
-    leiloes: { ...padraoFiltros('leiloes'), ...(salvos.leiloes || {}), texto: '' },
+    anuncios: { ...padraoFiltros('anuncios'), ...(salvos.anuncios || {}), texto: '', veiculo: '' },
+    leiloes: { ...padraoFiltros('leiloes'), ...(salvos.leiloes || {}), texto: '', veiculo: '' },
   };
   const F = () => filtrosPorModo[estado.modo];
 
   function salvarFiltros() {
-    const limpar = ({ texto, ...resto }) => resto;
+    const limpar = ({ texto, veiculo, ...resto }) => resto;
     gravar(CHAVE_FILTROS, { anuncios: limpar(filtrosPorModo.anuncios), leiloes: limpar(filtrosPorModo.leiloes) });
   }
 
@@ -252,6 +252,26 @@
     }
     return l._versao;
   }
+  // Modelo de verdade de cada item ("S 1000 RR", "325i", "Ranger"), separado do agrupamento da lista.
+  function modeloDe(l) {
+    if (l._modelo === undefined) {
+      let m = '';
+      if (l.fonte === 'mobiauto') {
+        m = (l.modelo || '').replace(/\s+cabine\s+(simples|dupla|estendida)$/i, '');
+      } else {
+        const marca = semAcento(marcaDe(l));
+        const palavras = (l.fixado ? l.descricao : (l.descricao || '').split(',')[0]).replace(/^I\//, '').split(/[\/\s]+/).filter(Boolean);
+        if (palavras.length && semAcento(palavras[0]) === marca) palavras.shift();
+        if (palavras.length && /^(gm|vw|mmc)$/i.test(palavras[0])) palavras.shift();
+        const p = palavras[0] || '';
+        m = /^\d+[A-Z]+$/i.test(p) ? p.replace(/[A-Z]+$/i, (x) => x.toLowerCase()) : capitalizar(p.toUpperCase());
+      }
+      l._modelo = m.trim();
+    }
+    return l._modelo;
+  }
+  const chaveModelo = (l) => semAcento(modeloDe(l));
+
   const nomeModelo = (v) => {
     if (!v) return '';
     const m = v.marca || '';
@@ -265,7 +285,8 @@
       if (!f.parecidos && l.exato === false) return false;
       if (ignorar !== 'grupo' && f.grupo && grupoDe(l) !== f.grupo) return false;
       if (ignorar !== 'marca' && f.marca && marcaDe(l) !== f.marca) return false;
-      if (ignorar !== 'veiculo' && f.veiculo && l.veiculo !== f.veiculo) return false;
+      if (f.veiculo && l.veiculo !== f.veiculo) return false;
+      if (ignorar !== 'modelo' && f.modelo && chaveModelo(l) !== f.modelo) return false;
       if (ignorar !== 'versao' && f.versao && versaoDe(l) !== f.versao) return false;
       if (ignorar !== 'tipo' && f.tipo && veiculoPorId(l.veiculo)?.tipo !== f.tipo) return false;
       if (q) {
@@ -320,12 +341,17 @@
     const marcas = [...contarPor(porMarca, marcaDe)].sort((a, b) => a[0].localeCompare(b[0])).map(([k, n]) => [k, k, n]);
     f.marca = opcoes($('#f-marca'), `Todas as marcas (${porMarca.length})`, marcas, f.marca);
 
-    const porModelo = aplicar(base, 'veiculo');
-    const nModelo = contarPor(porModelo, (l) => l.veiculo);
-    const modelos = estado.cfg.veiculos
-      .filter((v) => (!f.marca || v.marca === f.marca) && (!f.tipo || v.tipo === f.tipo))
-      .map((v) => [v.id, nomeModelo(v), nModelo.get(v.id) || 0]);
-    f.veiculo = opcoes($('#f-veiculo'), `Todos os modelos (${porModelo.length})`, modelos, f.veiculo, false);
+    const porModelo = aplicar(base, 'modelo');
+    const nomes = new Map();
+    porModelo.forEach((l) => { const k = chaveModelo(l); if (k && !nomes.has(k)) nomes.set(k, modeloDe(l)); });
+    const modelos = [...contarPor(porModelo, chaveModelo)]
+      .map(([k, n]) => [k, nomes.get(k), n])
+      .sort((a, b) => a[1].localeCompare(b[1], 'pt-BR', { numeric: true }));
+    f.modelo = opcoes($('#f-modelo'), `Todos os modelos (${porModelo.length})`, modelos, f.modelo, false);
+    const fl = $('#f-lista');
+    const vl = f.veiculo && veiculoPorId(f.veiculo);
+    fl.hidden = !vl;
+    fl.textContent = vl ? `Da sua lista: ${vl.nome} ✕` : '';
 
     const porVersao = aplicar(base, 'versao');
     const versoes = [...contarPor(porVersao, versaoDe)].sort((a, b) => a[0].localeCompare(b[0])).map(([k, n]) => [k, k, n]);
@@ -754,7 +780,7 @@
     $$('[data-ver]', cont).forEach((a) => a.addEventListener('click', (ev) => {
       const modo = a.dataset.modo;
       const f = filtrosPorModo[modo];
-      f.veiculo = a.dataset.ver; f.marca = ''; f.versao = ''; f.grupo = ''; f.parecidos = true;
+      f.veiculo = a.dataset.ver; f.marca = ''; f.modelo = ''; f.versao = ''; f.grupo = ''; f.parecidos = true;
       estado.aba[modo] = 'ativos';
       salvarFiltros();
       if (rotaAtual() === modo) {
@@ -892,11 +918,12 @@
   $('#f-texto').addEventListener('input', (e) => { F().texto = e.target.value.trim(); renderVitrine(); });
   $('#f-grupo').addEventListener('change', (e) => { F().grupo = e.target.value; salvarFiltros(); renderVitrine(); });
   $('#f-tipo').addEventListener('change', (e) => { Object.assign(F(), { tipo: e.target.value, versao: '' }); salvarFiltros(); renderVitrine(); });
-  $('#f-marca').addEventListener('change', (e) => { Object.assign(F(), { marca: e.target.value, veiculo: '', versao: '' }); salvarFiltros(); renderVitrine(); });
-  $('#f-veiculo').addEventListener('change', (e) => { Object.assign(F(), { veiculo: e.target.value, versao: '' }); salvarFiltros(); renderVitrine(); });
+  $('#f-marca').addEventListener('change', (e) => { Object.assign(F(), { marca: e.target.value, modelo: '', versao: '' }); salvarFiltros(); renderVitrine(); });
+  $('#f-modelo').addEventListener('change', (e) => { Object.assign(F(), { modelo: e.target.value, versao: '' }); salvarFiltros(); renderVitrine(); });
+  $('#f-lista').addEventListener('click', () => { F().veiculo = ''; renderVitrine(); });
   $('#f-versao').addEventListener('change', (e) => { F().versao = e.target.value; salvarFiltros(); renderVitrine(); });
   $('#f-limpar').addEventListener('click', () => {
-    Object.assign(F(), { texto: '', marca: '', veiculo: '', versao: '', grupo: '', tipo: '' });
+    Object.assign(F(), { texto: '', marca: '', modelo: '', veiculo: '', versao: '', grupo: '', tipo: '' });
     salvarFiltros(); renderVitrine();
   });
   $('#bt-avancados').addEventListener('click', () => {
