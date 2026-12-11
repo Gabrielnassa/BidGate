@@ -147,6 +147,23 @@
       "anoMax": 2006
     },
     {
+      "id": "mitsubishi-eclipse-gst",
+      "nome": "Mitsubishi Eclipse GST",
+      "marca": "Mitsubishi",
+      "tipo": "carro",
+      "geracao": "1G / 2G · 1990–1999 · 2.0 Turbo",
+      "busca": "eclipse gst",
+      "buscas": [
+        "eclipse"
+      ],
+      "mobiauto": [
+        "carros/mitsubishi/eclipse"
+      ],
+      "padrao": "\\bECLIPSE\\b(?! CR)(?! CROSS).*\\b(GST|GSX|TURBO)\\b",
+      "destaque": "GSX",
+      "destaqueNome": "GSX 4x4"
+    },
+    {
       "id": "chevrolet-caravan",
       "nome": "Chevrolet Caravan",
       "marca": "Chevrolet",

@@ -1,6 +1,61 @@
 {
- "atualizadoEm": "2026-12-10T23:25:06.285Z",
+ "atualizadoEm": "2026-12-11T03:15:37.558Z",
  "lotes": [
+  {
+   "id": "mobiauto-33170145",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 RR RR",
+   "marca": "BMW",
+   "modelo": "S 1000 RR",
+   "versao": "RR",
+   "ano": 2022,
+   "anoFab": 2022,
+   "km": 17847,
+   "valor": 109990,
+   "valorRotulo": "Bom preço",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "Green motos",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/733254532/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254532/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254533/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254534/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254536/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254546/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254535/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254544/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254545/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254554/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254547/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254538/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254549/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254548/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254552/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254539/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254540/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254541/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254543/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254550/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254542/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254553/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/ba-salvador/bmw/s-1000-rr/2022/rr/detalhes/33170145",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:25:06.285Z",
+     "valor": 109990
+    }
+   ],
+   "saiuEm": "2026-12-11T03:15:37.558Z"
+  },
   {
    "id": "mobiauto-23242300",
    "fonte": "mobiauto",

@@ -1,15 +1,15 @@
 {
- "atualizadoEm": "2026-12-10T23:25:06.285Z",
+ "atualizadoEm": "2026-12-11T03:15:37.558Z",
  "fontes": {
   "mobiauto": {
    "coleta": true,
    "ok": true,
-   "analisados": 406,
+   "analisados": 411,
    "erros": []
   }
  },
- "entraram24h": 178,
- "sairam24h": 2,
+ "entraram24h": 179,
+ "sairam24h": 3,
  "lotes": [
   {
    "id": "mobiauto-19852161",
@@ -54,7 +54,7 @@
    "veiculo": "civic-ej1",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -106,7 +106,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -145,7 +145,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -190,7 +190,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -231,7 +231,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -274,52 +274,8 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": []
-  },
-  {
-   "id": "mobiauto-16665327",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 RR Premium",
-   "marca": "BMW",
-   "modelo": "S 1000 RR",
-   "versao": "Premium",
-   "ano": 2024,
-   "anoFab": 2024,
-   "km": 5200,
-   "valor": 119500,
-   "valorRotulo": "",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "MKP MOTOS",
-   "cidade": "Palhoça",
-   "uf": "SC",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/428996192/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996192/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996196/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996198/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996186/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996190/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996177/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996182/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996187/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996197/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996193/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996188/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/sc-palhoca/bmw/s-1000-rr/2024/premium/detalhes/16665327",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 119500
-    }
-   ]
   },
   {
    "id": "mobiauto-33957537",
@@ -362,11 +318,55 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 63000
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-16665327",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 RR Premium",
+   "marca": "BMW",
+   "modelo": "S 1000 RR",
+   "versao": "Premium",
+   "ano": 2024,
+   "anoFab": 2024,
+   "km": 5200,
+   "valor": 119500,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "MKP MOTOS",
+   "cidade": "Palhoça",
+   "uf": "SC",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/428996192/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996192/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996196/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996198/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996186/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996190/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996177/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996182/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996187/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996197/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996193/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/428996188/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/sc-palhoca/bmw/s-1000-rr/2024/premium/detalhes/16665327",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 119500
     }
    ]
   },
@@ -412,7 +412,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -453,7 +453,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -491,7 +491,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -542,7 +542,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -583,7 +583,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -622,7 +622,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -665,7 +665,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -712,11 +712,53 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 77500
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-34243637",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 RR RR",
+   "marca": "BMW",
+   "modelo": "S 1000 RR",
+   "versao": "RR",
+   "ano": 2015,
+   "anoFab": 2015,
+   "km": 28860,
+   "valor": 55000,
+   "valorRotulo": "Super preço",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "L.c.motos",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/759290621/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290621/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290612/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290619/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290611/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290607/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290609/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290605/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290602/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290608/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/sp-sao-paulo/bmw/s-1000-rr/2015/rr/detalhes/34243637",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 55000
     }
    ]
   },
@@ -759,53 +801,11 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 64900
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-34243637",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 RR RR",
-   "marca": "BMW",
-   "modelo": "S 1000 RR",
-   "versao": "RR",
-   "ano": 2015,
-   "anoFab": 2015,
-   "km": 28860,
-   "valor": 55000,
-   "valorRotulo": "Super preço",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "L.c.motos",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/759290621/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290621/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290612/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290619/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290611/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290607/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290609/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290605/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290602/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/759290608/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/sp-sao-paulo/bmw/s-1000-rr/2015/rr/detalhes/34243637",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 55000
     }
    ]
   },
@@ -844,7 +844,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -887,7 +887,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -926,7 +926,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -976,7 +976,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -1019,7 +1019,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -1061,7 +1061,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -1070,101 +1070,48 @@
    ]
   },
   {
-   "id": "mobiauto-33170145",
+   "id": "mobiauto-32911055",
    "fonte": "mobiauto",
-   "descricao": "BMW S 1000 RR RR",
+   "descricao": "BMW S 1000 RR Premium",
    "marca": "BMW",
    "modelo": "S 1000 RR",
-   "versao": "RR",
-   "ano": 2022,
-   "anoFab": 2022,
-   "km": 17847,
-   "valor": 109990,
+   "versao": "Premium",
+   "ano": 2024,
+   "anoFab": 2024,
+   "km": 14000,
+   "valor": 115900,
    "valorRotulo": "Bom preço",
    "cambio": "Manual",
    "combustivel": "Gasolina",
    "zeroKm": false,
-   "loja": "Green motos",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/733254532/transform/fl_progressive,f_webp,q_70,w_600",
+   "loja": "zero47 motos",
+   "cidade": "Penha",
+   "uf": "SC",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/727969106/transform/fl_progressive,f_webp,q_70,w_600",
    "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254532/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254533/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254534/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254536/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254546/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254535/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254544/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254545/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254554/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254547/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254538/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254549/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254548/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254552/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254539/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254540/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254541/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254543/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254550/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254542/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/733254553/transform/fl_progressive,f_webp,q_70,w_600"
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969106/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969133/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969162/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969203/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969221/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969262/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969275/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969287/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969298/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969306/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969315/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969324/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969336/transform/fl_progressive,f_webp,q_70,w_600"
    ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/ba-salvador/bmw/s-1000-rr/2022/rr/detalhes/33170145",
+   "url": "https://www.mobiauto.com.br/comprar/motos/sc-penha/bmw/s-1000-rr/2024/premium/detalhes/32911055",
    "veiculo": "bmw-s1000",
    "exato": true,
-   "primeiraVez": "2026-12-10T23:25:06.285Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "primeiraVez": "2026-12-11T03:15:37.558Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
-     "em": "2026-12-10T23:25:06.285Z",
-     "valor": 109990
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-21470311",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 R R",
-   "marca": "BMW",
-   "modelo": "S 1000 R",
-   "versao": "R",
-   "ano": 2018,
-   "anoFab": 2018,
-   "km": 29000,
-   "valor": 63990,
-   "valorRotulo": "Bom preço",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "STAR MOTOS CAR",
-   "cidade": "Fortaleza",
-   "uf": "CE",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/553337212/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337212/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337153/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337162/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337169/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337174/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337187/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337201/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337219/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337230/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337241/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337252/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337261/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/ce-fortaleza/bmw/s-1000-r/2018/r/detalhes/21470311",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 63990
+     "em": "2026-12-11T03:15:37.558Z",
+     "valor": 115900
     }
    ]
   },
@@ -1206,11 +1153,56 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 66000
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-21470311",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 R R",
+   "marca": "BMW",
+   "modelo": "S 1000 R",
+   "versao": "R",
+   "ano": 2018,
+   "anoFab": 2018,
+   "km": 29000,
+   "valor": 63990,
+   "valorRotulo": "Bom preço",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "STAR MOTOS CAR",
+   "cidade": "Fortaleza",
+   "uf": "CE",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/553337212/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337212/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337153/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337162/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337169/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337174/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337187/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337201/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337219/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337230/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337241/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337252/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/553337261/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/ce-fortaleza/bmw/s-1000-r/2018/r/detalhes/21470311",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 63990
     }
    ]
   },
@@ -1260,7 +1252,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -1304,7 +1296,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -1336,7 +1328,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -1376,7 +1368,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -1421,7 +1413,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -1466,7 +1458,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -1513,7 +1505,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -1557,7 +1549,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -1602,117 +1594,11 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 66000
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-33874286",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 R R",
-   "marca": "BMW",
-   "modelo": "S 1000 R",
-   "versao": "R",
-   "ano": 2016,
-   "anoFab": 2016,
-   "km": 36000,
-   "valor": 52990,
-   "valorRotulo": "Super preço",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "Flexcar",
-   "cidade": "Serra",
-   "uf": "ES",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/749944665/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944665/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944667/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944670/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944672/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944674/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944676/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944678/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944680/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944682/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944684/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944686/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944692/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944698/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944703/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944708/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944713/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944723/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944728/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944735/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944756/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/es-serra/bmw/s-1000-r/2016/r/detalhes/33874286",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 52990
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-23771300",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 R R",
-   "marca": "BMW",
-   "modelo": "S 1000 R",
-   "versao": "R",
-   "ano": 2018,
-   "anoFab": 2017,
-   "km": 27590,
-   "valor": 63900,
-   "valorRotulo": "Bom preço",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "SUNSET MOTORS",
-   "cidade": "Itajaí",
-   "uf": "SC",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/625707689/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707689/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707692/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707699/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707702/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707713/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707717/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707722/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707727/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707730/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707734/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707742/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707744/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707748/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707750/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707755/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707757/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707759/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707764/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707771/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707778/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/sc-itajai/bmw/s-1000-r/2018/r/detalhes/23771300",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 63900
     }
    ]
   },
@@ -1761,11 +1647,159 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 53000
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-23771300",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 R R",
+   "marca": "BMW",
+   "modelo": "S 1000 R",
+   "versao": "R",
+   "ano": 2018,
+   "anoFab": 2017,
+   "km": 27590,
+   "valor": 63900,
+   "valorRotulo": "Bom preço",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "SUNSET MOTORS",
+   "cidade": "Itajaí",
+   "uf": "SC",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/625707689/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707689/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707692/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707699/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707702/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707713/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707717/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707722/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707727/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707730/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707734/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707742/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707744/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707748/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707750/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707755/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707757/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707759/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707764/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707771/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/625707778/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/sc-itajai/bmw/s-1000-r/2018/r/detalhes/23771300",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 63900
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-33874286",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 R R",
+   "marca": "BMW",
+   "modelo": "S 1000 R",
+   "versao": "R",
+   "ano": 2016,
+   "anoFab": 2016,
+   "km": 36000,
+   "valor": 52990,
+   "valorRotulo": "Super preço",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "Flexcar",
+   "cidade": "Serra",
+   "uf": "ES",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/749944665/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944665/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944667/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944670/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944672/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944674/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944676/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944678/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944680/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944682/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944684/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944686/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944692/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944698/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944703/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944708/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944713/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944723/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944728/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944735/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/749944756/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/es-serra/bmw/s-1000-r/2016/r/detalhes/33874286",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 52990
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-31357787",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 R R",
+   "marca": "BMW",
+   "modelo": "S 1000 R",
+   "versao": "R",
+   "ano": 2018,
+   "anoFab": 2018,
+   "km": 29000,
+   "valor": 65900,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "RT Motos",
+   "cidade": "Ituporanga",
+   "uf": "SC",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/698290304/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290304/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290305/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290307/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290306/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290308/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290310/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290313/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290309/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290312/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/sc-ituporanga/bmw/s-1000-r/2018/r/detalhes/31357787",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 65900
     }
    ]
   },
@@ -1809,53 +1843,11 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 66990
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-31357787",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 R R",
-   "marca": "BMW",
-   "modelo": "S 1000 R",
-   "versao": "R",
-   "ano": 2018,
-   "anoFab": 2018,
-   "km": 29000,
-   "valor": 65900,
-   "valorRotulo": "",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "RT Motos",
-   "cidade": "Ituporanga",
-   "uf": "SC",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/698290304/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290304/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290305/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290307/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290306/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290308/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290310/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290313/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290309/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/698290312/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/sc-ituporanga/bmw/s-1000-r/2018/r/detalhes/31357787",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 65900
     }
    ]
   },
@@ -1895,7 +1887,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -1946,7 +1938,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -1986,7 +1978,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -2029,54 +2021,11 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 61900
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-33483752",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 R R",
-   "marca": "BMW",
-   "modelo": "S 1000 R",
-   "versao": "R",
-   "ano": 2016,
-   "anoFab": 2015,
-   "km": 51000,
-   "valor": 71900,
-   "valorRotulo": "",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "GOMES VEICULOS ",
-   "cidade": "Itajaí",
-   "uf": "SC",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/740514107/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514107/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514111/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514115/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514120/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514124/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514128/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514130/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514134/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514137/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514138/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/sc-itajai/bmw/s-1000-r/2016/r/detalhes/33483752",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 71900
     }
    ]
   },
@@ -2115,11 +2064,54 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 67900
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-33483752",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 R R",
+   "marca": "BMW",
+   "modelo": "S 1000 R",
+   "versao": "R",
+   "ano": 2016,
+   "anoFab": 2015,
+   "km": 51000,
+   "valor": 71900,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "GOMES VEICULOS ",
+   "cidade": "Itajaí",
+   "uf": "SC",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/740514107/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514107/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514111/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514115/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514120/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514124/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514128/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514130/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514134/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514137/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/740514138/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/sc-itajai/bmw/s-1000-r/2016/r/detalhes/33483752",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 71900
     }
    ]
   },
@@ -2157,7 +2149,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:25:06.285Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:25:06.285Z",
@@ -2196,7 +2188,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -2244,7 +2236,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -2289,7 +2281,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -2334,7 +2326,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -2382,7 +2374,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -2427,7 +2419,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -2478,7 +2470,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -2519,11 +2511,91 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 73000
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-34201140",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 XR XR",
+   "marca": "BMW",
+   "modelo": "S 1000 XR",
+   "versao": "XR",
+   "ano": 2016,
+   "anoFab": 2016,
+   "km": 52254,
+   "valor": 60900,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "ASLAN MOTORS",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/758142839/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758142839/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758142850/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758142852/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758142857/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758142858/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758142863/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758142867/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/mg-belo-horizonte/bmw/s-1000-xr/2016/xr/detalhes/34201140",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 60900
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-34125022",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 XR XR",
+   "marca": "BMW",
+   "modelo": "S 1000 XR",
+   "versao": "XR",
+   "ano": 2016,
+   "anoFab": 2016,
+   "km": 40238,
+   "valor": 60900,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "ASLAN MOTORS",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/756041121/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756041121/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756041131/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756041139/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756041144/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756041148/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756041157/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756041161/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/mg-belo-horizonte/bmw/s-1000-xr/2016/xr/detalhes/34125022",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 60900
     }
    ]
   },
@@ -2571,140 +2643,11 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 56990
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-34125022",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 XR XR",
-   "marca": "BMW",
-   "modelo": "S 1000 XR",
-   "versao": "XR",
-   "ano": 2016,
-   "anoFab": 2016,
-   "km": 40238,
-   "valor": 60900,
-   "valorRotulo": "",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "ASLAN MOTORS",
-   "cidade": "Belo Horizonte",
-   "uf": "MG",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/756041121/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/756041121/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/756041131/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/756041139/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/756041144/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/756041148/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/756041157/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/756041161/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/mg-belo-horizonte/bmw/s-1000-xr/2016/xr/detalhes/34125022",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 60900
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-34201140",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 XR XR",
-   "marca": "BMW",
-   "modelo": "S 1000 XR",
-   "versao": "XR",
-   "ano": 2016,
-   "anoFab": 2016,
-   "km": 52254,
-   "valor": 60900,
-   "valorRotulo": "",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "ASLAN MOTORS",
-   "cidade": "Belo Horizonte",
-   "uf": "MG",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/758142839/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758142839/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758142850/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758142852/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758142857/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758142858/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758142863/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758142867/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/mg-belo-horizonte/bmw/s-1000-xr/2016/xr/detalhes/34201140",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 60900
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-34287319",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 XR XR",
-   "marca": "BMW",
-   "modelo": "S 1000 XR",
-   "versao": "XR",
-   "ano": 2018,
-   "anoFab": 2018,
-   "km": 44532,
-   "valor": 70900,
-   "valorRotulo": "Super preço",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "BIZELLI MOTOS",
-   "cidade": "Santa Bárbara D'Oeste",
-   "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/760722506/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722506/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722507/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722508/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722509/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722510/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722511/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722512/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722513/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722514/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722515/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722516/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722517/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722518/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722519/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722520/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722521/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/sp-santa-barbara-d-oeste/bmw/s-1000-xr/2018/xr/detalhes/34287319",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 70900
     }
    ]
   },
@@ -2749,11 +2692,96 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 67990
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-34287319",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 XR XR",
+   "marca": "BMW",
+   "modelo": "S 1000 XR",
+   "versao": "XR",
+   "ano": 2018,
+   "anoFab": 2018,
+   "km": 44532,
+   "valor": 70900,
+   "valorRotulo": "Super preço",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "BIZELLI MOTOS",
+   "cidade": "Santa Bárbara D'Oeste",
+   "uf": "SP",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/760722506/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722506/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722507/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722508/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722509/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722510/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722511/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722512/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722513/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722514/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722515/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722516/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722517/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722518/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722519/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722520/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760722521/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/sp-santa-barbara-d-oeste/bmw/s-1000-xr/2018/xr/detalhes/34287319",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 70900
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-17841379",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 XR XR",
+   "marca": "BMW",
+   "modelo": "S 1000 XR",
+   "versao": "XR",
+   "ano": 2016,
+   "anoFab": 2016,
+   "km": 25408,
+   "valor": 58900,
+   "valorRotulo": "Bom preço",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "NARDINHO MOTOS",
+   "cidade": "Araras",
+   "uf": "SP",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/453757910/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/453757910/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/453757911/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/453757912/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/sp-araras/bmw/s-1000-xr/2016/xr/detalhes/17841379",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 58900
     }
    ]
   },
@@ -2791,47 +2819,11 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 59490
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-17841379",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 XR XR",
-   "marca": "BMW",
-   "modelo": "S 1000 XR",
-   "versao": "XR",
-   "ano": 2016,
-   "anoFab": 2016,
-   "km": 25408,
-   "valor": 58900,
-   "valorRotulo": "Bom preço",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "NARDINHO MOTOS",
-   "cidade": "Araras",
-   "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/453757910/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/453757910/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/453757911/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/453757912/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/sp-araras/bmw/s-1000-xr/2016/xr/detalhes/17841379",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 58900
     }
    ]
   },
@@ -2861,7 +2853,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -2903,7 +2895,7 @@
    "veiculo": "bmw-s1000",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -2946,7 +2938,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -2982,7 +2974,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -3025,7 +3017,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -3068,7 +3060,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -3113,7 +3105,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -3164,7 +3156,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -3207,7 +3199,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -3256,7 +3248,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -3301,7 +3293,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": []
   },
   {
@@ -3337,7 +3329,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -3381,7 +3373,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -3436,7 +3428,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -3489,7 +3481,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -3535,7 +3527,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -3592,11 +3584,151 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 129900
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-23269110",
+   "fonte": "mobiauto",
+   "descricao": "Ford Ranger Cabine Simples Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
+   "marca": "Ford",
+   "modelo": "Ranger Cabine Simples",
+   "versao": "Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
+   "ano": 1997,
+   "anoFab": 1996,
+   "km": 134007,
+   "valor": null,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "GLOBAL MULTIMARCAS",
+   "cidade": "Cuiabá",
+   "uf": "MT",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/611969549/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969549/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969538/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969536/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969532/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969526/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969525/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969523/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969524/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969877/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969546/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969512/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969516/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969521/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/mt-cuiaba/ford/ranger-cabine-simples/1997/ranger-xl-4x2-4-0-v6-12v-cab-simples/detalhes/23269110",
+   "veiculo": "ford-ranger-splash",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": []
+  },
+  {
+   "id": "mobiauto-34204013",
+   "fonte": "mobiauto",
+   "descricao": "Ford Ranger Cabine Simples Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
+   "marca": "Ford",
+   "modelo": "Ranger Cabine Simples",
+   "versao": "Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
+   "ano": 1997,
+   "anoFab": 1997,
+   "km": 158747,
+   "valor": 65990,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "Everton Automoveis",
+   "cidade": "Cuiabá",
+   "uf": "MT",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/758216505/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216505/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216515/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216530/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216547/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216568/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216579/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216596/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216608/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216614/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216628/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216642/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216654/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216675/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216690/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216712/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216741/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216770/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216816/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/mt-cuiaba/ford/ranger-cabine-simples/1997/ranger-xl-4x2-4-0-v6-12v-cab-simples/detalhes/34204013",
+   "veiculo": "ford-ranger-splash",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 65990
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-34120685",
+   "fonte": "mobiauto",
+   "descricao": "Ford Ranger Cabine Simples Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
+   "marca": "Ford",
+   "modelo": "Ranger Cabine Simples",
+   "versao": "Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
+   "ano": 1997,
+   "anoFab": 1997,
+   "km": 222317,
+   "valor": 65990,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "Vmarc Multimarcas",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/755962890/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962890/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962894/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962897/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962901/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962905/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962907/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962911/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962912/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962915/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962916/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962922/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962930/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962932/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962934/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962935/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/sp-sao-paulo/ford/ranger-cabine-simples/1997/ranger-xl-4x2-4-0-v6-12v-cab-simples/detalhes/34120685",
+   "veiculo": "ford-ranger-splash",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 65990
     }
    ]
   },
@@ -3649,54 +3781,13 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 79900
     }
    ]
-  },
-  {
-   "id": "mobiauto-23269110",
-   "fonte": "mobiauto",
-   "descricao": "Ford Ranger Cabine Simples Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
-   "marca": "Ford",
-   "modelo": "Ranger Cabine Simples",
-   "versao": "Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
-   "ano": 1997,
-   "anoFab": 1996,
-   "km": 134007,
-   "valor": null,
-   "valorRotulo": "",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "GLOBAL MULTIMARCAS",
-   "cidade": "Cuiabá",
-   "uf": "MT",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/611969549/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969549/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969538/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969536/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969532/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969526/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969525/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969523/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969524/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969877/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969546/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969512/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969516/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/611969521/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/carros/mt-cuiaba/ford/ranger-cabine-simples/1997/ranger-xl-4x2-4-0-v6-12v-cab-simples/detalhes/23269110",
-   "veiculo": "ford-ranger-splash",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": []
   },
   {
    "id": "mobiauto-33193495",
@@ -3739,110 +3830,11 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 109900
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-34204013",
-   "fonte": "mobiauto",
-   "descricao": "Ford Ranger Cabine Simples Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
-   "marca": "Ford",
-   "modelo": "Ranger Cabine Simples",
-   "versao": "Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
-   "ano": 1997,
-   "anoFab": 1997,
-   "km": 158747,
-   "valor": 65990,
-   "valorRotulo": "",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "Everton Automoveis",
-   "cidade": "Cuiabá",
-   "uf": "MT",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/758216505/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216505/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216515/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216530/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216547/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216568/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216579/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216596/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216608/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216614/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216628/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216642/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216654/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216675/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216690/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216712/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216741/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216770/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/758216816/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/carros/mt-cuiaba/ford/ranger-cabine-simples/1997/ranger-xl-4x2-4-0-v6-12v-cab-simples/detalhes/34204013",
-   "veiculo": "ford-ranger-splash",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 65990
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-34120685",
-   "fonte": "mobiauto",
-   "descricao": "Ford Ranger Cabine Simples Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
-   "marca": "Ford",
-   "modelo": "Ranger Cabine Simples",
-   "versao": "Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
-   "ano": 1997,
-   "anoFab": 1997,
-   "km": 222317,
-   "valor": 65990,
-   "valorRotulo": "",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "Vmarc Multimarcas",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/755962890/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962890/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962894/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962897/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962901/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962905/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962907/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962911/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962912/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962915/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962916/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962922/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962930/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962932/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962934/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/755962935/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/carros/sp-sao-paulo/ford/ranger-cabine-simples/1997/ranger-xl-4x2-4-0-v6-12v-cab-simples/detalhes/34120685",
-   "veiculo": "ford-ranger-splash",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 65990
     }
    ]
   },
@@ -3879,7 +3871,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -3923,11 +3915,59 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 29900
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-34276650",
+   "fonte": "mobiauto",
+   "descricao": "Ford Ranger Cabine Simples Ranger XL 4x2 2.3 (Cab Simples)",
+   "marca": "Ford",
+   "modelo": "Ranger Cabine Simples",
+   "versao": "Ranger XL 4x2 2.3 (Cab Simples)",
+   "ano": 1997,
+   "anoFab": 1997,
+   "km": 220000,
+   "valor": 41990,
+   "valorRotulo": "Bom preço",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "CADU AUTO MOTOR SHOW",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/760416816/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416816/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416821/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416824/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416830/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416834/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416838/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416842/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416845/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416848/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416850/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416854/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416856/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416860/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416862/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416865/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/sp-sao-paulo/ford/ranger-cabine-simples/1997/ranger-xl-4x2-2-3-cab-simples/detalhes/34276650",
+   "veiculo": "ford-ranger-splash",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 41990
     }
    ]
   },
@@ -3976,59 +4016,11 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 44990
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-34276650",
-   "fonte": "mobiauto",
-   "descricao": "Ford Ranger Cabine Simples Ranger XL 4x2 2.3 (Cab Simples)",
-   "marca": "Ford",
-   "modelo": "Ranger Cabine Simples",
-   "versao": "Ranger XL 4x2 2.3 (Cab Simples)",
-   "ano": 1997,
-   "anoFab": 1997,
-   "km": 220000,
-   "valor": 41990,
-   "valorRotulo": "Bom preço",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "CADU AUTO MOTOR SHOW",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/760416816/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416816/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416821/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416824/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416830/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416834/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416838/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416842/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416845/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416848/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416850/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416854/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416856/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416860/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416862/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760416865/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/carros/sp-sao-paulo/ford/ranger-cabine-simples/1997/ranger-xl-4x2-2-3-cab-simples/detalhes/34276650",
-   "veiculo": "ford-ranger-splash",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 41990
     }
    ]
   },
@@ -4074,7 +4066,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -4118,7 +4110,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -4159,7 +4151,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -4215,49 +4207,11 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 110900
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-33081676",
-   "fonte": "mobiauto",
-   "descricao": "Ford Ranger Cabine Simples Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
-   "marca": "Ford",
-   "modelo": "Ranger Cabine Simples",
-   "versao": "Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
-   "ano": 1997,
-   "anoFab": 1997,
-   "km": 242000,
-   "valor": 39890,
-   "valorRotulo": "Super preço",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "FIP MULTIMARCAS",
-   "cidade": "Botucatu",
-   "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/731515117/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/731515117/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/731515110/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/731515121/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/731515113/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/731515114/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/carros/sp-botucatu/ford/ranger-cabine-simples/1997/ranger-xl-4x2-4-0-v6-12v-cab-simples/detalhes/33081676",
-   "veiculo": "ford-ranger-splash",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 39890
     }
    ]
   },
@@ -4294,7 +4248,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -4336,11 +4290,49 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 79900
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-33081676",
+   "fonte": "mobiauto",
+   "descricao": "Ford Ranger Cabine Simples Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
+   "marca": "Ford",
+   "modelo": "Ranger Cabine Simples",
+   "versao": "Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
+   "ano": 1997,
+   "anoFab": 1997,
+   "km": 242000,
+   "valor": 39890,
+   "valorRotulo": "Super preço",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "FIP MULTIMARCAS",
+   "cidade": "Botucatu",
+   "uf": "SP",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/731515117/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/731515117/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/731515110/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/731515121/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/731515113/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/731515114/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/sp-botucatu/ford/ranger-cabine-simples/1997/ranger-xl-4x2-4-0-v6-12v-cab-simples/detalhes/33081676",
+   "veiculo": "ford-ranger-splash",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 39890
     }
    ]
   },
@@ -4379,7 +4371,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -4432,7 +4424,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -4473,7 +4465,7 @@
    "veiculo": "ford-ranger-splash",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -4519,7 +4511,7 @@
    "veiculo": "chevrolet-opala",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -4553,7 +4545,7 @@
    "veiculo": "chevrolet-opala",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -4597,7 +4589,7 @@
    "veiculo": "chevrolet-opala",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -4642,59 +4634,11 @@
    "veiculo": "chevrolet-opala",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 69900
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-28905298",
-   "fonte": "mobiauto",
-   "descricao": "Chevrolet Opala Sedan Comodoro 4.1",
-   "marca": "Chevrolet",
-   "modelo": "Opala",
-   "versao": "Sedan Comodoro 4.1",
-   "ano": 1980,
-   "anoFab": 1980,
-   "km": 32027,
-   "valor": 110000,
-   "valorRotulo": "",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "Gui Automóveis",
-   "cidade": "Mogi das Cruzes",
-   "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/647731875/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731875/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731873/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731888/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731886/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731881/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731878/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731870/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731858/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731864/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731862/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731854/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731843/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731847/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731851/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731867/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/carros/sp-mogi-das-cruzes/chevrolet/opala/1980/sedan-comodoro-4-1/detalhes/28905298",
-   "veiculo": "chevrolet-opala",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 110000
     }
    ]
   },
@@ -4735,7 +4679,7 @@
    "veiculo": "chevrolet-opala",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -4788,11 +4732,59 @@
    "veiculo": "chevrolet-opala",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 250000
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-28905298",
+   "fonte": "mobiauto",
+   "descricao": "Chevrolet Opala Sedan Comodoro 4.1",
+   "marca": "Chevrolet",
+   "modelo": "Opala",
+   "versao": "Sedan Comodoro 4.1",
+   "ano": 1980,
+   "anoFab": 1980,
+   "km": 32027,
+   "valor": 110000,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "Gui Automóveis",
+   "cidade": "Mogi das Cruzes",
+   "uf": "SP",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/647731875/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731875/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731873/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731888/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731886/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731881/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731878/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731870/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731858/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731864/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731862/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731854/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731843/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731847/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731851/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/647731867/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/sp-mogi-das-cruzes/chevrolet/opala/1980/sedan-comodoro-4-1/detalhes/28905298",
+   "veiculo": "chevrolet-opala",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 110000
     }
    ]
   },
@@ -4822,7 +4814,7 @@
    "veiculo": "chevrolet-opala",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": []
   },
   {
@@ -4864,7 +4856,7 @@
    "veiculo": "chevrolet-opala",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -4911,7 +4903,7 @@
    "veiculo": "chevrolet-opala",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -4961,7 +4953,7 @@
    "veiculo": "chevrolet-opala",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -5010,7 +5002,7 @@
    "veiculo": "chevrolet-opala",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": []
   },
   {
@@ -5046,7 +5038,7 @@
    "veiculo": "chevrolet-opala",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -5078,7 +5070,7 @@
    "veiculo": "chevrolet-opala",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -5124,7 +5116,7 @@
    "veiculo": "audi-a3-8l",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -5177,7 +5169,7 @@
    "veiculo": "audi-a3-8l",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -5221,11 +5213,56 @@
    "veiculo": "audi-a3-8l",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 37500
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-6277470",
+   "fonte": "mobiauto",
+   "descricao": "Mitsubishi Eclipse GST 2.0 16V Turbo",
+   "marca": "Mitsubishi",
+   "modelo": "Eclipse",
+   "versao": "GST 2.0 16V Turbo",
+   "ano": 2011,
+   "anoFab": 2010,
+   "km": 185000,
+   "valor": 29900,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Flex",
+   "zeroKm": false,
+   "loja": "CANALLE MULTIMARCAS",
+   "cidade": "Caçador",
+   "uf": "SC",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/185133404/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/185133404/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/185133415/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/185133446/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/185133459/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/185133479/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/185133504/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/185133517/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/185133546/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/185133554/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/185133569/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/185133592/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/185133605/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/sc-cacador/mitsubishi/eclipse/2011/gst-2-0-16v-turbo/detalhes/6277470",
+   "veiculo": "mitsubishi-eclipse-gst",
+   "exato": true,
+   "primeiraVez": "2026-12-11T03:15:37.558Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-11T03:15:37.558Z",
+     "valor": 29900
     }
    ]
   },
@@ -5270,7 +5307,7 @@
    "veiculo": "chevrolet-caravan",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -5318,7 +5355,7 @@
    "veiculo": "chevrolet-caravan",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -5350,7 +5387,7 @@
    "veiculo": "chevrolet-caravan",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -5401,7 +5438,7 @@
    "veiculo": "chevrolet-caravan",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -5435,7 +5472,7 @@
    "veiculo": "vw-gol-gti",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": []
   },
   {
@@ -5462,7 +5499,7 @@
    "veiculo": "vw-gol-gti",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -5504,7 +5541,7 @@
    "veiculo": "vw-gol-gti",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -5546,7 +5583,7 @@
    "veiculo": "vw-gol-gti",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -5589,7 +5626,7 @@
    "veiculo": "ford-escort-xr3",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": []
   },
   {
@@ -5630,7 +5667,7 @@
    "veiculo": "ford-escort-xr3",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -5676,11 +5713,52 @@
    "veiculo": "ford-escort-xr3",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 30000
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-34036393",
+   "fonte": "mobiauto",
+   "descricao": "BMW 318i 318i 2.0 Sport 16v (Aut)",
+   "marca": "BMW",
+   "modelo": "318i",
+   "versao": "318i 2.0 Sport 16v (Aut)",
+   "ano": 2012,
+   "anoFab": 2012,
+   "km": 160000,
+   "valor": 49900,
+   "valorRotulo": "Super preço",
+   "cambio": "Automática",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "DN Ve�culos",
+   "cidade": "Pelotas",
+   "uf": "RS",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/753951177/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951177/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951174/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951171/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951172/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951175/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951176/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951173/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951178/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/rs-pelotas/bmw/318i/2012/318i-2-0-sport-16v-aut/detalhes/34036393",
+   "veiculo": "bmw-serie3-e36-e46",
+   "exato": false,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 49900
     }
    ]
   },
@@ -5719,101 +5797,11 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 65900
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-34036393",
-   "fonte": "mobiauto",
-   "descricao": "BMW 318i 318i 2.0 Sport 16v (Aut)",
-   "marca": "BMW",
-   "modelo": "318i",
-   "versao": "318i 2.0 Sport 16v (Aut)",
-   "ano": 2012,
-   "anoFab": 2012,
-   "km": 160000,
-   "valor": 49900,
-   "valorRotulo": "Super preço",
-   "cambio": "Automática",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "DN Ve�culos",
-   "cidade": "Pelotas",
-   "uf": "RS",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/753951177/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951177/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951174/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951171/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951172/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951175/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951176/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951173/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/753951178/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/carros/rs-pelotas/bmw/318i/2012/318i-2-0-sport-16v-aut/detalhes/34036393",
-   "veiculo": "bmw-serie3-e36-e46",
-   "exato": false,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 49900
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-31847493",
-   "fonte": "mobiauto",
-   "descricao": "BMW 318i 318ti Compact 1.9 16V",
-   "marca": "BMW",
-   "modelo": "318i",
-   "versao": "318ti Compact 1.9 16V",
-   "ano": 1995,
-   "anoFab": 1995,
-   "km": 205020,
-   "valor": 48900,
-   "valorRotulo": "",
-   "cambio": "Manual",
-   "combustivel": "Flex",
-   "zeroKm": false,
-   "loja": "Bless Motors Multimarcas",
-   "cidade": "Joinville",
-   "uf": "SC",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/708582396/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582396/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582401/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582404/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582416/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582423/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582432/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582438/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582444/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582453/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582455/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582459/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582462/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582464/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582465/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582468/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582472/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/carros/sc-joinville/bmw/318i/1995/318ti-compact-1-9-16v/detalhes/31847493",
-   "veiculo": "bmw-serie3-e36-e46",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 48900
     }
    ]
   },
@@ -5858,11 +5846,60 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 56900
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-31847493",
+   "fonte": "mobiauto",
+   "descricao": "BMW 318i 318ti Compact 1.9 16V",
+   "marca": "BMW",
+   "modelo": "318i",
+   "versao": "318ti Compact 1.9 16V",
+   "ano": 1995,
+   "anoFab": 1995,
+   "km": 205020,
+   "valor": 48900,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Flex",
+   "zeroKm": false,
+   "loja": "Bless Motors Multimarcas",
+   "cidade": "Joinville",
+   "uf": "SC",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/708582396/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582396/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582401/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582404/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582416/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582423/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582432/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582438/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582444/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582453/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582455/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582459/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582462/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582464/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582465/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582468/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/708582472/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/sc-joinville/bmw/318i/1995/318ti-compact-1-9-16v/detalhes/31847493",
+   "veiculo": "bmw-serie3-e36-e46",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 48900
     }
    ]
   },
@@ -5900,7 +5937,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -5953,7 +5990,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -5993,7 +6030,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6040,7 +6077,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6081,7 +6118,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6126,7 +6163,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6175,7 +6212,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6219,7 +6256,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6263,7 +6300,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6309,7 +6346,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6351,7 +6388,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6399,11 +6436,97 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 79990
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-32401990",
+   "fonte": "mobiauto",
+   "descricao": "BMW 325i 325ia 2.5 24V",
+   "marca": "BMW",
+   "modelo": "325i",
+   "versao": "325ia 2.5 24V",
+   "ano": 1994,
+   "anoFab": 1994,
+   "km": 148743,
+   "valor": 59900,
+   "valorRotulo": "Bom preço",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "SRV MULTIMARCAS",
+   "cidade": "Santa Rosa de Viterbo",
+   "uf": "SP",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/719717882/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717882/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717883/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717885/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717887/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717889/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717891/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717893/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717894/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717896/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717899/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/sp-santa-rosa-de-viterbo/bmw/325i/1994/325ia-2-5-24v/detalhes/32401990",
+   "veiculo": "bmw-serie3-e36-e46",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 59900
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-34291963",
+   "fonte": "mobiauto",
+   "descricao": "BMW 325i 325i 2.5 24V",
+   "marca": "BMW",
+   "modelo": "325i",
+   "versao": "325i 2.5 24V",
+   "ano": 2003,
+   "anoFab": 2003,
+   "km": 91609,
+   "valor": 70900,
+   "valorRotulo": "",
+   "cambio": "Automática",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "APEX VEICULOS",
+   "cidade": "Foz do Iguaçu",
+   "uf": "PR",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/760845434/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845434/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845443/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845446/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845449/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845451/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845458/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845468/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845473/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845479/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845483/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/pr-foz-do-iguacu/bmw/325i/2003/325i-2-5-24v/detalhes/34291963",
+   "veiculo": "bmw-serie3-e36-e46",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 70900
     }
    ]
   },
@@ -6447,135 +6570,11 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 69900
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-34291963",
-   "fonte": "mobiauto",
-   "descricao": "BMW 325i 325i 2.5 24V",
-   "marca": "BMW",
-   "modelo": "325i",
-   "versao": "325i 2.5 24V",
-   "ano": 2003,
-   "anoFab": 2003,
-   "km": 91609,
-   "valor": 70900,
-   "valorRotulo": "",
-   "cambio": "Automática",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "APEX VEICULOS",
-   "cidade": "Foz do Iguaçu",
-   "uf": "PR",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/760845434/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845434/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845443/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845446/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845449/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845451/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845458/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845468/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845473/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845479/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760845483/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/carros/pr-foz-do-iguacu/bmw/325i/2003/325i-2-5-24v/detalhes/34291963",
-   "veiculo": "bmw-serie3-e36-e46",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 70900
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-32401990",
-   "fonte": "mobiauto",
-   "descricao": "BMW 325i 325ia 2.5 24V",
-   "marca": "BMW",
-   "modelo": "325i",
-   "versao": "325ia 2.5 24V",
-   "ano": 1994,
-   "anoFab": 1994,
-   "km": 148743,
-   "valor": 59900,
-   "valorRotulo": "Bom preço",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "SRV MULTIMARCAS",
-   "cidade": "Santa Rosa de Viterbo",
-   "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/719717882/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717882/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717883/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717885/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717887/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717889/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717891/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717893/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717894/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717896/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/719717899/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/carros/sp-santa-rosa-de-viterbo/bmw/325i/1994/325ia-2-5-24v/detalhes/32401990",
-   "veiculo": "bmw-serie3-e36-e46",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 59900
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-33899709",
-   "fonte": "mobiauto",
-   "descricao": "BMW 325i 325iA 2.5 24V",
-   "marca": "BMW",
-   "modelo": "325i",
-   "versao": "325iA 2.5 24V",
-   "ano": 2008,
-   "anoFab": 2008,
-   "km": 180000,
-   "valor": 74990,
-   "valorRotulo": "",
-   "cambio": "Automática",
-   "combustivel": "Flex",
-   "zeroKm": false,
-   "loja": "Provis�o Multimarcas LTDA",
-   "cidade": "Joinville",
-   "uf": "SC",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/750559827/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750559827/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750559834/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750559838/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750559841/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750559866/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/carros/sc-joinville/bmw/325i/2008/325ia-2-5-24v/detalhes/33899709",
-   "veiculo": "bmw-serie3-e36-e46",
-   "exato": false,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 74990
     }
    ]
   },
@@ -6617,11 +6616,49 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 73890
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-33899709",
+   "fonte": "mobiauto",
+   "descricao": "BMW 325i 325iA 2.5 24V",
+   "marca": "BMW",
+   "modelo": "325i",
+   "versao": "325iA 2.5 24V",
+   "ano": 2008,
+   "anoFab": 2008,
+   "km": 180000,
+   "valor": 74990,
+   "valorRotulo": "",
+   "cambio": "Automática",
+   "combustivel": "Flex",
+   "zeroKm": false,
+   "loja": "Provis�o Multimarcas LTDA",
+   "cidade": "Joinville",
+   "uf": "SC",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/750559827/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/750559827/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/750559834/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/750559838/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/750559841/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/750559866/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/sc-joinville/bmw/325i/2008/325ia-2-5-24v/detalhes/33899709",
+   "veiculo": "bmw-serie3-e36-e46",
+   "exato": false,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 74990
     }
    ]
   },
@@ -6660,7 +6697,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6715,7 +6752,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6749,7 +6786,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6802,7 +6839,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6855,7 +6892,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6899,7 +6936,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6948,7 +6985,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -6991,7 +7028,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7034,7 +7071,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7087,7 +7124,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7135,7 +7172,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7179,7 +7216,7 @@
    "veiculo": "bmw-serie3-e36-e46",
    "exato": false,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7223,7 +7260,7 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7263,7 +7300,7 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7302,7 +7339,7 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7348,54 +7385,11 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 51900
-    }
-   ]
-  },
-  {
-   "id": "mobiauto-32208403",
-   "fonte": "mobiauto",
-   "descricao": "Yamaha YZF R1 1000 cc",
-   "marca": "Yamaha",
-   "modelo": "YZF R1",
-   "versao": "1000 cc",
-   "ano": 2013,
-   "anoFab": 2013,
-   "km": 54000,
-   "valor": 41900,
-   "valorRotulo": "Bom preço",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "MR MOTOS",
-   "cidade": "Goiânia",
-   "uf": "GO",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/716324219/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324219/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324225/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324229/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324232/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324236/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324240/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324246/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324250/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324256/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324266/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/go-goiania/yamaha/yzf-r1/2013/1000-cc/detalhes/32208403",
-   "veiculo": "yamaha-r1-r6",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 41900
     }
    ]
   },
@@ -7432,7 +7426,7 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7478,11 +7472,54 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 39500
+    }
+   ]
+  },
+  {
+   "id": "mobiauto-32208403",
+   "fonte": "mobiauto",
+   "descricao": "Yamaha YZF R1 1000 cc",
+   "marca": "Yamaha",
+   "modelo": "YZF R1",
+   "versao": "1000 cc",
+   "ano": 2013,
+   "anoFab": 2013,
+   "km": 54000,
+   "valor": 41900,
+   "valorRotulo": "Bom preço",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "MR MOTOS",
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/716324219/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324219/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324225/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324229/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324232/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324236/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324240/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324246/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324250/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324256/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/716324266/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/go-goiania/yamaha/yzf-r1/2013/1000-cc/detalhes/32208403",
+   "veiculo": "yamaha-r1-r6",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 41900
     }
    ]
   },
@@ -7521,7 +7558,7 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7565,7 +7602,7 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7605,7 +7642,7 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7652,7 +7689,7 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7690,7 +7727,7 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7728,7 +7765,7 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7760,7 +7797,7 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7805,7 +7842,7 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7853,7 +7890,7 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7893,7 +7930,7 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T23:07:31.978Z",
@@ -7933,7 +7970,7 @@
    "veiculo": "yamaha-r1-r6",
    "exato": true,
    "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": []
   }
  ]

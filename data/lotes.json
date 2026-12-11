@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-10T23:25:06.285Z",
+ "atualizadoEm": "2026-12-11T03:15:37.558Z",
  "fontes": {
   "freitas": {
    "coleta": true,
    "ok": true,
-   "analisados": 45,
+   "analisados": 46,
    "erros": []
   },
   "copart": {
@@ -57,7 +57,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8224/FOTOS/017/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -110,7 +110,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8224/FOTOS/207/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -159,7 +159,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8224/FOTOS/304/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -218,7 +218,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/018/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -233,8 +233,8 @@
    "lote": "031",
    "descricao": "HONDA/CIVIC LXS FLEX, 08/08, PLACA: N__-___0, GASOL/ALC, CINZA",
    "ano": 2008,
-   "valor": 21500,
-   "valorTexto": "R$ 21.500,00",
+   "valor": 22000,
+   "valorTexto": "R$ 22.000,00",
    "valorRotulo": "Maior lance",
    "condicao": "FINANCEIRA",
    "status": "ABERTO PARA LANCES",
@@ -270,11 +270,15 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/031/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
      "valor": 21500
+    },
+    {
+     "em": "2026-12-11T03:15:37.558Z",
+     "valor": 22000
     }
    ]
   },
@@ -323,7 +327,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/045/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -340,7 +344,7 @@
    "ano": 2014,
    "valor": 33000,
    "valorTexto": "R$ 33.000,00",
-   "valorRotulo": "Lance Inicial",
+   "valorRotulo": "Maior lance",
    "condicao": "FINANCEIRA",
    "status": "ABERTO PARA LANCES",
    "data": "2026-12-12",
@@ -370,7 +374,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/169/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -423,7 +427,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/241/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -479,7 +483,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/275/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -530,7 +534,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/302/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -560,7 +564,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8230/FOTOS/093/LT093_01.JPG"
    ],
    "primeiraVez": "2026-12-10T23:25:06.285Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": []
   },
   {
@@ -585,7 +589,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8230/FOTOS/177/LT177_01.JPG"
    ],
    "primeiraVez": "2026-12-10T23:25:06.285Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": []
   },
   {
@@ -595,8 +599,8 @@
    "lote": "040",
    "descricao": "I/FORD RANGER XLSCD2D4A, 25/26, PLACA: U__-___0, DIESEL, AZUL",
    "ano": 2026,
-   "valor": 62000,
-   "valorTexto": "R$ 62.000,00",
+   "valor": 65000,
+   "valorTexto": "R$ 65.000,00",
    "valorRotulo": "Maior lance",
    "condicao": "SEGURADORA · SINISTRO/MÉDIA MONTA",
    "status": "ABERTO PARA LANCES",
@@ -632,11 +636,15 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/040/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
      "valor": 62000
+    },
+    {
+     "em": "2026-12-11T03:15:37.558Z",
+     "valor": 65000
     }
    ]
   },
@@ -682,7 +690,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/220/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -738,7 +746,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8229/FOTOS/065/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -790,7 +798,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8224/FOTOS/315/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -842,7 +850,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/005/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -888,7 +896,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8224/FOTOS/057/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -933,7 +941,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8224/FOTOS/058/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -982,7 +990,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8216/FOTOS/077/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
