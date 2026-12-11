@@ -701,9 +701,6 @@
       const fotosHtml = `<div class="veiculo-capa sem-foto" data-capa="${esc(v.id)}" data-modo="${modo}">
           <img referrerpolicy="no-referrer" alt="" hidden>
           <span class="capa-vazia">${v.tipo === 'moto' ? ICONE_MOTO : ICONE_CARRO}<em>Sem fotos ainda</em></span>
-          <button class="foto-seta ant" type="button" aria-label="Anúncio anterior" hidden>‹</button>
-          <button class="foto-seta prox" type="button" aria-label="Próximo anúncio" hidden>›</button>
-          <span class="foto-cont"></span>
           <span class="capa-legenda"></span>
         </div>`;
       const precos = d.ativos.filter((l) => l.veiculo === v.id && l.valor != null);
@@ -731,42 +728,41 @@
     }).join('');
   }
 
+  // Atalhos da vitrine: um botão por modelo da lista, sem fotos (cada anúncio aparece uma vez, na grade).
+  function chipsModelos(veiculos, modo, atual) {
+    const d = estado.dados[modo];
+    return veiculos.map((v) => {
+      const doModelo = d.ativos.filter((l) => l.veiculo === v.id);
+      const exatos = doModelo.filter((l) => l.exato !== false);
+      const vals = (exatos.length ? exatos : doModelo).map((l) => l.valor).filter((x) => x != null);
+      const menor = vals.length ? Math.min(...vals) : null;
+      return `<button type="button" class="chip-modelo${atual === v.id ? ' ativo' : ''}${doModelo.length ? '' : ' zerado'}" data-chip="${esc(v.id)}" aria-pressed="${atual === v.id}">
+        <span class="chip-ico">${v.tipo === 'moto' ? ICONE_MOTO : ICONE_CARRO}</span>
+        <span class="chip-nome">${esc(v.nome)}<small>${menor != null ? `a partir de ${esc(reais.format(menor))}` : (doModelo.length ? 'sem preço' : 'nenhum agora')}</small></span>
+        <b>${doModelo.length}</b>
+      </button>`;
+    }).join('');
+  }
+
   // Capa do cartão do modelo: uma foto por vez, uma por anúncio, em ordem
   // (ano certo primeiro, depois do mais antigo para o mais novo e do mais barato para o mais caro).
   function montarCapa(capa) {
-    const lista = estado.dados[capa.dataset.modo].ativos
-      .filter((l) => l.veiculo === capa.dataset.capa && fotosDe(l).length)
+    // Só uma foto de capa por modelo (o anúncio do ano certo mais barato); os outros ficam na grade.
+    const l = estado.dados[capa.dataset.modo].ativos
+      .filter((x) => x.veiculo === capa.dataset.capa && fotosDe(x).length)
       .sort((a, b) => (b.exato !== false) - (a.exato !== false)
-        || (a.ano || 9999) - (b.ano || 9999)
-        || (a.valor ?? Infinity) - (b.valor ?? Infinity));
-    if (!lista.length) return;
+        || (a.valor ?? Infinity) - (b.valor ?? Infinity))[0];
+    if (!l) return;
     const img = $('img', capa);
-    const cont = $('.foto-cont', capa);
-    const legenda = $('.capa-legenda', capa);
-    const nome = (l) => l.titulo || quebrarDescricao(l.descricao).titulo;
-    let i = 0;
+    const nome = l.titulo || quebrarDescricao(l.descricao).titulo;
     capa.classList.remove('sem-foto');
     img.hidden = false;
     img.addEventListener('load', () => img.classList.add('carregou'));
-    const mostrar = (n) => {
-      i = (n + lista.length) % lista.length;
-      const l = lista[i];
-      img.classList.remove('carregou');
-      img.src = fotosDe(l)[0];
-      img.alt = nome(l);
-      cont.textContent = lista.length > 1 ? `${i + 1}/${lista.length}` : '';
-      legenda.innerHTML = `<b>${esc(l.valor != null ? reais.format(l.valor) : 'Preço não informado')}</b>${esc([l.ano, l.uf || NOMES_FONTE[l.fonte]].filter(Boolean).join(' · '))}`;
-      capa.title = `${nome(l)} · ${fotosDe(l).length} fotos`;
-      if (lista.length > 1) new Image().src = fotosDe(lista[(i + 1) % lista.length])[0];
-    };
-    mostrar(0);
-    if (lista.length > 1) {
-      $$('.foto-seta', capa).forEach((b) => { b.hidden = false; });
-      $('.foto-seta.ant', capa).addEventListener('click', (e) => { e.stopPropagation(); mostrar(i - 1); });
-      $('.foto-seta.prox', capa).addEventListener('click', (e) => { e.stopPropagation(); mostrar(i + 1); });
-      deslizar(capa, (dir) => mostrar(i + dir));
-    }
-    img.addEventListener('click', () => abrirFicha(lista[i]));
+    img.src = fotosDe(l)[0];
+    img.alt = nome;
+    capa.title = nome;
+    $('.capa-legenda', capa).innerHTML = `<b>${esc(l.valor != null ? reais.format(l.valor) : 'Preço não informado')}</b>${esc([l.ano, l.uf || NOMES_FONTE[l.fonte]].filter(Boolean).join(' · '))}`;
+    img.addEventListener('click', () => abrirFicha(l));
   }
 
   function ligarModelos(cont) {
@@ -831,8 +827,13 @@
     }
 
     const topo = $('#modelos-topo');
-    topo.innerHTML = htmlModelos(estado.cfg.veiculos.filter((v) => !f.tipo || v.tipo === f.tipo), modo);
-    ligarModelos(topo);
+    topo.innerHTML = chipsModelos(estado.cfg.veiculos.filter((v) => !f.tipo || v.tipo === f.tipo), modo, f.veiculo);
+    $$('[data-chip]', topo).forEach((b) => b.addEventListener('click', () => {
+      const id = b.dataset.chip;
+      Object.assign(f, f.veiculo === id ? { veiculo: '', versao: '' } : { veiculo: id, marca: '', versao: '', parecidos: true });
+      salvarFiltros();
+      renderVitrine();
+    }));
 
     const info = d.info;
     $('#info-24h').innerHTML = info.atualizadoEm

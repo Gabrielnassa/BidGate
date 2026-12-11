@@ -263,6 +263,17 @@ async function coletarAnuncios(cfg, veiculos) {
       }
     }
   }
+  // A mesma loja às vezes publica o mesmo carro duas vezes: fica só um (o com mais fotos).
+  const unicos = new Map();
+  for (const a of encontrados.values()) {
+    const chave = [a.veiculo, a.ano, a.km, a.valor, normalizar(a.loja), normalizar(a.cidade)].join('|');
+    const ja = unicos.get(chave);
+    if (!ja || a.imagens.length > ja.imagens.length) unicos.set(chave, a);
+  }
+  const repetidos = encontrados.size - unicos.size;
+  if (repetidos) console.log(`[mobiauto] ${repetidos} anúncio(s) repetido(s) removido(s)`);
+  const manter = new Set(unicos.values());
+  for (const [id, a] of encontrados) if (!manter.has(a)) encontrados.delete(id);
   return { encontrados, fontes: { mobiauto: { coleta: true, ok: pedidos > 0, analisados, erros } } };
 }
 
