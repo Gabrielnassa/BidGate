@@ -33,7 +33,7 @@
       abaAtivos: 'Anunciados',
       filtro1: 'Estado',
       todos1: 'Todo o Brasil',
-      aviso: 'A Mobiauto é lida automaticamente. OLX, Webmotors e Mercado Livre bloqueiam leitura automática: os botões de cada modelo abrem a busca pronta no site deles.',
+      aviso: 'A Mobiauto é lida automaticamente. OLX, Webmotors e Mercado Livre bloqueiam leitura automática: em Minha lista, cada modelo tem o botão com a busca pronta no site deles.',
       secao: 'Anúncios encontrados',
       unidade: ['anúncio', 'anúncios'],
       ordens: [['novos', 'Entraram por último'], ['menor', 'Menor preço'], ['maior', 'Maior preço'], ['ano', 'Mais antigos (ano)'], ['km', 'Menos rodados']],
@@ -45,7 +45,7 @@
       abaAtivos: 'Ativos',
       filtro1: 'Leiloeiro',
       todos1: 'Todos os leiloeiros',
-      aviso: 'Copart e Sodré Santoro bloqueiam leitura automática: os botões de cada modelo abrem a busca pronta no site deles, e você pode fixar um lote de lá em Minha lista.',
+      aviso: 'Copart e Sodré Santoro bloqueiam leitura automática: em Minha lista, cada modelo tem o botão com a busca pronta no site deles, e dá para fixar um lote de lá.',
       secao: 'Lotes encontrados',
       unidade: ['lote', 'lotes'],
       ordens: [['data', 'Leilão mais próximo'], ['novos', 'Entraram por último'], ['menor', 'Menor valor'], ['maior', 'Maior valor'], ['ano', 'Mais antigos (ano)']],
@@ -809,10 +809,6 @@
         $('#ver-parecidos')?.addEventListener('click', () => { f.parecidos = true; salvarFiltros(); renderVitrine(); });
       }
     }
-
-    const topo = $('#modelos-topo');
-    topo.innerHTML = htmlModelos(estado.cfg.veiculos.filter((v) => !f.tipo || v.tipo === f.tipo), modo);
-    ligarModelos(topo);
 
     const info = d.info;
     $('#info-24h').innerHTML = info.atualizadoEm
