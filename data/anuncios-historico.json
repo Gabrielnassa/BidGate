@@ -1,6 +1,93 @@
 {
- "atualizadoEm": "2026-12-11T03:15:37.558Z",
+ "atualizadoEm": "2026-12-11T03:23:50.332Z",
  "lotes": [
+  {
+   "id": "mobiauto-32911055",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 RR Premium",
+   "marca": "BMW",
+   "modelo": "S 1000 RR",
+   "versao": "Premium",
+   "ano": 2024,
+   "anoFab": 2024,
+   "km": 14000,
+   "valor": 115900,
+   "valorRotulo": "Bom preço",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "zero47 motos",
+   "cidade": "Penha",
+   "uf": "SC",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/727969106/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969106/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969133/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969162/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969203/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969221/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969262/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969275/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969287/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969298/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969306/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969315/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969324/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/727969336/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/sc-penha/bmw/s-1000-rr/2024/premium/detalhes/32911055",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-11T03:15:37.558Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-11T03:15:37.558Z",
+     "valor": 115900
+    }
+   ],
+   "saiuEm": "2026-12-11T03:23:50.332Z"
+  },
+  {
+   "id": "mobiauto-34294331",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 R R",
+   "marca": "BMW",
+   "modelo": "S 1000 R",
+   "versao": "R",
+   "ano": 2019,
+   "anoFab": 2019,
+   "km": 16243,
+   "valor": 69900,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "zeroKm": false,
+   "loja": "D Barros Motos",
+   "cidade": "Fortaleza",
+   "uf": "CE",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/760910381/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910381/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910382/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910384/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910385/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910388/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910386/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/ce-fortaleza/bmw/s-1000-r/2019/r/detalhes/34294331",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-10T23:07:31.978Z",
+   "atualizadoEm": "2026-12-11T03:15:37.558Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-10T23:07:31.978Z",
+     "valor": 69900
+    }
+   ],
+   "saiuEm": "2026-12-11T03:23:50.332Z"
+  },
   {
    "id": "mobiauto-33170145",
    "fonte": "mobiauto",
@@ -55,70 +142,6 @@
     }
    ],
    "saiuEm": "2026-12-11T03:15:37.558Z"
-  },
-  {
-   "id": "mobiauto-23242300",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 RR RR",
-   "marca": "BMW",
-   "modelo": "S 1000 RR",
-   "versao": "RR",
-   "ano": 2016,
-   "anoFab": 2015,
-   "km": 35000,
-   "valor": 76900,
-   "valorRotulo": "",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "WOLF MOTOS",
-   "cidade": "Caxias do Sul",
-   "uf": "RS",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/611479858/transform/fl_progressive,f_webp,q_70,w_600",
-   "url": "https://www.mobiauto.com.br/comprar/motos/rs-caxias-do-sul/bmw/s-1000-rr/2016/rr/detalhes/23242300",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:07:31.978Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 76900
-    }
-   ],
-   "saiuEm": "2026-12-10T23:25:06.285Z"
-  },
-  {
-   "id": "mobiauto-29091862",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 R R",
-   "marca": "BMW",
-   "modelo": "S 1000 R",
-   "versao": "R",
-   "ano": 2015,
-   "anoFab": 2015,
-   "km": 35000,
-   "valor": 50000,
-   "valorRotulo": "",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "zeroKm": false,
-   "loja": "CARECA MOTO SPORT",
-   "cidade": "Rio Claro",
-   "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/651535387/transform/fl_progressive,f_webp,q_70,w_600",
-   "url": "https://www.mobiauto.com.br/comprar/motos/sp-rio-claro/bmw/s-1000-r/2015/r/detalhes/29091862",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-10T23:07:31.978Z",
-   "atualizadoEm": "2026-12-10T23:07:31.978Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-10T23:07:31.978Z",
-     "valor": 50000
-    }
-   ],
-   "saiuEm": "2026-12-10T23:25:06.285Z"
   }
  ]
 }

@@ -210,6 +210,8 @@ function converterMobiauto(d, links, urlBusca) {
     valorRotulo: SELOS_PRECO[d.priceTag] || '',
     cambio: t.transmission?.name || '',
     combustivel: t.fuel?.name || '',
+    carroceria: t.bodystyle?.name || '',
+    portas: t.doors || null,
     zeroKm: !!d.deal0km,
     loja: d.dealer?.name || '',
     cidade: loc.city || '',

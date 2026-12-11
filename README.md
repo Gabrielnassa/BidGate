@@ -4,6 +4,9 @@ Site pessoal que acompanha carros e motos específicos **à venda no Brasil** (l
 
 - **Anúncios**: carros e motos da lista à venda, com foto, preço, km, câmbio, loja e cidade. Abas *Anunciados* e *Histórico* (anúncios que saíram do ar, com o último preço). Mostra quando o preço baixa.
 - **Leilões**: lotes com foto, lance, data do leilão, condição (financeira, sinistro…) e final da placa. Abas *Ativos* e *Histórico*.
+- **Filtros** Marca → Modelo → Versão, cada opção com a contagem. Em *Filtros avançados* ficam Estado/Leiloeiro e Tipo.
+- **Ficha**: clique num card para abrir o detalhe com todas as fotos, a ficha (versão, ano, km, câmbio, carroceria, loja, cidade, primeira e última vez visto) e o histórico de preço.
+- **Preço por modelo**: o cartão de cada modelo da lista mostra a faixa de preço (menor a maior) e a média dos anúncios.
 - **Minha lista**: os modelos procurados, cada um com botões que abrem a busca pronta na Mobiauto, OLX, Mercado Livre, Freitas, Copart e Sodré.
 - **Favoritos**: lotes marcados com a estrela (ficam no seu navegador).
 - **Fixar lote**: cole um lote da Copart ou da Sodré para ele aparecer junto com os outros.

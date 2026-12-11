@@ -66,7 +66,20 @@
         <input type="search" class="campo busca" id="f-texto" placeholder="Buscar versão, cidade, loja ou texto">
       </div>
 
-      <div class="filtros">
+      <div class="filtros filtros-principais">
+        <label class="filtro"><span>Marca</span>
+          <select class="campo" id="f-marca"></select></label>
+        <label class="filtro"><span>Modelo</span>
+          <select class="campo" id="f-veiculo"></select></label>
+        <label class="filtro"><span>Versão</span>
+          <select class="campo" id="f-versao"></select></label>
+        <div class="filtro-botoes">
+          <button class="botao-sec" id="bt-avancados" type="button" aria-expanded="false" aria-controls="avancados">
+            <svg viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtros avançados<b id="n-avancados"></b></button>
+          <button class="botao-sec leve" id="f-limpar" type="button">Limpar</button>
+        </div>
+      </div>
+      <div class="filtros avancados" id="avancados" hidden>
         <label class="filtro"><span id="rotulo-grupo">Estado</span>
           <select class="campo" id="f-grupo"></select></label>
         <label class="filtro"><span>Tipo</span>
@@ -75,8 +88,6 @@
             <option value="carro">Só carros</option>
             <option value="moto">Só motos</option>
           </select></label>
-        <label class="filtro"><span>Veículo</span>
-          <select class="campo" id="f-veiculo"></select></label>
       </div>
 
       <p class="linha-info" id="info-24h"></p>
@@ -173,20 +184,18 @@
   </nav>
 
   <template id="tpl-card">
-    <article class="card">
+    <article class="card" tabindex="0">
       <div class="card-foto">
         <img loading="lazy" referrerpolicy="no-referrer" alt="">
         <span class="selo selo-fonte"></span>
         <span class="selo selo-estado"></span>
-        <button class="foto-seta ant" type="button" aria-label="Foto anterior">‹</button>
-        <button class="foto-seta prox" type="button" aria-label="Próxima foto">›</button>
         <span class="foto-cont"></span>
       </div>
       <div class="card-corpo">
-        <h3 class="card-titulo"><a class="card-link" target="_blank" rel="noopener"></a></h3>
+        <h3 class="card-titulo"></h3>
         <p class="card-desc"></p>
-        <p class="card-cond"></p>
         <div class="card-valor"><strong></strong><span></span></div>
+        <p class="card-cond"></p>
         <p class="card-lote mono"></p>
         <div class="card-rodape">
           <span class="card-data"></span>
@@ -198,6 +207,41 @@
       </div>
     </article>
   </template>
+
+  <div class="ficha-fundo" id="ficha" hidden>
+    <div class="ficha" role="dialog" aria-modal="true" aria-labelledby="fi-titulo">
+      <header class="fi-topo">
+        <div class="fi-cab">
+          <h2 id="fi-titulo"></h2>
+          <div class="fi-preco"><strong id="fi-preco"></strong><span id="fi-rotulo"></span><em id="fi-var"></em></div>
+        </div>
+        <button class="gal-fechar" id="fi-fechar" type="button" aria-label="Fechar">✕</button>
+      </header>
+      <div class="fi-corpo">
+        <div class="fi-fotos">
+          <div class="fi-foto" id="fi-foto">
+            <img id="fi-img" referrerpolicy="no-referrer" alt="" title="Clique para ver em tela cheia">
+            <button class="gal-seta ant" id="fi-ant" type="button" aria-label="Foto anterior">‹</button>
+            <button class="gal-seta prox" id="fi-prox" type="button" aria-label="Próxima foto">›</button>
+            <span class="foto-cont" id="fi-cont"></span>
+          </div>
+          <div class="fi-minis" id="fi-minis"></div>
+        </div>
+        <aside class="fi-dados">
+          <h3>Ficha</h3>
+          <table class="fi-tabela"><tbody id="fi-tabela"></tbody></table>
+          <div id="fi-hist-bloco">
+            <h3>Histórico de preço</h3>
+            <ul class="fi-hist" id="fi-hist"></ul>
+          </div>
+          <div class="fi-acoes">
+            <a class="botao" id="fi-link" target="_blank" rel="noopener"></a>
+            <button class="botao-sec fav-ficha" id="fi-fav" type="button"><svg viewBox="0 0 24 24"><path d="m12 4 2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 16.4l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z"/></svg> Favoritar</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
 
   <div class="galeria" id="galeria" hidden role="dialog" aria-modal="true" aria-label="Fotos">
     <div class="gal-topo">
