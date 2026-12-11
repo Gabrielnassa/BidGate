@@ -518,14 +518,14 @@
       const faixa = v.anoMin || v.anoMax ? `${v.anoMin || '…'}–${v.anoMax || 'hoje'}` : 'qualquer ano';
       const links = linksModelo(v, modo).map(([k, url]) =>
         `<a class="botao" target="_blank" rel="noopener" href="${esc(url)}"><i class="ponto" style="background:${COR_FONTE[k] || '#fff'}"></i>${esc(NOME_CURTO[k] || NOMES_FONTE[k] || k)} ↗</a>`).join('');
-      const comFoto = d.ativos
-        .filter((l) => l.veiculo === v.id && fotosDe(l).length)
-        .sort((a, b) => (b.exato !== false) - (a.exato !== false) || fotosDe(b).length - fotosDe(a).length)
-        .slice(0, 4);
-      const fotosHtml = comFoto.length
-        ? `<div class="veiculo-fotos n${comFoto.length}">${comFoto.map((l) =>
-            `<button type="button" data-galeria="${esc(l.id)}" title="${esc(l.titulo || l.descricao)} · ${fotosDe(l).length} fotos"><img loading="lazy" referrerpolicy="no-referrer" src="${esc(fotosDe(l)[0])}" alt=""><span>${fotosDe(l).length}</span></button>`).join('')}</div>`
-        : '';
+      const fotosHtml = `<div class="veiculo-capa sem-foto" data-capa="${esc(v.id)}" data-modo="${modo}">
+          <img referrerpolicy="no-referrer" alt="" hidden>
+          <span class="capa-vazia">${v.tipo === 'moto' ? ICONE_MOTO : ICONE_CARRO}<em>Sem fotos ainda</em></span>
+          <button class="foto-seta ant" type="button" aria-label="Anúncio anterior" hidden>‹</button>
+          <button class="foto-seta prox" type="button" aria-label="Próximo anúncio" hidden>›</button>
+          <span class="foto-cont"></span>
+          <span class="capa-legenda"></span>
+        </div>`;
       const num = exatos
         ? `<b>${exatos}</b>${exatos === 1 ? um : varios}`
         : parec ? `<b>0</b>+${parec} fora do ano` : '<b>0</b>nenhum agora';
@@ -544,12 +544,46 @@
     }).join('');
   }
 
+  // Capa do cartão do modelo: uma foto por vez, uma por anúncio, em ordem
+  // (ano certo primeiro, depois do mais antigo para o mais novo e do mais barato para o mais caro).
+  function montarCapa(capa) {
+    const lista = estado.dados[capa.dataset.modo].ativos
+      .filter((l) => l.veiculo === capa.dataset.capa && fotosDe(l).length)
+      .sort((a, b) => (b.exato !== false) - (a.exato !== false)
+        || (a.ano || 9999) - (b.ano || 9999)
+        || (a.valor ?? Infinity) - (b.valor ?? Infinity));
+    if (!lista.length) return;
+    const img = $('img', capa);
+    const cont = $('.foto-cont', capa);
+    const legenda = $('.capa-legenda', capa);
+    const nome = (l) => l.titulo || quebrarDescricao(l.descricao).titulo;
+    let i = 0;
+    capa.classList.remove('sem-foto');
+    img.hidden = false;
+    img.addEventListener('load', () => img.classList.add('carregou'));
+    const mostrar = (n) => {
+      i = (n + lista.length) % lista.length;
+      const l = lista[i];
+      img.classList.remove('carregou');
+      img.src = fotosDe(l)[0];
+      img.alt = nome(l);
+      cont.textContent = lista.length > 1 ? `${i + 1}/${lista.length}` : '';
+      legenda.textContent = [l.ano, l.valor != null ? reais.format(l.valor) : '', l.uf || NOMES_FONTE[l.fonte]].filter(Boolean).join(' · ');
+      capa.title = `${nome(l)} · ${fotosDe(l).length} fotos`;
+      if (lista.length > 1) new Image().src = fotosDe(lista[(i + 1) % lista.length])[0];
+    };
+    mostrar(0);
+    if (lista.length > 1) {
+      $$('.foto-seta', capa).forEach((b) => { b.hidden = false; });
+      $('.foto-seta.ant', capa).addEventListener('click', (e) => { e.stopPropagation(); mostrar(i - 1); });
+      $('.foto-seta.prox', capa).addEventListener('click', (e) => { e.stopPropagation(); mostrar(i + 1); });
+      deslizar(capa, (dir) => mostrar(i + dir));
+    }
+    img.addEventListener('click', () => { const l = lista[i]; abrirGaleria(fotosDe(l), 0, nome(l), l.url); });
+  }
+
   function ligarModelos(cont) {
-    $$('[data-galeria]', cont).forEach((b) => b.addEventListener('click', () => {
-      const l = Object.values(estado.dados).flatMap((d) => d.ativos).find((x) => x.id === b.dataset.galeria);
-      if (l) abrirGaleria(fotosDe(l), 0, l.titulo || quebrarDescricao(l.descricao).titulo, l.url);
-    }));
-    $$('.veiculo-fotos img', cont).forEach((im) => im.addEventListener('error', () => im.closest('button').remove()));
+    $$('[data-capa]', cont).forEach(montarCapa);
     $$('[data-ver]', cont).forEach((a) => a.addEventListener('click', (ev) => {
       const modo = a.dataset.modo;
       const f = filtrosPorModo[modo];

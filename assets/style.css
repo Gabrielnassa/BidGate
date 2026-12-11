@@ -256,14 +256,26 @@ body.travado { overflow: hidden; }
   background: var(--superficie); border: 1px solid var(--borda); border-radius: var(--raio);
   padding: 16px; display: grid; gap: 12px;
 }
-.veiculo-fotos { display: grid; gap: 4px; margin: -16px -16px 0; border-radius: var(--raio) var(--raio) 0 0; overflow: hidden; height: 128px; }
-.veiculo-fotos.n2 { grid-template-columns: 1fr 1fr; }
-.veiculo-fotos.n3 { grid-template-columns: 2fr 1fr 1fr; }
-.veiculo-fotos.n4 { grid-template-columns: 2fr 1fr 1fr 1fr; }
-.veiculo-fotos button { position: relative; padding: 0; border: 0; background: #0a0c11; cursor: zoom-in; overflow: hidden; }
-.veiculo-fotos img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .25s; }
-.veiculo-fotos button:hover img { transform: scale(1.05); }
-.veiculo-fotos span { position: absolute; right: 6px; bottom: 6px; font-size: 10px; font-family: var(--mono); background: rgba(5,6,8,.75); color: var(--texto-2); padding: 1px 6px; border-radius: 99px; }
+.veiculo-capa {
+  position: relative; margin: -16px -16px 0; height: 170px; overflow: hidden;
+  border-radius: var(--raio) var(--raio) 0 0; background: #0a0c11; user-select: none;
+}
+.veiculo-capa img { width: 100%; height: 100%; object-fit: cover; display: block; cursor: zoom-in; opacity: 0; transition: opacity .25s; }
+.veiculo-capa img.carregou { opacity: 1; }
+.veiculo-capa:hover .foto-seta { opacity: 1; }
+.capa-vazia { display: none; }
+.veiculo-capa.sem-foto .capa-vazia {
+  position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 6px;
+  color: var(--texto-3); font-size: 12px;
+}
+.capa-vazia svg { width: 30px; height: 30px; color: var(--borda-forte); }
+.capa-vazia em { font-style: normal; }
+.capa-legenda {
+  position: absolute; left: 10px; bottom: 10px; font-size: 12px; font-weight: 500;
+  background: rgba(5, 6, 8, .78); padding: 3px 9px; border-radius: 99px;
+}
+.capa-legenda:empty { display: none; }
+.veiculo-capa .foto-cont { right: 10px; top: 10px; bottom: auto; }
 .veiculo-topo { display: flex; gap: 12px; align-items: flex-start; }
 .veiculo-ico { width: 38px; height: 38px; border-radius: 9px; display: grid; place-items: center; background: var(--estoril-brilho); color: var(--estoril-claro); flex: none; }
 .veiculo-ico svg { width: 20px; height: 20px; }
@@ -321,7 +333,7 @@ body.travado { overflow: hidden; }
   .foto-seta { opacity: .85; width: 28px; height: 28px; font-size: 18px; line-height: 26px; }
   .gal-palco { padding: 8px; }
   .gal-seta { display: none; }
-  .veiculo-fotos { height: 110px; }
+  .veiculo-capa { height: 150px; }
   .menu-celular {
     display: grid; grid-template-columns: repeat(4, 1fr);
     position: fixed; inset: auto 0 0 0; z-index: 10;
