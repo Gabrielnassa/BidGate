@@ -150,23 +150,6 @@ select.campo {
 .linha-info .mais { color: var(--verde); }
 .linha-info .menos { color: var(--vermelho); }
 .ico-p { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
-.chips-modelos { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
-.chip-modelo {
-  font: inherit; color: var(--texto); text-align: left; cursor: pointer;
-  display: flex; align-items: center; gap: 10px; padding: 9px 12px;
-  background: var(--superficie); border: 1px solid var(--borda); border-radius: var(--raio);
-  transition: border-color .15s, background .15s;
-}
-.chip-modelo:hover { border-color: var(--borda-forte); }
-.chip-modelo.ativo { border-color: var(--estoril); background: var(--estoril-brilho); }
-.chip-modelo.zerado { opacity: .5; }
-.chip-ico { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; background: var(--estoril-brilho); color: var(--estoril-claro); flex: none; }
-.chip-ico svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.chip-nome { flex: 1; min-width: 0; font-size: 13.5px; font-weight: 500; line-height: 1.25; }
-.chip-nome small { display: block; font-size: 12px; font-weight: 400; color: var(--estoril-claro); margin-top: 2px; }
-.chip-modelo.zerado .chip-nome small { color: var(--texto-3); }
-.chip-modelo b { font-size: 16px; font-weight: 600; color: var(--texto-2); }
-.chip-modelo.ativo b { color: #fff; }
 .divisor { border: 0; border-top: 1px solid var(--borda); margin: 22px 0; }
 
 .contagem { color: var(--texto-2); font-size: 15px; }
@@ -429,8 +412,6 @@ body.travado { overflow: hidden; }
   .alternar em { display: none; }
   .barra-dir { justify-content: space-between; }
   .lista-veiculos { grid-template-columns: 1fr; }
-  .chips-modelos { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 72%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 4px; }
-  .chip-modelo { scroll-snap-align: start; }
   .lista-veiculos.compacta { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 86%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
   .lista-veiculos.compacta .veiculo { scroll-snap-align: start; }
   .form-fixar { grid-template-columns: 1fr; }

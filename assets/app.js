@@ -728,22 +728,6 @@
     }).join('');
   }
 
-  // Atalhos da vitrine: um botão por modelo da lista, sem fotos (cada anúncio aparece uma vez, na grade).
-  function chipsModelos(veiculos, modo, atual) {
-    const d = estado.dados[modo];
-    return veiculos.map((v) => {
-      const doModelo = d.ativos.filter((l) => l.veiculo === v.id);
-      const exatos = doModelo.filter((l) => l.exato !== false);
-      const vals = (exatos.length ? exatos : doModelo).map((l) => l.valor).filter((x) => x != null);
-      const menor = vals.length ? Math.min(...vals) : null;
-      return `<button type="button" class="chip-modelo${atual === v.id ? ' ativo' : ''}${doModelo.length ? '' : ' zerado'}" data-chip="${esc(v.id)}" aria-pressed="${atual === v.id}">
-        <span class="chip-ico">${v.tipo === 'moto' ? ICONE_MOTO : ICONE_CARRO}</span>
-        <span class="chip-nome">${esc(v.nome)}<small>${menor != null ? `a partir de ${esc(reais.format(menor))}` : (doModelo.length ? 'sem preço' : 'nenhum agora')}</small></span>
-        <b>${doModelo.length}</b>
-      </button>`;
-    }).join('');
-  }
-
   // Capa do cartão do modelo: uma foto por vez, uma por anúncio, em ordem
   // (ano certo primeiro, depois do mais antigo para o mais novo e do mais barato para o mais caro).
   function montarCapa(capa) {
@@ -827,13 +811,8 @@
     }
 
     const topo = $('#modelos-topo');
-    topo.innerHTML = chipsModelos(estado.cfg.veiculos.filter((v) => !f.tipo || v.tipo === f.tipo), modo, f.veiculo);
-    $$('[data-chip]', topo).forEach((b) => b.addEventListener('click', () => {
-      const id = b.dataset.chip;
-      Object.assign(f, f.veiculo === id ? { veiculo: '', versao: '' } : { veiculo: id, marca: '', versao: '', parecidos: true });
-      salvarFiltros();
-      renderVitrine();
-    }));
+    topo.innerHTML = htmlModelos(estado.cfg.veiculos.filter((v) => !f.tipo || v.tipo === f.tipo), modo);
+    ligarModelos(topo);
 
     const info = d.info;
     $('#info-24h').innerHTML = info.atualizadoEm
