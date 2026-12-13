@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-13T00:10:45.639Z",
+ "atualizadoEm": "2026-12-13T13:28:43.216Z",
  "fontes": {
   "freitas": {
    "coleta": true,
@@ -14,8 +14,8 @@
    "coleta": false
   }
  },
- "entraram24h": 6,
- "sairam24h": 15,
+ "entraram24h": 0,
+ "sairam24h": 11,
  "lotes": [
   {
    "id": "freitas-8230-93",
@@ -39,7 +39,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8230/FOTOS/093/LT093_01.JPG"
    ],
    "primeiraVez": "2026-12-10T23:25:06.285Z",
-   "atualizadoEm": "2026-12-13T00:10:45.639Z",
+   "atualizadoEm": "2026-12-13T13:28:43.216Z",
    "historicoValor": [
     {
      "em": "2026-12-12T08:13:42.636Z",
@@ -94,7 +94,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-12T08:13:42.636Z",
-   "atualizadoEm": "2026-12-13T00:10:45.639Z",
+   "atualizadoEm": "2026-12-13T13:28:43.216Z",
    "historicoValor": [
     {
      "em": "2026-12-12T08:13:42.636Z",
@@ -145,7 +145,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-12T08:13:42.636Z",
-   "atualizadoEm": "2026-12-13T00:10:45.639Z",
+   "atualizadoEm": "2026-12-13T13:28:43.216Z",
    "historicoValor": [
     {
      "em": "2026-12-12T08:13:42.636Z",
@@ -195,7 +195,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-12T08:13:42.636Z",
-   "atualizadoEm": "2026-12-13T00:10:45.639Z",
+   "atualizadoEm": "2026-12-13T13:28:43.216Z",
    "historicoValor": [
     {
      "em": "2026-12-12T08:13:42.636Z",
@@ -242,7 +242,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8229/FOTOS/122/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-12T08:13:42.636Z",
-   "atualizadoEm": "2026-12-13T00:10:45.639Z",
+   "atualizadoEm": "2026-12-13T13:28:43.216Z",
    "historicoValor": [
     {
      "em": "2026-12-12T08:13:42.636Z",
@@ -297,7 +297,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8229/FOTOS/201/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-12T08:13:42.636Z",
-   "atualizadoEm": "2026-12-13T00:10:45.639Z",
+   "atualizadoEm": "2026-12-13T13:28:43.216Z",
    "historicoValor": [
     {
      "em": "2026-12-12T08:13:42.636Z",
@@ -353,7 +353,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8229/FOTOS/065/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-13T00:10:45.639Z",
+   "atualizadoEm": "2026-12-13T13:28:43.216Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
@@ -368,8 +368,8 @@
    "lote": "020",
    "descricao": "GM/CARAVAN COMODORO SL/E, 88/88, PLACA: F__-___1, ALCOOL, VERDE",
    "ano": 1988,
-   "valor": 22000,
-   "valorTexto": "R$ 22.000,00",
+   "valor": 30000,
+   "valorTexto": "R$ 30.000,00",
    "valorRotulo": "Maior lance",
    "condicao": "FROTA",
    "status": "ABERTO PARA LANCES",
@@ -399,11 +399,15 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-12T08:13:42.636Z",
-   "atualizadoEm": "2026-12-13T00:10:45.639Z",
+   "atualizadoEm": "2026-12-13T13:28:43.216Z",
    "historicoValor": [
     {
      "em": "2026-12-12T08:13:42.636Z",
      "valor": 22000
+    },
+    {
+     "em": "2026-12-13T13:28:43.216Z",
+     "valor": 30000
     }
    ]
   }
