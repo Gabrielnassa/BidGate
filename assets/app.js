@@ -218,7 +218,7 @@
 
   // ---------------------------------------------------------------- filtros
 
-  const padraoFiltros = (modo) => ({ texto: '', marca: '', modelo: '', veiculo: '', versao: '', grupo: '', tipo: '', parecidos: true, ordem: MODOS[modo].ordens[0][0] });
+  const padraoFiltros = (modo) => ({ texto: '', marca: '', modelo: '', veiculo: '', versao: '', km: '', grupo: '', tipo: '', parecidos: true, ordem: MODOS[modo].ordens[0][0] });
   const salvos = ler(CHAVE_FILTROS, {});
   const filtrosPorModo = {
     anuncios: { ...padraoFiltros('anuncios'), ...(salvos.anuncios || {}), texto: '', veiculo: '' },
@@ -289,6 +289,7 @@
       if (f.veiculo && l.veiculo !== f.veiculo) return false;
       if (!ig.includes('modelo') && f.modelo && chaveModelo(l) !== f.modelo) return false;
       if (!ig.includes('versao') && f.versao && versaoDe(l) !== f.versao) return false;
+      if (!ig.includes('km') && f.km && estado.modo === 'anuncios' && !(kmConfiavel(l) && l.km <= Number(f.km))) return false;
       if (!ig.includes('tipo') && f.tipo && veiculoPorId(l.veiculo)?.tipo !== f.tipo) return false;
       if (q) {
         const alvo = semAcento([l.titulo, l.descricao, l.condicao, l.lote, l.loja, l.cidade, l.uf, l.cambio,
@@ -315,8 +316,9 @@
     }[f.ordem] || porNovos;
     return [...lista].sort(fn);
   }
-  // km 0 ou 1 costuma significar "não informado"
-  const kmValido = (l) => (l.km > 10 ? l.km : Infinity);
+  // km 0 ou 1 costuma ser "não informado"; menos de 1.000 km num carro com mais de um ano costuma ser erro de digitação.
+  const kmConfiavel = (l) => l.km > 10 && (l.km >= 1000 || (l.ano && l.ano >= new Date().getFullYear() - 1));
+  const kmValido = (l) => (kmConfiavel(l) ? l.km : Infinity);
 
   function opcoes(sel, todos, pares, atual, manter = true) {
     if (manter && atual && !pares.some(([k]) => k === atual)) pares = [...pares, [atual, atual, 0]];
@@ -357,6 +359,19 @@
     const porVersao = aplicar(base, 'versao');
     const versoes = [...contarPor(porVersao, versaoDe)].sort((a, b) => a[0].localeCompare(b[0])).map(([k, n]) => [k, k, n]);
     f.versao = opcoes($('#f-versao'), `Todas as versões (${porVersao.length})`, versoes, f.versao);
+
+    // Quilometragem (só nos anúncios; lote de leilão não informa km)
+    const comKm = estado.modo === 'anuncios';
+    $('#filtro-km').hidden = !comKm;
+    $('.filtros-principais').classList.toggle('sem-km', !comKm);
+    if (comKm) {
+      const porKm = aplicar(base, 'km');
+      const faixas = [20000, 50000, 80000, 100000, 150000, 200000]
+        .map((n) => [String(n), `Até ${numero.format(n)} km`, porKm.filter((l) => kmConfiavel(l) && l.km <= n).length]);
+      f.km = opcoes($('#f-km'), `Qualquer km (${porKm.length})`, faixas, f.km, false);
+    } else {
+      f.km = '';
+    }
 
     $('#rotulo-grupo').textContent = m.filtro1;
     const porGrupo = aplicar(base, 'grupo');
@@ -446,7 +461,7 @@
       return {
         anuncio, v,
         titulo: l.titulo || tituloAnuncio(l),
-        km: l.km > 10 ? `${numero.format(l.km)} km` : 'Km não informado',
+        km: l.km > 10 ? `${numero.format(l.km)} km${kmConfiavel(l) ? '' : ' (?)'}` : 'Km não informado',
         local: [l.cidade, l.uf].filter(Boolean).join('/'),
       };
     }
@@ -923,8 +938,14 @@
   $('#f-modelo').addEventListener('change', (e) => { Object.assign(F(), { modelo: e.target.value, versao: '' }); salvarFiltros(); renderVitrine(); });
   $('#f-lista').addEventListener('click', () => { F().veiculo = ''; renderVitrine(); });
   $('#f-versao').addEventListener('change', (e) => { F().versao = e.target.value; salvarFiltros(); renderVitrine(); });
+  $('#f-km').addEventListener('change', (e) => {
+    const f = F();
+    f.km = e.target.value;
+    if (f.km) f.ordem = 'km'; // com limite de km, mostra primeiro os menos rodados
+    salvarFiltros(); renderVitrine();
+  });
   $('#f-limpar').addEventListener('click', () => {
-    Object.assign(F(), { texto: '', marca: '', modelo: '', veiculo: '', versao: '', grupo: '', tipo: '' });
+    Object.assign(F(), { texto: '', marca: '', modelo: '', veiculo: '', versao: '', km: '', grupo: '', tipo: '' });
     salvarFiltros(); renderVitrine();
   });
   $('#bt-avancados').addEventListener('click', () => {
