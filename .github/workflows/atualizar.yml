@@ -2,7 +2,7 @@ name: Atualizar lotes e publicar
 
 on:
   schedule:
-    - cron: "17 */4 * * *"   # a cada 4 horas (horário UTC)
+    - cron: "17 * * * *"   # de hora em hora (o GitHub costuma pular algumas rodadas)
   workflow_dispatch:          # botão "Run workflow" na aba Actions
   push:
 

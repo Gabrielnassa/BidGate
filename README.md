@@ -15,9 +15,9 @@ Site pessoal que acompanha carros e motos específicos **à venda no Brasil** (l
 
 | Site | Como funciona |
 |---|---|
-| Mobiauto (anúncios) | Lida automaticamente a cada 4 horas. Para modelos com muitos anúncios, o coletor pergunta ano a ano dentro da faixa da lista. |
+| Mobiauto (anúncios) | Lida automaticamente de hora em hora. Para modelos com muitos anúncios, o coletor pergunta ano a ano dentro da faixa da lista. |
 | OLX, Mercado Livre, Webmotors | Bloqueiam leitura automática. O site gera o link de busca pronto. |
-| Freitas | Lida automaticamente a cada 4 horas pelo GitHub Actions (`scripts/coletar.mjs`). |
+| Freitas | Lida automaticamente de hora em hora pelo GitHub Actions (`scripts/coletar.mjs`). |
 | Copart | O site bloqueia leitura automática. O radar gera o link de busca pronto; lotes interessantes você fixa à mão. |
 | Sodré Santoro | Mesmo caso da Copart. |
 
@@ -30,7 +30,7 @@ O lote que casa com o modelo **e** com a faixa de ano aparece direto. O que casa
 3. Vá em **Actions → “Atualizar lotes e publicar” → Run workflow**.
 4. Quando terminar, o link aparece em **Settings → Pages** (algo como `https://SEU-USUARIO.github.io/BidGate/`).
 
-A partir daí o próprio GitHub atualiza os lotes e republica o site a cada 4 horas. Agendamentos só rodam na branch padrão do repositório.
+A partir daí o próprio GitHub atualiza os lotes e republica o site de hora em hora (o GitHub às vezes atrasa ou pula uma rodada). Agendamentos só rodam na branch padrão do repositório.
 
 ## Mudar a lista de veículos
 

@@ -144,6 +144,8 @@ function casar(lote, veiculos) {
       (v.anoMin && (!lote.ano || lote.ano < v.anoMin)) ||
       (v.anoMax && (!lote.ano || lote.ano > v.anoMax));
     if (!foraDoAno) return { veiculo: v.id, exato: true };
+    // Modelos com ano fixo (ex.: Eclipse GST só existiu nos anos 90): fora da faixa é cadastro errado.
+    if (v.descartarForaDoAno) continue;
     parecido ??= { veiculo: v.id, exato: false };
   }
   return parecido;

@@ -1,5 +1,5 @@
 {
-  "_leia": "Lista de veículos acompanhados. 'buscas' são os termos enviados aos leiloeiros; 'mobiauto' são as páginas de modelo na Mobiauto (tipo/marca/modelo, como aparecem no endereço do site). 'padrao' é uma expressão regular aplicada à descrição (em MAIÚSCULAS, sem acentos e sem pontuação). Fora de anoMin/anoMax o item vira 'fora do ano'. 'sugestao': true marca itens extras que você pode apagar. 'destaque' (opcional) marca com um selo os itens cuja descrição casa com a expressão.",
+  "_leia": "Lista de veículos acompanhados. 'buscas' são os termos enviados aos leiloeiros; 'mobiauto' são as páginas de modelo na Mobiauto (tipo/marca/modelo, como aparecem no endereço do site). 'padrao' é uma expressão regular aplicada à descrição (em MAIÚSCULAS, sem acentos e sem pontuação). Fora de anoMin/anoMax o item vira 'fora do ano'. 'sugestao': true marca itens extras que você pode apagar. 'destaque' (opcional) marca com um selo os itens cuja descrição casa com a expressão. 'descartarForaDoAno': true joga fora (em vez de marcar 'fora do ano') os anúncios fora da faixa, para modelos que só existiram naqueles anos.",
   "leiloeiros": {
     "freitas": {
       "nome": "Freitas Leiloeiro",
@@ -160,8 +160,46 @@
         "carros/mitsubishi/eclipse"
       ],
       "padrao": "\\bECLIPSE\\b(?! CR)(?! CROSS).*\\b(GST|GSX|TURBO)\\b",
+      "anoMin": 1990,
+      "anoMax": 1999,
+      "descartarForaDoAno": true,
       "destaque": "GSX",
       "destaqueNome": "GSX 4x4"
+    },
+    {
+      "id": "mitsubishi-lancer-evo",
+      "nome": "Mitsubishi Lancer Evolution",
+      "marca": "Mitsubishi",
+      "tipo": "carro",
+      "geracao": "Evo VII a Evo X",
+      "busca": "lancer evolution",
+      "buscas": [
+        "lancer"
+      ],
+      "mobiauto": [
+        "carros/mitsubishi/lancer-evolution"
+      ],
+      "padrao": "\\bLANCER (EVOLUTION|EVO)\\b"
+    },
+    {
+      "id": "mitsubishi-lancer",
+      "nome": "Mitsubishi Lancer",
+      "marca": "Mitsubishi",
+      "tipo": "carro",
+      "geracao": "Lancer e Sportback · 2000–2019",
+      "busca": "lancer",
+      "buscas": [
+        "lancer"
+      ],
+      "mobiauto": [
+        "carros/mitsubishi/lancer",
+        "carros/mitsubishi/lancer-sportback"
+      ],
+      "padrao": "\\bLANCER\\b(?! EVOLUTION)(?! EVO\\b)",
+      "anoMin": 2000,
+      "anoMax": 2019,
+      "destaque": "RALLIART|\\bGT\\b",
+      "destaqueNome": "GT / Ralliart"
     },
     {
       "id": "chevrolet-caravan",
@@ -236,7 +274,7 @@
         "carros/bmw/328i",
         "carros/bmw/m3"
       ],
-      "padrao": "BMW.*\\b3[1-3][0-9] ?(I|CI|TI|IA)?\\b|\\bM3\\b",
+      "padrao": "BMW.*\\b3[1-3][0-9] ?(I|IA|CI|TI|IS)\\b|\\bM3\\b",
       "anoMin": 1992,
       "anoMax": 2006,
       "sugestao": true

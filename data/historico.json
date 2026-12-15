@@ -1,6 +1,45 @@
 {
- "atualizadoEm": "2026-12-14T06:27:04.973Z",
+ "atualizadoEm": "2026-12-15T05:10:25.686Z",
  "lotes": [
+  {
+   "id": "freitas-8230-93",
+   "fonte": "freitas",
+   "leilaoId": "8230",
+   "lote": "093",
+   "descricao": "HONDA/CIVIC LXL FLEX, 10/11, PLACA: L__-___3, GASOL/ALC, CINZA",
+   "ano": 2011,
+   "valor": 21000,
+   "valorTexto": "R$ 21.000,00",
+   "valorRotulo": "Maior lance",
+   "condicao": "SEGURADORA · SINISTRO/MÉDIA MONTA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-14",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8230&loteNumero=93",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8230/FOTOS/093/LT093_01.JPG",
+   "veiculo": "civic-ej1",
+   "exato": false,
+   "imagens": [
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8230/FOTOS/093/LT093_01.JPG"
+   ],
+   "primeiraVez": "2026-12-10T23:25:06.285Z",
+   "atualizadoEm": "2026-12-14T06:27:04.973Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-12T08:13:42.636Z",
+     "valor": 18000
+    },
+    {
+     "em": "2026-12-13T00:10:45.639Z",
+     "valor": 19500
+    },
+    {
+     "em": "2026-12-14T06:27:04.973Z",
+     "valor": 21000
+    }
+   ],
+   "saiuEm": "2026-12-15T05:06:07.979Z"
+  },
   {
    "id": "freitas-8216-18",
    "fonte": "freitas",

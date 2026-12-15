@@ -29,7 +29,7 @@
   const MODOS = {
     anuncios: {
       titulo: 'Anúncios no Brasil',
-      sub: 'Carros e motos da sua lista à venda em lojas e com particulares. Atualizado a cada 4 horas.',
+      sub: 'Carros e motos da sua lista à venda em lojas e com particulares. Atualizado de hora em hora.',
       abaAtivos: 'Anunciados',
       filtro1: 'Estado',
       todos1: 'Todo o Brasil',
@@ -41,7 +41,7 @@
     },
     leiloes: {
       titulo: 'Leilões',
-      sub: 'Lotes da sua lista na Freitas, Copart e Sodré Santoro. A Freitas é lida automaticamente a cada 4 horas.',
+      sub: 'Lotes da sua lista na Freitas, Copart e Sodré Santoro. A Freitas é lida automaticamente de hora em hora.',
       abaAtivos: 'Ativos',
       filtro1: 'Leiloeiro',
       todos1: 'Todos os leiloeiros',
@@ -280,15 +280,16 @@
 
   function aplicar(lista, ignorar = '') {
     const f = F();
+    const ig = [].concat(ignorar);
     const q = semAcento(f.texto);
     return lista.filter((l) => {
       if (!f.parecidos && l.exato === false) return false;
-      if (ignorar !== 'grupo' && f.grupo && grupoDe(l) !== f.grupo) return false;
-      if (ignorar !== 'marca' && f.marca && marcaDe(l) !== f.marca) return false;
+      if (!ig.includes('grupo') && f.grupo && grupoDe(l) !== f.grupo) return false;
+      if (!ig.includes('marca') && f.marca && marcaDe(l) !== f.marca) return false;
       if (f.veiculo && l.veiculo !== f.veiculo) return false;
-      if (ignorar !== 'modelo' && f.modelo && chaveModelo(l) !== f.modelo) return false;
-      if (ignorar !== 'versao' && f.versao && versaoDe(l) !== f.versao) return false;
-      if (ignorar !== 'tipo' && f.tipo && veiculoPorId(l.veiculo)?.tipo !== f.tipo) return false;
+      if (!ig.includes('modelo') && f.modelo && chaveModelo(l) !== f.modelo) return false;
+      if (!ig.includes('versao') && f.versao && versaoDe(l) !== f.versao) return false;
+      if (!ig.includes('tipo') && f.tipo && veiculoPorId(l.veiculo)?.tipo !== f.tipo) return false;
       if (q) {
         const alvo = semAcento([l.titulo, l.descricao, l.condicao, l.lote, l.loja, l.cidade, l.uf, l.cambio,
           veiculoPorId(l.veiculo)?.nome, NOMES_FONTE[l.fonte]].filter(Boolean).join(' '));
@@ -337,11 +338,11 @@
     const base = estado.aba[estado.modo] === 'ativos' ? d.ativos : d.passados;
 
     // Marca → Modelo → Versão, cada um com a contagem do que sobra com os outros filtros.
-    const porMarca = aplicar(base, 'marca');
+    const porMarca = aplicar(base, ['marca', 'modelo', 'versao']);
     const marcas = [...contarPor(porMarca, marcaDe)].sort((a, b) => a[0].localeCompare(b[0])).map(([k, n]) => [k, k, n]);
     f.marca = opcoes($('#f-marca'), `Todas as marcas (${porMarca.length})`, marcas, f.marca);
 
-    const porModelo = aplicar(base, 'modelo');
+    const porModelo = aplicar(base, ['modelo', 'versao']);
     const nomes = new Map();
     porModelo.forEach((l) => { const k = chaveModelo(l); if (k && !nomes.has(k)) nomes.set(k, modeloDe(l)); });
     const modelos = [...contarPor(porModelo, chaveModelo)]
