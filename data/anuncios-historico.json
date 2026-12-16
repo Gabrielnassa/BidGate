@@ -1,6 +1,186 @@
 {
- "atualizadoEm": "2026-12-15T05:13:53.938Z",
+ "atualizadoEm": "2026-12-16T02:28:31.316Z",
  "lotes": [
+  {
+   "id": "mobiauto-34294331",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 R R",
+   "marca": "BMW",
+   "modelo": "S 1000 R",
+   "versao": "R",
+   "ano": 2019,
+   "anoFab": 2019,
+   "km": 16243,
+   "valor": 69900,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "carroceria": "Esportiva",
+   "portas": null,
+   "zeroKm": false,
+   "loja": "D Barros Motos",
+   "cidade": "Fortaleza",
+   "uf": "CE",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/760910381/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910381/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910382/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910384/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910385/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910388/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910386/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/ce-fortaleza/bmw/s-1000-r/2019/r/detalhes/34294331",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-15T05:13:53.938Z",
+   "atualizadoEm": "2026-12-15T05:13:53.938Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-15T05:13:53.938Z",
+     "valor": 69900
+    }
+   ],
+   "saiuEm": "2026-12-16T02:28:31.316Z"
+  },
+  {
+   "id": "mobiauto-33992700",
+   "fonte": "mobiauto",
+   "descricao": "Mitsubishi Lancer 2.0 16V",
+   "marca": "Mitsubishi",
+   "modelo": "Lancer",
+   "versao": "2.0 16V",
+   "ano": 2012,
+   "anoFab": 2012,
+   "km": 120000,
+   "valor": 54900,
+   "valorRotulo": "Bom preço",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "carroceria": "Sedan",
+   "portas": 4,
+   "zeroKm": false,
+   "loja": "Het Veiculos",
+   "cidade": "Canoas",
+   "uf": "RS",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/752782871/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752782871/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752782802/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752782850/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752782810/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752782826/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752782832/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752782838/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752782819/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752782857/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752782863/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752782880/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/rs-canoas/mitsubishi/lancer/2012/2-0-16v/detalhes/33992700",
+   "veiculo": "mitsubishi-lancer",
+   "exato": true,
+   "primeiraVez": "2026-12-15T05:06:07.979Z",
+   "atualizadoEm": "2026-12-15T05:13:53.938Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-15T05:06:07.979Z",
+     "valor": 54900
+    }
+   ],
+   "saiuEm": "2026-12-16T02:28:31.316Z"
+  },
+  {
+   "id": "mobiauto-34293588",
+   "fonte": "mobiauto",
+   "descricao": "Mitsubishi Lancer 2.0 16V",
+   "marca": "Mitsubishi",
+   "modelo": "Lancer",
+   "versao": "2.0 16V",
+   "ano": 2016,
+   "anoFab": 2015,
+   "km": 96000,
+   "valor": 66900,
+   "valorRotulo": "Bom preço",
+   "cambio": "CVT",
+   "combustivel": "Flex",
+   "carroceria": "Sedan",
+   "portas": 4,
+   "zeroKm": false,
+   "loja": "Gongra Multimarcas",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/760890793/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760890793/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/pr-curitiba/mitsubishi/lancer/2016/2-0-16v/detalhes/34293588",
+   "veiculo": "mitsubishi-lancer",
+   "exato": true,
+   "primeiraVez": "2026-12-15T05:06:07.979Z",
+   "atualizadoEm": "2026-12-15T05:13:53.938Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-15T05:06:07.979Z",
+     "valor": 66900
+    }
+   ],
+   "saiuEm": "2026-12-16T02:28:31.316Z"
+  },
+  {
+   "id": "mobiauto-34282920",
+   "fonte": "mobiauto",
+   "descricao": "Mitsubishi Lancer 2.0 16V HL-T CVT",
+   "marca": "Mitsubishi",
+   "modelo": "Lancer",
+   "versao": "2.0 16V HL-T CVT",
+   "ano": 2019,
+   "anoFab": 2018,
+   "km": 107490,
+   "valor": 69900,
+   "valorRotulo": "Super preço",
+   "cambio": "Automática",
+   "combustivel": "Gasolina",
+   "carroceria": "Sedan",
+   "portas": 4,
+   "zeroKm": false,
+   "loja": "BALDO MOTORS",
+   "cidade": "Jundiaí",
+   "uf": "SP",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/760593316/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593316/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593319/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593322/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593325/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593330/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593336/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593339/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593343/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593350/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593356/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593367/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593369/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593373/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593386/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593395/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593400/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593407/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760593413/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/sp-jundiai/mitsubishi/lancer/2019/2-0-16v-hl-t-cvt/detalhes/34282920",
+   "veiculo": "mitsubishi-lancer",
+   "exato": true,
+   "primeiraVez": "2026-12-15T05:06:07.979Z",
+   "atualizadoEm": "2026-12-15T05:13:53.938Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-15T05:06:07.979Z",
+     "valor": 69900
+    }
+   ],
+   "saiuEm": "2026-12-16T02:28:31.316Z"
+  },
   {
    "id": "mobiauto-29091862",
    "fonte": "mobiauto",
@@ -191,51 +371,6 @@
     }
    ],
    "saiuEm": "2026-12-15T05:06:07.979Z"
-  },
-  {
-   "id": "mobiauto-33896515",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 R R",
-   "marca": "BMW",
-   "modelo": "S 1000 R",
-   "versao": "R",
-   "ano": 2017,
-   "anoFab": 2016,
-   "km": 12851,
-   "valor": 65000,
-   "valorRotulo": "",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "carroceria": "Esportiva",
-   "portas": null,
-   "zeroKm": false,
-   "loja": "Km 13 Motos",
-   "cidade": "Botucatu",
-   "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/750456394/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456394/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456433/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456465/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456494/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456512/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456529/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456558/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456582/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456605/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/sp-botucatu/bmw/s-1000-r/2017/r/detalhes/33896515",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-13T13:28:43.216Z",
-   "atualizadoEm": "2026-12-13T13:28:43.216Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-13T13:28:43.216Z",
-     "valor": 65000
-    }
-   ],
-   "saiuEm": "2026-12-14T06:27:04.973Z"
   },
   {
    "id": "mobiauto-32498459",

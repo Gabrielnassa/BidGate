@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-15T05:10:25.686Z",
+ "atualizadoEm": "2026-12-16T02:28:31.316Z",
  "fontes": {
   "freitas": {
    "coleta": true,
    "ok": true,
-   "analisados": 33,
+   "analisados": 19,
    "erros": []
   },
   "copart": {
@@ -14,161 +14,9 @@
    "coleta": false
   }
  },
- "entraram24h": 3,
- "sairam24h": 2,
+ "entraram24h": 5,
+ "sairam24h": 4,
  "lotes": [
-  {
-   "id": "freitas-8228-207",
-   "fonte": "freitas",
-   "leilaoId": "8228",
-   "lote": "207",
-   "descricao": "HONDA/CIVIC LXS FLEX, 09/09, PLACA: K__-___4, GASOL/ALC, CINZA",
-   "ano": 2009,
-   "valor": 14000,
-   "valorTexto": "R$ 14.000,00",
-   "valorRotulo": "Lance Inicial",
-   "condicao": "SEGURADORA · SINISTRO/MÉDIA MONTA",
-   "status": "ABERTO PARA LANCES",
-   "data": "2026-12-15",
-   "hora": "10:00",
-   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8228&loteNumero=207",
-   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_01.JPG",
-   "veiculo": "civic-ej1",
-   "exato": false,
-   "imagens": [
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_01.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_02.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_03.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_04.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_05.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_06.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_07.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_08.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_09.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_10.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_11.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_12.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_13.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_14.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_15.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_16.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_17.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_18.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_19.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_20.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LT207_21.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/207/LTFOTO_KM.JPG"
-   ],
-   "primeiraVez": "2026-12-12T08:13:42.636Z",
-   "atualizadoEm": "2026-12-15T05:10:25.686Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-12T08:13:42.636Z",
-     "valor": 14000
-    }
-   ]
-  },
-  {
-   "id": "freitas-8228-268",
-   "fonte": "freitas",
-   "leilaoId": "8228",
-   "lote": "268",
-   "descricao": "HONDA/CIVIC LXR, 14/15, PLACA: F__-___4, GASOL/ALC, CINZA",
-   "ano": 2015,
-   "valor": 24000,
-   "valorTexto": "R$ 24.000,00",
-   "valorRotulo": "Lance Inicial",
-   "condicao": "SEGURADORA · SINISTRO/MÉDIA MONTA",
-   "status": "ABERTO PARA LANCES",
-   "data": "2026-12-15",
-   "hora": "10:00",
-   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8228&loteNumero=268",
-   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_01.JPG",
-   "veiculo": "civic-ej1",
-   "exato": false,
-   "imagens": [
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_01.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_02.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_03.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_04.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_05.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_06.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_07.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_08.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_09.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_10.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_11.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_12.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_13.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_14.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_15.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_16.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_17.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_18.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_19.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_20.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LT268_21.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/268/LTFOTO_KM.JPG"
-   ],
-   "primeiraVez": "2026-12-12T08:13:42.636Z",
-   "atualizadoEm": "2026-12-15T05:10:25.686Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-12T08:13:42.636Z",
-     "valor": 24000
-    }
-   ]
-  },
-  {
-   "id": "freitas-8228-370",
-   "fonte": "freitas",
-   "leilaoId": "8228",
-   "lote": "370",
-   "descricao": "HONDA/CIVIC LXR, 14/15, PLACA: P__-___4, GASOL/ALC, CINZA",
-   "ano": 2015,
-   "valor": 30000,
-   "valorTexto": "R$ 30.000,00",
-   "valorRotulo": "Maior lance",
-   "condicao": "SEGURADORA · SINISTRO/PEQUENA MONTA",
-   "status": "ABERTO PARA LANCES",
-   "data": "2026-12-15",
-   "hora": "10:00",
-   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8228&loteNumero=370",
-   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_01.JPG",
-   "veiculo": "civic-ej1",
-   "exato": false,
-   "imagens": [
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_01.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_02.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_03.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_04.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_05.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_06.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_07.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_08.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_09.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_10.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_11.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_12.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_13.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_14.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_15.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_16.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_17.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_18.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_19.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LT370_20.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8228/FOTOS/370/LTFOTO_KM.JPG"
-   ],
-   "primeiraVez": "2026-12-12T08:13:42.636Z",
-   "atualizadoEm": "2026-12-15T05:10:25.686Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-12T08:13:42.636Z",
-     "valor": 30000
-    }
-   ]
-  },
   {
    "id": "freitas-8229-13",
    "fonte": "freitas",
@@ -178,7 +26,7 @@
    "ano": 2007,
    "valor": 19000,
    "valorTexto": "R$ 19.000,00",
-   "valorRotulo": "Lance Inicial",
+   "valorRotulo": "Maior lance",
    "condicao": "FINANCEIRA",
    "status": "ABERTO PARA LANCES",
    "data": "2026-12-16",
@@ -212,7 +60,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8229/FOTOS/013/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-15T05:06:07.979Z",
-   "atualizadoEm": "2026-12-15T05:10:25.686Z",
+   "atualizadoEm": "2026-12-16T02:28:31.316Z",
    "historicoValor": [
     {
      "em": "2026-12-15T05:06:07.979Z",
@@ -227,8 +75,8 @@
    "lote": "122",
    "descricao": "HONDA/CIVIC LXR, 13/14, PLACA: O__-___6, GASOL/ALC, CINZA",
    "ano": 2014,
-   "valor": 31000,
-   "valorTexto": "R$ 31.000,00",
+   "valor": 37500,
+   "valorTexto": "R$ 37.500,00",
    "valorRotulo": "Maior lance",
    "condicao": "FINANCEIRA",
    "status": "ABERTO PARA LANCES",
@@ -259,11 +107,15 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8229/FOTOS/122/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-12T08:13:42.636Z",
-   "atualizadoEm": "2026-12-15T05:10:25.686Z",
+   "atualizadoEm": "2026-12-16T02:28:31.316Z",
    "historicoValor": [
     {
      "em": "2026-12-12T08:13:42.636Z",
      "valor": 31000
+    },
+    {
+     "em": "2026-12-16T02:28:31.316Z",
+     "valor": 37500
     }
    ]
   },
@@ -274,8 +126,8 @@
    "lote": "201",
    "descricao": "HONDA/CIVIC LXS FLEX, 09/09, PLACA: E__-___4, GASOL/ALC, PRETA",
    "ano": 2009,
-   "valor": 21500,
-   "valorTexto": "R$ 21.500,00",
+   "valor": 22000,
+   "valorTexto": "R$ 22.000,00",
    "valorRotulo": "Maior lance",
    "condicao": "FINANCEIRA",
    "status": "ABERTO PARA LANCES",
@@ -314,7 +166,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8229/FOTOS/201/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-12T08:13:42.636Z",
-   "atualizadoEm": "2026-12-15T05:10:25.686Z",
+   "atualizadoEm": "2026-12-16T02:28:31.316Z",
    "historicoValor": [
     {
      "em": "2026-12-12T08:13:42.636Z",
@@ -323,6 +175,10 @@
     {
      "em": "2026-12-15T05:06:07.979Z",
      "valor": 21500
+    },
+    {
+     "em": "2026-12-16T02:28:31.316Z",
+     "valor": 22000
     }
    ]
   },
@@ -366,7 +222,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-15T05:06:07.979Z",
-   "atualizadoEm": "2026-12-15T05:10:25.686Z",
+   "atualizadoEm": "2026-12-16T02:28:31.316Z",
    "historicoValor": [
     {
      "em": "2026-12-15T05:06:07.979Z",
@@ -422,11 +278,59 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8229/FOTOS/065/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-10T22:43:19.488Z",
-   "atualizadoEm": "2026-12-15T05:10:25.686Z",
+   "atualizadoEm": "2026-12-16T02:28:31.316Z",
    "historicoValor": [
     {
      "em": "2026-12-10T22:43:19.488Z",
      "valor": 38000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8232-206",
+   "fonte": "freitas",
+   "leilaoId": "8232",
+   "lote": "206",
+   "descricao": "I/FORD RANGER XL 13P, 11/11, PLACA: O__-___7, DIESEL, BRANCA",
+   "ano": 2011,
+   "valor": 22000,
+   "valorTexto": "R$ 22.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "FINANCEIRA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-18",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8232&loteNumero=206",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_01.JPG",
+   "veiculo": "ford-ranger-splash",
+   "exato": false,
+   "imagens": [
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_01.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_02.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_03.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_04.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_05.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_06.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_07.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_08.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_09.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_10.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_11.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_12.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_13.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_14.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_15.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_16.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_17.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_18.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LTFOTO_KM.JPG"
+   ],
+   "primeiraVez": "2026-12-16T02:28:31.316Z",
+   "atualizadoEm": "2026-12-16T02:28:31.316Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-16T02:28:31.316Z",
+     "valor": 22000
     }
    ]
   },
@@ -468,7 +372,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-12T08:13:42.636Z",
-   "atualizadoEm": "2026-12-15T05:10:25.686Z",
+   "atualizadoEm": "2026-12-16T02:28:31.316Z",
    "historicoValor": [
     {
      "em": "2026-12-12T08:13:42.636Z",
@@ -495,9 +399,9 @@
    "lote": "036",
    "descricao": "I/BMW 320I PG51, 10/11, PLACA: F__-___7, GASOLINA, BRANCA",
    "ano": 2011,
-   "valor": 15000,
-   "valorTexto": "R$ 15.000,00",
-   "valorRotulo": "Lance Inicial",
+   "valor": 18000,
+   "valorTexto": "R$ 18.000,00",
+   "valorRotulo": "Maior lance",
    "condicao": "FINANCEIRA",
    "status": "ABERTO PARA LANCES",
    "data": "2026-12-16",
@@ -536,11 +440,60 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8229/FOTOS/036/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-15T05:06:07.979Z",
-   "atualizadoEm": "2026-12-15T05:10:25.686Z",
+   "atualizadoEm": "2026-12-16T02:28:31.316Z",
    "historicoValor": [
     {
      "em": "2026-12-15T05:06:07.979Z",
      "valor": 15000
+    },
+    {
+     "em": "2026-12-16T02:28:31.316Z",
+     "valor": 18000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8232-156",
+   "fonte": "freitas",
+   "leilaoId": "8232",
+   "lote": "156",
+   "descricao": "I/BMW 328I 3A51, 12/13, PLACA: F__-___6, GASOLINA, PRETA",
+   "ano": 2013,
+   "valor": 35000,
+   "valorTexto": "R$ 35.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "SEGURADORA · SINISTRO/PEQUENA MONTA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-18",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8232&loteNumero=156",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_01.JPG",
+   "veiculo": "bmw-serie3-e36-e46",
+   "exato": false,
+   "imagens": [
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_01.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_02.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_03.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_04.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_05.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_06.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_07.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_08.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_09.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_10.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_11.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_12.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_13.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_14.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_15.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LTFOTO_KM.JPG"
+   ],
+   "primeiraVez": "2026-12-16T02:28:31.316Z",
+   "atualizadoEm": "2026-12-16T02:28:31.316Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-16T02:28:31.316Z",
+     "valor": 35000
     }
    ]
   }
