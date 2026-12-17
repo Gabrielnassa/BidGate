@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-17T11:03:06.516Z",
+ "atualizadoEm": "2026-12-17T17:15:07.055Z",
  "fontes": {
   "freitas": {
    "coleta": true,
@@ -15,7 +15,7 @@
   }
  },
  "entraram24h": 0,
- "sairam24h": 5,
+ "sairam24h": 2,
  "lotes": [
   {
    "id": "freitas-8232-27",
@@ -57,7 +57,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-15T05:06:07.979Z",
-   "atualizadoEm": "2026-12-17T11:03:06.516Z",
+   "atualizadoEm": "2026-12-17T17:15:07.055Z",
    "historicoValor": [
     {
      "em": "2026-12-15T05:06:07.979Z",
@@ -109,7 +109,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-16T02:28:31.316Z",
-   "atualizadoEm": "2026-12-17T11:03:06.516Z",
+   "atualizadoEm": "2026-12-17T17:15:07.055Z",
    "historicoValor": [
     {
      "em": "2026-12-16T02:28:31.316Z",
@@ -128,8 +128,8 @@
    "lote": "020",
    "descricao": "GM/CARAVAN COMODORO SL/E, 88/88, PLACA: F__-___1, ALCOOL, VERDE*",
    "ano": 1988,
-   "valor": 36000,
-   "valorTexto": "R$ 36.000,00",
+   "valor": 37000,
+   "valorTexto": "R$ 37.000,00",
    "valorRotulo": "Maior lance",
    "condicao": "FROTA",
    "status": "ABERTO PARA LANCES",
@@ -159,7 +159,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-12T08:13:42.636Z",
-   "atualizadoEm": "2026-12-17T11:03:06.516Z",
+   "atualizadoEm": "2026-12-17T17:15:07.055Z",
    "historicoValor": [
     {
      "em": "2026-12-12T08:13:42.636Z",
@@ -180,6 +180,10 @@
     {
      "em": "2026-12-16T14:34:54.815Z",
      "valor": 36000
+    },
+    {
+     "em": "2026-12-17T17:15:07.055Z",
+     "valor": 37000
     }
    ]
   },
@@ -220,7 +224,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-16T02:28:31.316Z",
-   "atualizadoEm": "2026-12-17T11:03:06.516Z",
+   "atualizadoEm": "2026-12-17T17:15:07.055Z",
    "historicoValor": [
     {
      "em": "2026-12-16T02:28:31.316Z",
