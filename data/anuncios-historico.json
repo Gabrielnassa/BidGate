@@ -1,46 +1,90 @@
 {
- "atualizadoEm": "2026-12-18T01:31:25.943Z",
+ "atualizadoEm": "2026-12-18T08:26:48.980Z",
  "lotes": [
   {
-   "id": "mobiauto-29091862",
+   "id": "mobiauto-34294331",
    "fonte": "mobiauto",
    "descricao": "BMW S 1000 R R",
    "marca": "BMW",
    "modelo": "S 1000 R",
    "versao": "R",
-   "ano": 2015,
-   "anoFab": 2015,
-   "km": 35000,
-   "valor": 50000,
+   "ano": 2019,
+   "anoFab": 2019,
+   "km": 16243,
+   "valor": 69900,
    "valorRotulo": "",
    "cambio": "Manual",
    "combustivel": "Gasolina",
    "carroceria": "Esportiva",
    "portas": null,
    "zeroKm": false,
-   "loja": "CARECA MOTO SPORT",
-   "cidade": "Rio Claro",
-   "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/651535387/transform/fl_progressive,f_webp,q_70,w_600",
+   "loja": "D Barros Motos",
+   "cidade": "Fortaleza",
+   "uf": "CE",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/760910381/transform/fl_progressive,f_webp,q_70,w_600",
    "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535387/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535396/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535404/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535411/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535421/transform/fl_progressive,f_webp,q_70,w_600"
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910381/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910382/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910384/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910385/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910388/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910386/transform/fl_progressive,f_webp,q_70,w_600"
    ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/sp-rio-claro/bmw/s-1000-r/2015/r/detalhes/29091862",
+   "url": "https://www.mobiauto.com.br/comprar/motos/ce-fortaleza/bmw/s-1000-r/2019/r/detalhes/34294331",
    "veiculo": "bmw-s1000",
    "exato": true,
-   "primeiraVez": "2026-12-17T21:22:22.614Z",
-   "atualizadoEm": "2026-12-17T21:22:22.614Z",
+   "primeiraVez": "2026-12-18T01:31:25.943Z",
+   "atualizadoEm": "2026-12-18T01:31:25.943Z",
    "historicoValor": [
     {
-     "em": "2026-12-17T21:22:22.614Z",
-     "valor": 50000
+     "em": "2026-12-18T01:31:25.943Z",
+     "valor": 69900
     }
    ],
-   "saiuEm": "2026-12-18T01:31:25.943Z"
+   "saiuEm": "2026-12-18T08:26:48.980Z"
+  },
+  {
+   "id": "mobiauto-22344130",
+   "fonte": "mobiauto",
+   "descricao": "BMW 318i 318i 2.0 Sport 16v (Aut)",
+   "marca": "BMW",
+   "modelo": "318i",
+   "versao": "318i 2.0 Sport 16v (Aut)",
+   "ano": 2012,
+   "anoFab": 2011,
+   "km": 1,
+   "valor": 48900,
+   "valorRotulo": "Super preço",
+   "cambio": "Automática",
+   "combustivel": "Flex",
+   "carroceria": "Sedan",
+   "portas": 4,
+   "zeroKm": false,
+   "loja": "GARANTIA AUTOMOVEIS",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/590937389/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/590937389/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/590937390/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/590937391/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/590937394/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/590937395/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/590937396/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/590937398/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/rj-rio-de-janeiro/bmw/318i/2012/318i-2-0-sport-16v-aut/detalhes/22344130",
+   "veiculo": "bmw-serie3-e36-e46",
+   "exato": false,
+   "primeiraVez": "2026-12-17T17:15:07.055Z",
+   "atualizadoEm": "2026-12-18T01:31:25.943Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-17T17:15:07.055Z",
+     "valor": 48900
+    }
+   ],
+   "saiuEm": "2026-12-18T08:26:48.980Z"
   },
   {
    "id": "mobiauto-34188419",
