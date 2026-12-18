@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-18T08:26:48.980Z",
+ "atualizadoEm": "2026-12-18T15:50:14.704Z",
  "fontes": {
   "freitas": {
    "coleta": true,
    "ok": true,
-   "analisados": 16,
+   "analisados": 13,
    "erros": []
   },
   "copart": {
@@ -15,60 +15,8 @@
   }
  },
  "entraram24h": 2,
- "sairam24h": 0,
+ "sairam24h": 2,
  "lotes": [
-  {
-   "id": "freitas-8232-27",
-   "fonte": "freitas",
-   "leilaoId": "8232",
-   "lote": "027",
-   "descricao": "HONDA/CIVIC LXS, 06/07, PLACA: D__-___4, GASOLINA, CINZA",
-   "ano": 2007,
-   "valor": 19500,
-   "valorTexto": "R$ 19.500,00",
-   "valorRotulo": "Maior lance",
-   "condicao": "FINANCEIRA",
-   "status": "ABERTO PARA LANCES",
-   "data": "2026-12-18",
-   "hora": "10:00",
-   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8232&loteNumero=27",
-   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_01.JPG",
-   "veiculo": "civic-ej1",
-   "exato": false,
-   "imagens": [
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_01.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_02.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_03.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_04.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_05.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_06.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_07.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_08.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_09.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_10.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_11.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_12.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_13.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_14.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_15.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_16.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_17.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LT027_18.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LTFOTO_KM.JPG"
-   ],
-   "primeiraVez": "2026-12-15T05:06:07.979Z",
-   "atualizadoEm": "2026-12-18T08:26:48.980Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-15T05:06:07.979Z",
-     "valor": 19000
-    },
-    {
-     "em": "2026-12-17T11:03:06.516Z",
-     "valor": 19500
-    }
-   ]
-  },
   {
    "id": "freitas-8232-206",
    "fonte": "freitas",
@@ -109,7 +57,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-16T02:28:31.316Z",
-   "atualizadoEm": "2026-12-18T08:26:48.980Z",
+   "atualizadoEm": "2026-12-18T15:50:14.704Z",
    "historicoValor": [
     {
      "em": "2026-12-16T02:28:31.316Z",
@@ -143,74 +91,8 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/014/LT014_01.JPG"
    ],
    "primeiraVez": "2026-12-18T01:31:25.943Z",
-   "atualizadoEm": "2026-12-18T08:26:48.980Z",
+   "atualizadoEm": "2026-12-18T15:50:14.704Z",
    "historicoValor": []
-  },
-  {
-   "id": "freitas-8232-20",
-   "fonte": "freitas",
-   "leilaoId": "8232",
-   "lote": "020",
-   "descricao": "GM/CARAVAN COMODORO SL/E, 88/88, PLACA: F__-___1, ALCOOL, VERDE*",
-   "ano": 1988,
-   "valor": 37000,
-   "valorTexto": "R$ 37.000,00",
-   "valorRotulo": "Maior lance",
-   "condicao": "FROTA",
-   "status": "ABERTO PARA LANCES",
-   "data": "2026-12-18",
-   "hora": "10:00",
-   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8232&loteNumero=20",
-   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_01.JPG",
-   "veiculo": "chevrolet-caravan",
-   "exato": true,
-   "imagens": [
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_01.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_02.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_03.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_04.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_05.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_06.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_07.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_08.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_09.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_10.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_11.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_12.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_13.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_14.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_15.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LT020_16.JPG",
-    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LTFOTO_KM.JPG"
-   ],
-   "primeiraVez": "2026-12-12T08:13:42.636Z",
-   "atualizadoEm": "2026-12-18T08:26:48.980Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-12T08:13:42.636Z",
-     "valor": 22000
-    },
-    {
-     "em": "2026-12-13T13:28:43.216Z",
-     "valor": 30000
-    },
-    {
-     "em": "2026-12-14T06:27:04.973Z",
-     "valor": 31000
-    },
-    {
-     "em": "2026-12-15T05:06:07.979Z",
-     "valor": 34000
-    },
-    {
-     "em": "2026-12-16T14:34:54.815Z",
-     "valor": 36000
-    },
-    {
-     "em": "2026-12-17T17:15:07.055Z",
-     "valor": 37000
-    }
-   ]
   },
   {
    "id": "freitas-8232-156",
@@ -249,7 +131,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-16T02:28:31.316Z",
-   "atualizadoEm": "2026-12-18T08:26:48.980Z",
+   "atualizadoEm": "2026-12-18T15:50:14.704Z",
    "historicoValor": [
     {
      "em": "2026-12-16T02:28:31.316Z",
@@ -279,7 +161,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/001/LT001_01.JPG"
    ],
    "primeiraVez": "2026-12-18T01:31:25.943Z",
-   "atualizadoEm": "2026-12-18T08:26:48.980Z",
+   "atualizadoEm": "2026-12-18T15:50:14.704Z",
    "historicoValor": []
   }
  ]
