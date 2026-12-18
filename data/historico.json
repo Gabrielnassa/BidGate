@@ -1,6 +1,105 @@
 {
- "atualizadoEm": "2026-12-18T15:50:14.704Z",
+ "atualizadoEm": "2026-12-18T20:36:36.844Z",
  "lotes": [
+  {
+   "id": "freitas-8232-206",
+   "fonte": "freitas",
+   "leilaoId": "8232",
+   "lote": "206",
+   "descricao": "I/FORD RANGER XL 13P, 11/11, PLACA: O__-___7, DIESEL, BRANCA",
+   "ano": 2011,
+   "valor": 23000,
+   "valorTexto": "R$ 23.000,00",
+   "valorRotulo": "Maior lance",
+   "condicao": "FINANCEIRA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-18",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8232&loteNumero=206",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_01.JPG",
+   "veiculo": "ford-ranger-splash",
+   "exato": false,
+   "imagens": [
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_01.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_02.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_03.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_04.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_05.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_06.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_07.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_08.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_09.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_10.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_11.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_12.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_13.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_14.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_15.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_16.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_17.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LT206_18.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LTFOTO_KM.JPG"
+   ],
+   "primeiraVez": "2026-12-16T02:28:31.316Z",
+   "atualizadoEm": "2026-12-18T15:50:14.704Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-16T02:28:31.316Z",
+     "valor": 22000
+    },
+    {
+     "em": "2026-12-16T14:34:54.815Z",
+     "valor": 23000
+    }
+   ],
+   "saiuEm": "2026-12-18T20:36:36.844Z"
+  },
+  {
+   "id": "freitas-8232-156",
+   "fonte": "freitas",
+   "leilaoId": "8232",
+   "lote": "156",
+   "descricao": "I/BMW 328I 3A51, 12/13, PLACA: F__-___6, GASOLINA, PRETA",
+   "ano": 2013,
+   "valor": 35000,
+   "valorTexto": "R$ 35.000,00",
+   "valorRotulo": "Maior lance",
+   "condicao": "SEGURADORA · SINISTRO/PEQUENA MONTA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2026-12-18",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8232&loteNumero=156",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_01.JPG",
+   "veiculo": "bmw-serie3-e36-e46",
+   "exato": false,
+   "imagens": [
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_01.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_02.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_03.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_04.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_05.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_06.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_07.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_08.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_09.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_10.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_11.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_12.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_13.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_14.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LT156_15.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LTFOTO_KM.JPG"
+   ],
+   "primeiraVez": "2026-12-16T02:28:31.316Z",
+   "atualizadoEm": "2026-12-18T15:50:14.704Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-16T02:28:31.316Z",
+     "valor": 35000
+    }
+   ],
+   "saiuEm": "2026-12-18T20:36:36.844Z"
+  },
   {
    "id": "freitas-8232-27",
    "fonte": "freitas",
