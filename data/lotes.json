@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-17T21:22:22.614Z",
+ "atualizadoEm": "2026-12-18T01:31:25.943Z",
  "fontes": {
   "freitas": {
    "coleta": true,
    "ok": true,
-   "analisados": 13,
+   "analisados": 16,
    "erros": []
   },
   "copart": {
@@ -14,8 +14,8 @@
    "coleta": false
   }
  },
- "entraram24h": 0,
- "sairam24h": 2,
+ "entraram24h": 2,
+ "sairam24h": 0,
  "lotes": [
   {
    "id": "freitas-8232-27",
@@ -57,7 +57,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/027/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-15T05:06:07.979Z",
-   "atualizadoEm": "2026-12-17T21:22:22.614Z",
+   "atualizadoEm": "2026-12-18T01:31:25.943Z",
    "historicoValor": [
     {
      "em": "2026-12-15T05:06:07.979Z",
@@ -109,7 +109,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/206/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-16T02:28:31.316Z",
-   "atualizadoEm": "2026-12-17T21:22:22.614Z",
+   "atualizadoEm": "2026-12-18T01:31:25.943Z",
    "historicoValor": [
     {
      "em": "2026-12-16T02:28:31.316Z",
@@ -120,6 +120,31 @@
      "valor": 23000
     }
    ]
+  },
+  {
+   "id": "freitas-8237-14",
+   "fonte": "freitas",
+   "leilaoId": "8237",
+   "lote": "X",
+   "descricao": "AUDI/A3 SEDAN150CV, 15/16, PLACA: P__-___1, GASOL/ALC, PRETA",
+   "ano": 2016,
+   "valor": null,
+   "valorTexto": "-",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "FINANCEIRA",
+   "status": "EM LOTEAMENTO",
+   "data": "2026-12-22",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8237&loteNumero=14",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/014/LT014_01.JPG",
+   "veiculo": "audi-a3-8l",
+   "exato": false,
+   "imagens": [
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/014/LT014_01.JPG"
+   ],
+   "primeiraVez": "2026-12-18T01:31:25.943Z",
+   "atualizadoEm": "2026-12-18T01:31:25.943Z",
+   "historicoValor": []
   },
   {
    "id": "freitas-8232-20",
@@ -159,7 +184,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/020/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-12T08:13:42.636Z",
-   "atualizadoEm": "2026-12-17T21:22:22.614Z",
+   "atualizadoEm": "2026-12-18T01:31:25.943Z",
    "historicoValor": [
     {
      "em": "2026-12-12T08:13:42.636Z",
@@ -224,13 +249,38 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8232/FOTOS/156/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-16T02:28:31.316Z",
-   "atualizadoEm": "2026-12-17T21:22:22.614Z",
+   "atualizadoEm": "2026-12-18T01:31:25.943Z",
    "historicoValor": [
     {
      "em": "2026-12-16T02:28:31.316Z",
      "valor": 35000
     }
    ]
+  },
+  {
+   "id": "freitas-8237-1",
+   "fonte": "freitas",
+   "leilaoId": "8237",
+   "lote": "X",
+   "descricao": "I/BMW 320I GRAN TURISMO, 13/14, PLACA: G__-___3, GASOLINA, PRETA",
+   "ano": 2014,
+   "valor": null,
+   "valorTexto": "-",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "FINANCEIRA",
+   "status": "EM LOTEAMENTO",
+   "data": "2026-12-22",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8237&loteNumero=1",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/001/LT001_01.JPG",
+   "veiculo": "bmw-serie3-e36-e46",
+   "exato": false,
+   "imagens": [
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/001/LT001_01.JPG"
+   ],
+   "primeiraVez": "2026-12-18T01:31:25.943Z",
+   "atualizadoEm": "2026-12-18T01:31:25.943Z",
+   "historicoValor": []
   }
  ]
 }
