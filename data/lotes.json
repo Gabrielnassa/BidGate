@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-19T00:39:14.407Z",
+ "atualizadoEm": "2026-12-19T06:26:13.942Z",
  "fontes": {
   "freitas": {
    "coleta": true,
@@ -14,7 +14,7 @@
    "coleta": false
   }
  },
- "entraram24h": 14,
+ "entraram24h": 12,
  "sairam24h": 4,
  "lotes": [
   {
@@ -58,7 +58,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/100/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-19T00:39:14.407Z",
+   "atualizadoEm": "2026-12-19T06:26:13.942Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -111,7 +111,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/187/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-19T00:39:14.407Z",
+   "atualizadoEm": "2026-12-19T06:26:13.942Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -160,7 +160,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/317/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-19T00:39:14.407Z",
+   "atualizadoEm": "2026-12-19T06:26:13.942Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -177,7 +177,7 @@
    "ano": 2014,
    "valor": 25000,
    "valorTexto": "R$ 25.000,00",
-   "valorRotulo": "Lance Inicial",
+   "valorRotulo": "Maior lance",
    "condicao": "SEGURADORA · SINISTRO/PEQUENA MONTA",
    "status": "ABERTO PARA LANCES",
    "data": "2026-12-22",
@@ -208,7 +208,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/342/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-19T00:39:14.407Z",
+   "atualizadoEm": "2026-12-19T06:26:13.942Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -259,7 +259,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8238/FOTOS/151/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-19T00:39:14.407Z",
+   "atualizadoEm": "2026-12-19T06:26:13.942Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -316,7 +316,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8238/FOTOS/166/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-19T00:39:14.407Z",
+   "atualizadoEm": "2026-12-19T06:26:13.942Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -367,7 +367,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/131/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-19T00:39:14.407Z",
+   "atualizadoEm": "2026-12-19T06:26:13.942Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -397,7 +397,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/014/LT014_01.JPG"
    ],
    "primeiraVez": "2026-12-18T01:31:25.943Z",
-   "atualizadoEm": "2026-12-19T00:39:14.407Z",
+   "atualizadoEm": "2026-12-19T06:26:13.942Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -454,7 +454,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/385/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-19T00:39:14.407Z",
+   "atualizadoEm": "2026-12-19T06:26:13.942Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -471,7 +471,7 @@
    "ano": 2013,
    "valor": 23000,
    "valorTexto": "R$ 23.000,00",
-   "valorRotulo": "Lance Inicial",
+   "valorRotulo": "Maior lance",
    "condicao": "FINANCEIRA",
    "status": "ABERTO PARA LANCES",
    "data": "2026-12-22",
@@ -502,7 +502,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/048/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-19T00:39:14.407Z",
+   "atualizadoEm": "2026-12-19T06:26:13.942Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -517,8 +517,8 @@
    "lote": "001",
    "descricao": "I/BMW 320I GRAN TURISMO, 13/14, PLACA: G__-___3, GASOLINA, PRETA",
    "ano": 2014,
-   "valor": 39500,
-   "valorTexto": "R$ 39.500,00",
+   "valor": 40000,
+   "valorTexto": "R$ 40.000,00",
    "valorRotulo": "Maior lance",
    "condicao": "FINANCEIRA",
    "status": "ABERTO PARA LANCES",
@@ -532,11 +532,15 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/001/LT001_01.JPG"
    ],
    "primeiraVez": "2026-12-18T01:31:25.943Z",
-   "atualizadoEm": "2026-12-19T00:39:14.407Z",
+   "atualizadoEm": "2026-12-19T06:26:13.942Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
      "valor": 39500
+    },
+    {
+     "em": "2026-12-19T06:26:13.942Z",
+     "valor": 40000
     }
    ]
   },
@@ -583,7 +587,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/165/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-19T00:39:14.407Z",
+   "atualizadoEm": "2026-12-19T06:26:13.942Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -634,7 +638,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/322/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-19T00:39:14.407Z",
+   "atualizadoEm": "2026-12-19T06:26:13.942Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -649,8 +653,8 @@
    "lote": "386",
    "descricao": "BMW/320I M SPORT FLEX, 24/24, PLACA: B__-___4, GASOL/ALC, CINZA",
    "ano": 2024,
-   "valor": 100000,
-   "valorTexto": "R$ 100.000,00",
+   "valor": 101000,
+   "valorTexto": "R$ 101.000,00",
    "valorRotulo": "Maior lance",
    "condicao": "SEGURADORA · SINISTRO/MÉDIA MONTA",
    "status": "ABERTO PARA LANCES",
@@ -688,11 +692,15 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/386/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-19T00:39:14.407Z",
+   "atualizadoEm": "2026-12-19T06:26:13.942Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
      "valor": 100000
+    },
+    {
+     "em": "2026-12-19T06:26:13.942Z",
+     "valor": 101000
     }
    ]
   }
