@@ -1,6 +1,47 @@
 {
- "atualizadoEm": "2026-12-18T20:36:36.844Z",
+ "atualizadoEm": "2026-12-19T00:39:14.407Z",
  "lotes": [
+  {
+   "id": "mobiauto-29091862",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 R R",
+   "marca": "BMW",
+   "modelo": "S 1000 R",
+   "versao": "R",
+   "ano": 2015,
+   "anoFab": 2015,
+   "km": 35000,
+   "valor": 50000,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "carroceria": "Esportiva",
+   "portas": null,
+   "zeroKm": false,
+   "loja": "CARECA MOTO SPORT",
+   "cidade": "Rio Claro",
+   "uf": "SP",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/651535387/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535387/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535396/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535404/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535411/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535421/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/sp-rio-claro/bmw/s-1000-r/2015/r/detalhes/29091862",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-18T20:36:36.844Z",
+   "atualizadoEm": "2026-12-18T20:36:36.844Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-18T20:36:36.844Z",
+     "valor": 50000
+    }
+   ],
+   "saiuEm": "2026-12-19T00:39:14.407Z"
+  },
   {
    "id": "mobiauto-33896515",
    "fonte": "mobiauto",
