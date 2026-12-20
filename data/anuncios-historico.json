@@ -1,6 +1,51 @@
 {
- "atualizadoEm": "2026-12-20T06:34:34.417Z",
+ "atualizadoEm": "2026-12-20T13:30:54.396Z",
  "lotes": [
+  {
+   "id": "mobiauto-33896515",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 R R",
+   "marca": "BMW",
+   "modelo": "S 1000 R",
+   "versao": "R",
+   "ano": 2017,
+   "anoFab": 2016,
+   "km": 12851,
+   "valor": 65000,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "carroceria": "Esportiva",
+   "portas": null,
+   "zeroKm": false,
+   "loja": "Km 13 Motos",
+   "cidade": "Botucatu",
+   "uf": "SP",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/750456394/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456394/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456433/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456465/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456494/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456512/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456529/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456558/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456582/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456605/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/sp-botucatu/bmw/s-1000-r/2017/r/detalhes/33896515",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-20T06:34:34.417Z",
+   "atualizadoEm": "2026-12-20T06:34:34.417Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-20T06:34:34.417Z",
+     "valor": 65000
+    }
+   ],
+   "saiuEm": "2026-12-20T13:30:54.396Z"
+  },
   {
    "id": "mobiauto-34294331",
    "fonte": "mobiauto",
@@ -86,51 +131,6 @@
     }
    ],
    "saiuEm": "2026-12-20T06:34:34.417Z"
-  },
-  {
-   "id": "mobiauto-34384539",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 R ABS",
-   "marca": "BMW",
-   "modelo": "S 1000 R",
-   "versao": "ABS",
-   "ano": 2020,
-   "anoFab": 2019,
-   "km": 17235,
-   "valor": 56800,
-   "valorRotulo": "Super preço",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "carroceria": "Esportiva",
-   "portas": null,
-   "zeroKm": false,
-   "loja": "STAND MOTOS",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/763486344/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486344/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486347/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486354/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486356/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486358/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486361/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486366/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486368/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486372/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/sp-sao-paulo/bmw/s-1000-r/2020/abs/detalhes/34384539",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-19T18:33:35.886Z",
-   "atualizadoEm": "2026-12-19T18:33:35.886Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-19T18:33:35.886Z",
-     "valor": 56800
-    }
-   ],
-   "saiuEm": "2026-12-19T22:17:05.035Z"
   },
   {
    "id": "mobiauto-34300893",
