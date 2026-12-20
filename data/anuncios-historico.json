@@ -1,6 +1,56 @@
 {
- "atualizadoEm": "2026-12-20T13:30:54.396Z",
+ "atualizadoEm": "2026-12-20T18:34:40.743Z",
  "lotes": [
+  {
+   "id": "mobiauto-34156603",
+   "fonte": "mobiauto",
+   "descricao": "Mitsubishi Lancer 2.0 16V CVT (aut)",
+   "marca": "Mitsubishi",
+   "modelo": "Lancer",
+   "versao": "2.0 16V CVT (aut)",
+   "ano": 2013,
+   "anoFab": 2012,
+   "km": 110000,
+   "valor": 57900,
+   "valorRotulo": "Bom preço",
+   "cambio": "Automática",
+   "combustivel": "Gasolina",
+   "carroceria": "Sedan",
+   "portas": 4,
+   "zeroKm": false,
+   "loja": "JORDAN MULTIMARCAS",
+   "cidade": "Joinville",
+   "uf": "SC",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/756753720/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756753720/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756753721/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756753722/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756753723/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756753724/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756753725/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756753726/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756753727/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756753728/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756753729/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756753730/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756753731/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756753732/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/756753733/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/sc-joinville/mitsubishi/lancer/2013/2-0-16v-cvt-aut/detalhes/34156603",
+   "veiculo": "mitsubishi-lancer",
+   "exato": true,
+   "primeiraVez": "2026-12-15T05:06:07.979Z",
+   "atualizadoEm": "2026-12-20T13:30:54.396Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-15T05:06:07.979Z",
+     "valor": 57900
+    }
+   ],
+   "saiuEm": "2026-12-20T18:34:40.743Z"
+  },
   {
    "id": "mobiauto-33896515",
    "fonte": "mobiauto",
