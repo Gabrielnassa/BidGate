@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-21T10:50:47.781Z",
+ "atualizadoEm": "2026-12-21T20:19:12.004Z",
  "fontes": {
   "freitas": {
    "coleta": true,
@@ -58,7 +58,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/100/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-21T10:50:47.781Z",
+   "atualizadoEm": "2026-12-21T20:19:12.004Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -127,7 +127,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/187/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-21T10:50:47.781Z",
+   "atualizadoEm": "2026-12-21T20:19:12.004Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -176,7 +176,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/317/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-21T10:50:47.781Z",
+   "atualizadoEm": "2026-12-21T20:19:12.004Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -224,7 +224,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/342/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-21T10:50:47.781Z",
+   "atualizadoEm": "2026-12-21T20:19:12.004Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -287,7 +287,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8238/FOTOS/151/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-21T10:50:47.781Z",
+   "atualizadoEm": "2026-12-21T20:19:12.004Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -344,7 +344,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8238/FOTOS/166/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-21T10:50:47.781Z",
+   "atualizadoEm": "2026-12-21T20:19:12.004Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -395,7 +395,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/131/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-21T10:50:47.781Z",
+   "atualizadoEm": "2026-12-21T20:19:12.004Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -410,8 +410,8 @@
    "lote": "014",
    "descricao": "AUDI/A3 LM 150CV, 15/16, PLACA: P__-___1, GASOL/ALC, PRETA",
    "ano": 2016,
-   "valor": 37000,
-   "valorTexto": "R$ 37.000,00",
+   "valor": 37500,
+   "valorTexto": "R$ 37.500,00",
    "valorRotulo": "Maior lance",
    "condicao": "FINANCEIRA",
    "status": "ABERTO PARA LANCES",
@@ -425,11 +425,15 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/014/LT014_01.JPG"
    ],
    "primeiraVez": "2026-12-18T01:31:25.943Z",
-   "atualizadoEm": "2026-12-21T10:50:47.781Z",
+   "atualizadoEm": "2026-12-21T20:19:12.004Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
      "valor": 37000
+    },
+    {
+     "em": "2026-12-21T20:19:12.004Z",
+     "valor": 37500
     }
    ]
   },
@@ -482,7 +486,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/385/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-21T10:50:47.781Z",
+   "atualizadoEm": "2026-12-21T20:19:12.004Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -497,8 +501,8 @@
    "lote": "048",
    "descricao": "I/MMC LANCER 2.0, 13/13, PLACA: F__-___5, GASOLINA, BRANCA",
    "ano": 2013,
-   "valor": 24500,
-   "valorTexto": "R$ 24.500,00",
+   "valor": 25500,
+   "valorTexto": "R$ 25.500,00",
    "valorRotulo": "Maior lance",
    "condicao": "FINANCEIRA",
    "status": "ABERTO PARA LANCES",
@@ -530,7 +534,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/048/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-21T10:50:47.781Z",
+   "atualizadoEm": "2026-12-21T20:19:12.004Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -543,6 +547,10 @@
     {
      "em": "2026-12-20T22:32:23.548Z",
      "valor": 24500
+    },
+    {
+     "em": "2026-12-21T20:19:12.004Z",
+     "valor": 25500
     }
    ]
   },
@@ -553,8 +561,8 @@
    "lote": "001",
    "descricao": "I/BMW 320I GRAN TURISMO, 13/14, PLACA: G__-___3, GASOLINA, PRETA",
    "ano": 2014,
-   "valor": 41000,
-   "valorTexto": "R$ 41.000,00",
+   "valor": 45000,
+   "valorTexto": "R$ 45.000,00",
    "valorRotulo": "Maior lance",
    "condicao": "FINANCEIRA",
    "status": "ABERTO PARA LANCES",
@@ -568,7 +576,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/001/LT001_01.JPG"
    ],
    "primeiraVez": "2026-12-18T01:31:25.943Z",
-   "atualizadoEm": "2026-12-21T10:50:47.781Z",
+   "atualizadoEm": "2026-12-21T20:19:12.004Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -585,6 +593,10 @@
     {
      "em": "2026-12-20T06:34:34.417Z",
      "valor": 41000
+    },
+    {
+     "em": "2026-12-21T20:19:12.004Z",
+     "valor": 45000
     }
    ]
   },
@@ -631,7 +643,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/165/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-21T10:50:47.781Z",
+   "atualizadoEm": "2026-12-21T20:19:12.004Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -646,8 +658,8 @@
    "lote": "322",
    "descricao": "BMW/320I ACTIVE FLEX, 15/15, PLACA: G__-___4, SUCATA S/ DIREITO A DOCUMENTO, GAS...",
    "ano": 2015,
-   "valor": 5000,
-   "valorTexto": "R$ 5.000,00",
+   "valor": 7600,
+   "valorTexto": "R$ 7.600,00",
    "valorRotulo": "Maior lance",
    "condicao": "SEGURADORA · SUCATA",
    "status": "ABERTO PARA LANCES",
@@ -682,11 +694,15 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/322/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-21T10:50:47.781Z",
+   "atualizadoEm": "2026-12-21T20:19:12.004Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
      "valor": 5000
+    },
+    {
+     "em": "2026-12-21T20:19:12.004Z",
+     "valor": 7600
     }
    ]
   },
@@ -697,8 +713,8 @@
    "lote": "386",
    "descricao": "BMW/320I M SPORT FLEX, 24/24, PLACA: B__-___4, GASOL/ALC, CINZA",
    "ano": 2024,
-   "valor": 102000,
-   "valorTexto": "R$ 102.000,00",
+   "valor": 110000,
+   "valorTexto": "R$ 110.000,00",
    "valorRotulo": "Maior lance",
    "condicao": "SEGURADORA · SINISTRO/MÉDIA MONTA",
    "status": "ABERTO PARA LANCES",
@@ -736,7 +752,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8237/FOTOS/386/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-19T00:39:14.407Z",
-   "atualizadoEm": "2026-12-21T10:50:47.781Z",
+   "atualizadoEm": "2026-12-21T20:19:12.004Z",
    "historicoValor": [
     {
      "em": "2026-12-19T00:39:14.407Z",
@@ -749,6 +765,10 @@
     {
      "em": "2026-12-19T18:33:35.886Z",
      "valor": 102000
+    },
+    {
+     "em": "2026-12-21T20:19:12.004Z",
+     "valor": 110000
     }
    ]
   }
