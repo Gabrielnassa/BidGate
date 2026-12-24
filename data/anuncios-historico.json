@@ -1,6 +1,183 @@
 {
- "atualizadoEm": "2026-12-24T06:21:22.723Z",
+ "atualizadoEm": "2026-12-24T14:55:15.601Z",
  "lotes": [
+  {
+   "id": "mobiauto-34384539",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 R ABS",
+   "marca": "BMW",
+   "modelo": "S 1000 R",
+   "versao": "ABS",
+   "ano": 2020,
+   "anoFab": 2019,
+   "km": 17235,
+   "valor": 56800,
+   "valorRotulo": "Super preço",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "carroceria": "Esportiva",
+   "portas": null,
+   "zeroKm": false,
+   "loja": "STAND MOTOS",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/763486344/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486344/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486347/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486354/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486356/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486358/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486361/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486366/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486368/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763486372/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/sp-sao-paulo/bmw/s-1000-r/2020/abs/detalhes/34384539",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-23T23:46:12.229Z",
+   "atualizadoEm": "2026-12-24T06:21:22.723Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-23T23:46:12.229Z",
+     "valor": 56800
+    }
+   ],
+   "saiuEm": "2026-12-24T14:55:15.601Z"
+  },
+  {
+   "id": "mobiauto-29091862",
+   "fonte": "mobiauto",
+   "descricao": "BMW S 1000 R R",
+   "marca": "BMW",
+   "modelo": "S 1000 R",
+   "versao": "R",
+   "ano": 2015,
+   "anoFab": 2015,
+   "km": 35000,
+   "valor": 50000,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "carroceria": "Esportiva",
+   "portas": null,
+   "zeroKm": false,
+   "loja": "CARECA MOTO SPORT",
+   "cidade": "Rio Claro",
+   "uf": "SP",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/651535387/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535387/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535396/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535404/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535411/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535421/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/motos/sp-rio-claro/bmw/s-1000-r/2015/r/detalhes/29091862",
+   "veiculo": "bmw-s1000",
+   "exato": true,
+   "primeiraVez": "2026-12-23T23:46:12.229Z",
+   "atualizadoEm": "2026-12-24T06:21:22.723Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-23T23:46:12.229Z",
+     "valor": 50000
+    }
+   ],
+   "saiuEm": "2026-12-24T14:55:15.601Z"
+  },
+  {
+   "id": "mobiauto-33694376",
+   "fonte": "mobiauto",
+   "descricao": "Ford Ranger Cabine Simples Ranger XL 4x2 2.3 (Cab Simples)",
+   "marca": "Ford",
+   "modelo": "Ranger Cabine Simples",
+   "versao": "Ranger XL 4x2 2.3 (Cab Simples)",
+   "ano": 1997,
+   "anoFab": 1997,
+   "km": 325796,
+   "valor": 43900,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "carroceria": "Picapes",
+   "portas": 2,
+   "zeroKm": false,
+   "loja": "DIAS QUINTAO COMERCIO DE VEICULOS LTDA",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/745725364/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/745725364/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/745725371/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/745725372/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/745725375/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/745725381/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/745725384/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/745725389/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/745725398/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/mg-belo-horizonte/ford/ranger-cabine-simples/1997/ranger-xl-4x2-2-3-cab-simples/detalhes/33694376",
+   "veiculo": "ford-ranger-splash",
+   "exato": true,
+   "primeiraVez": "2026-12-24T06:21:22.723Z",
+   "atualizadoEm": "2026-12-24T06:21:22.723Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-24T06:21:22.723Z",
+     "valor": 43900
+    }
+   ],
+   "saiuEm": "2026-12-24T14:55:15.601Z"
+  },
+  {
+   "id": "mobiauto-34371122",
+   "fonte": "mobiauto",
+   "descricao": "Mitsubishi Lancer 2.0 16V",
+   "marca": "Mitsubishi",
+   "modelo": "Lancer",
+   "versao": "2.0 16V",
+   "ano": 2017,
+   "anoFab": 2016,
+   "km": 125000,
+   "valor": 66900,
+   "valorRotulo": "",
+   "cambio": "Manual",
+   "combustivel": "Gasolina",
+   "carroceria": "Sedan",
+   "portas": 4,
+   "zeroKm": false,
+   "loja": "FORT Multimarcas",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/763135410/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763135410/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763135414/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763135420/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763135423/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763135427/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763135430/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763135434/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763135438/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763135442/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763135447/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/763135450/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/pr-curitiba/mitsubishi/lancer/2017/2-0-16v/detalhes/34371122",
+   "veiculo": "mitsubishi-lancer",
+   "exato": true,
+   "primeiraVez": "2026-12-24T06:21:22.723Z",
+   "atualizadoEm": "2026-12-24T06:21:22.723Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-24T06:21:22.723Z",
+     "valor": 66900
+    }
+   ],
+   "saiuEm": "2026-12-24T14:55:15.601Z"
+  },
   {
    "id": "mobiauto-33824164",
    "fonte": "mobiauto",
@@ -44,51 +221,6 @@
     {
      "em": "2026-12-10T23:07:31.978Z",
      "valor": 59490
-    }
-   ],
-   "saiuEm": "2026-12-23T23:46:12.229Z"
-  },
-  {
-   "id": "mobiauto-33896515",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 R R",
-   "marca": "BMW",
-   "modelo": "S 1000 R",
-   "versao": "R",
-   "ano": 2017,
-   "anoFab": 2016,
-   "km": 12851,
-   "valor": 65000,
-   "valorRotulo": "",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "carroceria": "Esportiva",
-   "portas": null,
-   "zeroKm": false,
-   "loja": "Km 13 Motos",
-   "cidade": "Botucatu",
-   "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/750456394/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456394/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456433/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456465/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456494/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456512/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456529/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456558/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456582/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456605/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/sp-botucatu/bmw/s-1000-r/2017/r/detalhes/33896515",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-23T11:37:11.756Z",
-   "atualizadoEm": "2026-12-23T19:07:04.062Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-23T11:37:11.756Z",
-     "valor": 65000
     }
    ],
    "saiuEm": "2026-12-23T23:46:12.229Z"
@@ -271,47 +403,6 @@
    "saiuEm": "2026-12-23T19:07:04.062Z"
   },
   {
-   "id": "mobiauto-33081676",
-   "fonte": "mobiauto",
-   "descricao": "Ford Ranger Cabine Simples Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
-   "marca": "Ford",
-   "modelo": "Ranger Cabine Simples",
-   "versao": "Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
-   "ano": 1997,
-   "anoFab": 1997,
-   "km": 242000,
-   "valor": 39890,
-   "valorRotulo": "Super preço",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "carroceria": "Picapes",
-   "portas": 2,
-   "zeroKm": false,
-   "loja": "FIP MULTIMARCAS",
-   "cidade": "Botucatu",
-   "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/731515117/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/731515117/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/731515110/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/731515121/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/731515113/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/731515114/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/carros/sp-botucatu/ford/ranger-cabine-simples/1997/ranger-xl-4x2-4-0-v6-12v-cab-simples/detalhes/33081676",
-   "veiculo": "ford-ranger-splash",
-   "exato": true,
-   "primeiraVez": "2026-12-22T23:17:09.671Z",
-   "atualizadoEm": "2026-12-23T11:37:11.756Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-22T23:17:09.671Z",
-     "valor": 39890
-    }
-   ],
-   "saiuEm": "2026-12-23T19:07:04.062Z"
-  },
-  {
    "id": "mobiauto-34096776",
    "fonte": "mobiauto",
    "descricao": "BMW 318i 318i 2.0 Sport 16v (Aut)",
@@ -401,48 +492,6 @@
     }
    ],
    "saiuEm": "2026-12-23T19:07:04.062Z"
-  },
-  {
-   "id": "mobiauto-34294331",
-   "fonte": "mobiauto",
-   "descricao": "BMW S 1000 R R",
-   "marca": "BMW",
-   "modelo": "S 1000 R",
-   "versao": "R",
-   "ano": 2019,
-   "anoFab": 2019,
-   "km": 16243,
-   "valor": 69900,
-   "valorRotulo": "",
-   "cambio": "Manual",
-   "combustivel": "Gasolina",
-   "carroceria": "Esportiva",
-   "portas": null,
-   "zeroKm": false,
-   "loja": "D Barros Motos",
-   "cidade": "Fortaleza",
-   "uf": "CE",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/760910381/transform/fl_progressive,f_webp,q_70,w_600",
-   "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910381/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910382/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910384/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910385/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910388/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/760910386/transform/fl_progressive,f_webp,q_70,w_600"
-   ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/ce-fortaleza/bmw/s-1000-r/2019/r/detalhes/34294331",
-   "veiculo": "bmw-s1000",
-   "exato": true,
-   "primeiraVez": "2026-12-22T10:27:22.197Z",
-   "atualizadoEm": "2026-12-22T18:00:40.804Z",
-   "historicoValor": [
-    {
-     "em": "2026-12-22T10:27:22.197Z",
-     "valor": 69900
-    }
-   ],
-   "saiuEm": "2026-12-22T23:17:09.671Z"
   },
   {
    "id": "mobiauto-29642376",
