@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-24T20:42:59.968Z",
+ "atualizadoEm": "2026-12-25T01:26:38.833Z",
  "fontes": {
   "freitas": {
    "coleta": true,
@@ -14,8 +14,8 @@
    "coleta": false
   }
  },
- "entraram24h": 4,
- "sairam24h": 3,
+ "entraram24h": 3,
+ "sairam24h": 0,
  "lotes": [
   {
    "id": "freitas-8251-628",
@@ -39,7 +39,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/628/LT628_01.JPG"
    ],
    "primeiraVez": "2026-12-24T14:55:15.601Z",
-   "atualizadoEm": "2026-12-24T20:42:59.968Z",
+   "atualizadoEm": "2026-12-25T01:26:38.833Z",
    "historicoValor": []
   },
   {
@@ -64,7 +64,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/630/LT630_01.JPG"
    ],
    "primeiraVez": "2026-12-24T14:55:15.601Z",
-   "atualizadoEm": "2026-12-24T20:42:59.968Z",
+   "atualizadoEm": "2026-12-25T01:26:38.833Z",
    "historicoValor": []
   },
   {
@@ -115,7 +115,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/047/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-24T14:55:15.601Z",
-   "atualizadoEm": "2026-12-24T20:42:59.968Z",
+   "atualizadoEm": "2026-12-25T01:26:38.833Z",
    "historicoValor": [
     {
      "em": "2026-12-24T14:55:15.601Z",
@@ -167,7 +167,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/002/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-23T23:46:12.229Z",
-   "atualizadoEm": "2026-12-24T20:42:59.968Z",
+   "atualizadoEm": "2026-12-25T01:26:38.833Z",
    "historicoValor": [
     {
      "em": "2026-12-23T23:46:12.229Z",
