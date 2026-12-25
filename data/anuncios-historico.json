@@ -1,8 +1,8 @@
 {
- "atualizadoEm": "2026-12-25T09:10:08.991Z",
+ "atualizadoEm": "2026-12-25T16:40:12.235Z",
  "lotes": [
   {
-   "id": "mobiauto-33369792",
+   "id": "mobiauto-33369787",
    "fonte": "mobiauto",
    "descricao": "Ford Ranger Cabine Simples Ranger XL 4x2 4.0 V6 12V (Cab Simples)",
    "marca": "Ford",
@@ -18,32 +18,32 @@
    "carroceria": "Picapes",
    "portas": 2,
    "zeroKm": false,
-   "loja": "Andrecar",
+   "loja": "ANDRECAR",
    "cidade": "Guarujá",
    "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/737867009/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/737866627/transform/fl_progressive,f_webp,q_70,w_600",
    "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/737867009/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/737867019/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/737867033/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/737867047/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/737867083/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/737867098/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/737867112/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/737867126/transform/fl_progressive,f_webp,q_70,w_600"
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/737866627/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/737866634/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/737866640/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/737866648/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/737866657/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/737866662/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/737866674/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/737866684/transform/fl_progressive,f_webp,q_70,w_600"
    ],
-   "url": "https://www.mobiauto.com.br/comprar/carros/sp-guaruja/ford/ranger-cabine-simples/1997/ranger-xl-4x2-4-0-v6-12v-cab-simples/detalhes/33369792",
+   "url": "https://www.mobiauto.com.br/comprar/carros/sp-guaruja/ford/ranger-cabine-simples/1997/ranger-xl-4x2-4-0-v6-12v-cab-simples/detalhes/33369787",
    "veiculo": "ford-ranger-splash",
    "exato": true,
-   "primeiraVez": "2026-12-25T01:26:38.833Z",
-   "atualizadoEm": "2026-12-25T01:26:38.833Z",
+   "primeiraVez": "2026-12-25T09:10:08.991Z",
+   "atualizadoEm": "2026-12-25T09:10:08.991Z",
    "historicoValor": [
     {
-     "em": "2026-12-25T01:26:38.833Z",
+     "em": "2026-12-25T09:10:08.991Z",
      "valor": 65000
     }
    ],
-   "saiuEm": "2026-12-25T09:10:08.991Z"
+   "saiuEm": "2026-12-25T16:40:12.235Z"
   },
   {
    "id": "mobiauto-34384539",
