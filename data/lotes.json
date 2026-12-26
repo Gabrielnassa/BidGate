@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-25T21:59:06.843Z",
+ "atualizadoEm": "2026-12-26T02:25:28.489Z",
  "fontes": {
   "freitas": {
    "coleta": true,
@@ -39,7 +39,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/628/LT628_01.JPG"
    ],
    "primeiraVez": "2026-12-24T14:55:15.601Z",
-   "atualizadoEm": "2026-12-25T21:59:06.843Z",
+   "atualizadoEm": "2026-12-26T02:25:28.489Z",
    "historicoValor": []
   },
   {
@@ -64,7 +64,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/630/LT630_01.JPG"
    ],
    "primeiraVez": "2026-12-24T14:55:15.601Z",
-   "atualizadoEm": "2026-12-25T21:59:06.843Z",
+   "atualizadoEm": "2026-12-26T02:25:28.489Z",
    "historicoValor": []
   },
   {
@@ -74,8 +74,8 @@
    "lote": "047",
    "descricao": "I/BMW 320I PG51, 10/11, PLACA: F__-___7, GASOLINA, BRANCA",
    "ano": 2011,
-   "valor": 18000,
-   "valorTexto": "R$ 18.000,00",
+   "valor": 18500,
+   "valorTexto": "R$ 18.500,00",
    "valorRotulo": "Maior lance",
    "condicao": "FINANCEIRA",
    "status": "ABERTO PARA LANCES",
@@ -115,11 +115,15 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/047/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-24T14:55:15.601Z",
-   "atualizadoEm": "2026-12-25T21:59:06.843Z",
+   "atualizadoEm": "2026-12-26T02:25:28.489Z",
    "historicoValor": [
     {
      "em": "2026-12-24T14:55:15.601Z",
      "valor": 18000
+    },
+    {
+     "em": "2026-12-26T02:25:28.489Z",
+     "valor": 18500
     }
    ]
   },
@@ -167,7 +171,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/002/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-23T23:46:12.229Z",
-   "atualizadoEm": "2026-12-25T21:59:06.843Z",
+   "atualizadoEm": "2026-12-26T02:25:28.489Z",
    "historicoValor": [
     {
      "em": "2026-12-23T23:46:12.229Z",
