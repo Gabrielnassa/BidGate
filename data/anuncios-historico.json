@@ -1,6 +1,56 @@
 {
- "atualizadoEm": "2026-12-26T20:57:50.285Z",
+ "atualizadoEm": "2026-12-27T00:55:41.945Z",
  "lotes": [
+  {
+   "id": "mobiauto-33973343",
+   "fonte": "mobiauto",
+   "descricao": "Mitsubishi Lancer 2.0 16V GT CVT",
+   "marca": "Mitsubishi",
+   "modelo": "Lancer",
+   "versao": "2.0 16V GT CVT",
+   "ano": 2016,
+   "anoFab": 2015,
+   "km": 76500,
+   "valor": 62900,
+   "valorRotulo": "Super preço",
+   "cambio": "Automática",
+   "combustivel": "Gasolina",
+   "carroceria": "Sedan",
+   "portas": 4,
+   "zeroKm": false,
+   "loja": "TIUS CAR",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/752368857/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagens": [
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752368857/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752368888/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752368908/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752368935/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752368961/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752369001/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752369049/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752369090/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752369116/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752369147/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752369177/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752369208/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752369233/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/752369258/transform/fl_progressive,f_webp,q_70,w_600"
+   ],
+   "url": "https://www.mobiauto.com.br/comprar/carros/pr-curitiba/mitsubishi/lancer/2016/2-0-16v-gt-cvt/detalhes/33973343",
+   "veiculo": "mitsubishi-lancer",
+   "exato": true,
+   "primeiraVez": "2026-12-24T06:21:22.723Z",
+   "atualizadoEm": "2026-12-26T20:57:50.285Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-24T06:21:22.723Z",
+     "valor": 62900
+    }
+   ],
+   "saiuEm": "2026-12-27T00:55:41.945Z"
+  },
   {
    "id": "mobiauto-34294331",
    "fonte": "mobiauto",
