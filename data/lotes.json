@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-28T09:56:29.588Z",
+ "atualizadoEm": "2026-12-28T20:53:09.108Z",
  "fontes": {
   "freitas": {
    "coleta": true,
    "ok": true,
-   "analisados": 10,
+   "analisados": 13,
    "erros": []
   },
   "copart": {
@@ -14,7 +14,7 @@
    "coleta": false
   }
  },
- "entraram24h": 0,
+ "entraram24h": 1,
  "sairam24h": 0,
  "lotes": [
   {
@@ -39,7 +39,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/628/LT628_01.JPG"
    ],
    "primeiraVez": "2026-12-24T14:55:15.601Z",
-   "atualizadoEm": "2026-12-28T09:56:29.588Z",
+   "atualizadoEm": "2026-12-28T20:53:09.108Z",
    "historicoValor": []
   },
   {
@@ -64,8 +64,54 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/630/LT630_01.JPG"
    ],
    "primeiraVez": "2026-12-24T14:55:15.601Z",
-   "atualizadoEm": "2026-12-28T09:56:29.588Z",
+   "atualizadoEm": "2026-12-28T20:53:09.108Z",
    "historicoValor": []
+  },
+  {
+   "id": "freitas-8251-13",
+   "fonte": "freitas",
+   "leilaoId": "8251",
+   "lote": "013",
+   "descricao": "GM/CARAVAN COMODORO SL/E, 88/88, PLACA: F__-___1, ALCOOL, VERDE",
+   "ano": 1988,
+   "valor": 22000,
+   "valorTexto": "R$ 22.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "FROTA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2027-01-08",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8251&loteNumero=13",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_01.JPG",
+   "veiculo": "chevrolet-caravan",
+   "exato": true,
+   "imagens": [
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_01.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_02.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_03.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_04.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_05.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_06.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_07.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_08.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_09.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_10.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_11.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_12.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_13.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_14.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_15.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LT013_16.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LTFOTO_KM.JPG"
+   ],
+   "primeiraVez": "2026-12-28T20:53:09.108Z",
+   "atualizadoEm": "2026-12-28T20:53:09.108Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-28T20:53:09.108Z",
+     "valor": 22000
+    }
+   ]
   },
   {
    "id": "freitas-8255-47",
@@ -115,7 +161,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/047/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-24T14:55:15.601Z",
-   "atualizadoEm": "2026-12-28T09:56:29.588Z",
+   "atualizadoEm": "2026-12-28T20:53:09.108Z",
    "historicoValor": [
     {
      "em": "2026-12-24T14:55:15.601Z",
@@ -175,7 +221,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/002/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-23T23:46:12.229Z",
-   "atualizadoEm": "2026-12-28T09:56:29.588Z",
+   "atualizadoEm": "2026-12-28T20:53:09.108Z",
    "historicoValor": [
     {
      "em": "2026-12-23T23:46:12.229Z",
