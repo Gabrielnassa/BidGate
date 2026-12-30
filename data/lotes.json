@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-30T09:29:58.549Z",
+ "atualizadoEm": "2026-12-30T19:18:28.160Z",
  "fontes": {
   "freitas": {
    "coleta": true,
    "ok": true,
-   "analisados": 29,
+   "analisados": 31,
    "erros": []
   },
   "copart": {
@@ -14,7 +14,7 @@
    "coleta": false
   }
  },
- "entraram24h": 3,
+ "entraram24h": 4,
  "sairam24h": 0,
  "lotes": [
   {
@@ -57,7 +57,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8252/FOTOS/221/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-29T20:50:44.127Z",
-   "atualizadoEm": "2026-12-30T09:29:58.549Z",
+   "atualizadoEm": "2026-12-30T19:18:28.160Z",
    "historicoValor": [
     {
      "em": "2026-12-29T20:50:44.127Z",
@@ -87,7 +87,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/628/LT628_01.JPG"
    ],
    "primeiraVez": "2026-12-24T14:55:15.601Z",
-   "atualizadoEm": "2026-12-30T09:29:58.549Z",
+   "atualizadoEm": "2026-12-30T19:18:28.160Z",
    "historicoValor": []
   },
   {
@@ -136,11 +136,90 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8252/FOTOS/127/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-29T20:50:44.127Z",
-   "atualizadoEm": "2026-12-30T09:29:58.549Z",
+   "atualizadoEm": "2026-12-30T19:18:28.160Z",
    "historicoValor": [
     {
      "em": "2026-12-29T20:50:44.127Z",
      "valor": 43000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8244-97",
+   "fonte": "freitas",
+   "leilaoId": "8244",
+   "lote": "097",
+   "descricao": "I/FORD RANGER XLTCD3D4A, 24/25, PLACA: T__-___8, SUCATA S/ DIREITO A DOCUMENTO, ...",
+   "ano": 2025,
+   "valor": 9000,
+   "valorTexto": "R$ 9.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "SEGURADORA · SUCATA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2027-01-07",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8244&loteNumero=97",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_01.JPG",
+   "veiculo": "ford-ranger-splash",
+   "exato": false,
+   "imagens": [
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_01.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_02.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_03.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_04.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_05.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_06.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_07.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_08.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_09.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_10.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_11.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_12.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_13.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_14.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_15.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_16.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_17.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_18.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_19.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_20.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_21.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_22.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_23.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_24.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_25.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_26.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_27.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_28.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_29.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_30.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_31.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_32.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_33.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_34.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_35.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_36.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_37.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_38.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_39.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_40.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_41.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_42.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_43.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_44.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_45.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_46.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_47.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_48.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LT097_49.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LTFOTO_KM.JPG"
+   ],
+   "primeiraVez": "2026-12-30T19:18:28.160Z",
+   "atualizadoEm": "2026-12-30T19:18:28.160Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-30T19:18:28.160Z",
+     "valor": 9000
     }
    ]
   },
@@ -193,7 +272,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/151/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-29T20:50:44.127Z",
-   "atualizadoEm": "2026-12-30T09:29:58.549Z",
+   "atualizadoEm": "2026-12-30T19:18:28.160Z",
    "historicoValor": [
     {
      "em": "2026-12-29T20:50:44.127Z",
@@ -223,7 +302,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/630/LT630_01.JPG"
    ],
    "primeiraVez": "2026-12-24T14:55:15.601Z",
-   "atualizadoEm": "2026-12-30T09:29:58.549Z",
+   "atualizadoEm": "2026-12-30T19:18:28.160Z",
    "historicoValor": []
   },
   {
@@ -264,7 +343,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-28T20:53:09.108Z",
-   "atualizadoEm": "2026-12-30T09:29:58.549Z",
+   "atualizadoEm": "2026-12-30T19:18:28.160Z",
    "historicoValor": [
     {
      "em": "2026-12-28T20:53:09.108Z",
@@ -320,7 +399,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/047/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-24T14:55:15.601Z",
-   "atualizadoEm": "2026-12-30T09:29:58.549Z",
+   "atualizadoEm": "2026-12-30T19:18:28.160Z",
    "historicoValor": [
     {
      "em": "2026-12-24T14:55:15.601Z",
@@ -388,7 +467,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/002/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-23T23:46:12.229Z",
-   "atualizadoEm": "2026-12-30T09:29:58.549Z",
+   "atualizadoEm": "2026-12-30T19:18:28.160Z",
    "historicoValor": [
     {
      "em": "2026-12-23T23:46:12.229Z",
