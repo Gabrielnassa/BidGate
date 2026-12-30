@@ -1,10 +1,10 @@
 {
- "atualizadoEm": "2026-12-30T19:18:28.160Z",
+ "atualizadoEm": "2026-12-30T23:44:44.686Z",
  "fontes": {
   "freitas": {
    "coleta": true,
    "ok": true,
-   "analisados": 31,
+   "analisados": 36,
    "erros": []
   },
   "copart": {
@@ -14,7 +14,7 @@
    "coleta": false
   }
  },
- "entraram24h": 4,
+ "entraram24h": 2,
  "sairam24h": 0,
  "lotes": [
   {
@@ -57,11 +57,67 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8252/FOTOS/221/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-29T20:50:44.127Z",
-   "atualizadoEm": "2026-12-30T19:18:28.160Z",
+   "atualizadoEm": "2026-12-30T23:44:44.686Z",
    "historicoValor": [
     {
      "em": "2026-12-29T20:50:44.127Z",
      "valor": 17000
+    }
+   ]
+  },
+  {
+   "id": "freitas-8255-226",
+   "fonte": "freitas",
+   "leilaoId": "8255",
+   "lote": "226",
+   "descricao": "HONDA/CIVIC LXS FLEX, 09/10, PLACA: J__-___4, GASOL/ALC, CINZA",
+   "ano": 2010,
+   "valor": 18000,
+   "valorTexto": "R$ 18.000,00",
+   "valorRotulo": "Lance Inicial",
+   "condicao": "SEGURADORA · SINISTRO/PEQUENA MONTA",
+   "status": "ABERTO PARA LANCES",
+   "data": "2027-01-06",
+   "hora": "10:00",
+   "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8255&loteNumero=226",
+   "imagem": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_01.JPG",
+   "veiculo": "civic-ej1",
+   "exato": false,
+   "imagens": [
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_01.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_02.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_03.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_04.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_05.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_06.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_07.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_08.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_09.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_10.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_11.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_12.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_13.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_14.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_15.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_16.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_17.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_18.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_19.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_20.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_21.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_22.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_23.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_24.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_25.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LT226_26.JPG",
+    "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/226/LTFOTO_KM.JPG"
+   ],
+   "primeiraVez": "2026-12-30T23:44:44.686Z",
+   "atualizadoEm": "2026-12-30T23:44:44.686Z",
+   "historicoValor": [
+    {
+     "em": "2026-12-30T23:44:44.686Z",
+     "valor": 18000
     }
    ]
   },
@@ -87,7 +143,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/628/LT628_01.JPG"
    ],
    "primeiraVez": "2026-12-24T14:55:15.601Z",
-   "atualizadoEm": "2026-12-30T19:18:28.160Z",
+   "atualizadoEm": "2026-12-30T23:44:44.686Z",
    "historicoValor": []
   },
   {
@@ -136,7 +192,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8252/FOTOS/127/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-29T20:50:44.127Z",
-   "atualizadoEm": "2026-12-30T19:18:28.160Z",
+   "atualizadoEm": "2026-12-30T23:44:44.686Z",
    "historicoValor": [
     {
      "em": "2026-12-29T20:50:44.127Z",
@@ -215,7 +271,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/097/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-30T19:18:28.160Z",
-   "atualizadoEm": "2026-12-30T19:18:28.160Z",
+   "atualizadoEm": "2026-12-30T23:44:44.686Z",
    "historicoValor": [
     {
      "em": "2026-12-30T19:18:28.160Z",
@@ -272,7 +328,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/151/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-29T20:50:44.127Z",
-   "atualizadoEm": "2026-12-30T19:18:28.160Z",
+   "atualizadoEm": "2026-12-30T23:44:44.686Z",
    "historicoValor": [
     {
      "em": "2026-12-29T20:50:44.127Z",
@@ -302,7 +358,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/630/LT630_01.JPG"
    ],
    "primeiraVez": "2026-12-24T14:55:15.601Z",
-   "atualizadoEm": "2026-12-30T19:18:28.160Z",
+   "atualizadoEm": "2026-12-30T23:44:44.686Z",
    "historicoValor": []
   },
   {
@@ -343,7 +399,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/013/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-28T20:53:09.108Z",
-   "atualizadoEm": "2026-12-30T19:18:28.160Z",
+   "atualizadoEm": "2026-12-30T23:44:44.686Z",
    "historicoValor": [
     {
      "em": "2026-12-28T20:53:09.108Z",
@@ -399,7 +455,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/047/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-24T14:55:15.601Z",
-   "atualizadoEm": "2026-12-30T19:18:28.160Z",
+   "atualizadoEm": "2026-12-30T23:44:44.686Z",
    "historicoValor": [
     {
      "em": "2026-12-24T14:55:15.601Z",
@@ -467,7 +523,7 @@
     "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/002/LTFOTO_KM.JPG"
    ],
    "primeiraVez": "2026-12-23T23:46:12.229Z",
-   "atualizadoEm": "2026-12-30T19:18:28.160Z",
+   "atualizadoEm": "2026-12-30T23:44:44.686Z",
    "historicoValor": [
     {
      "em": "2026-12-23T23:46:12.229Z",
