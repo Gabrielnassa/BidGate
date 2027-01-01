@@ -1,50 +1,46 @@
 {
- "atualizadoEm": "2027-01-01T11:23:01.635Z",
+ "atualizadoEm": "2027-01-01T20:00:01.211Z",
  "lotes": [
   {
-   "id": "mobiauto-33896515",
+   "id": "mobiauto-29091862",
    "fonte": "mobiauto",
    "descricao": "BMW S 1000 R R",
    "marca": "BMW",
    "modelo": "S 1000 R",
    "versao": "R",
-   "ano": 2017,
-   "anoFab": 2016,
-   "km": 12851,
-   "valor": 65000,
+   "ano": 2015,
+   "anoFab": 2015,
+   "km": 35000,
+   "valor": 50000,
    "valorRotulo": "",
    "cambio": "Manual",
    "combustivel": "Gasolina",
    "carroceria": "Esportiva",
    "portas": null,
    "zeroKm": false,
-   "loja": "Km 13 Motos",
-   "cidade": "Botucatu",
+   "loja": "CARECA MOTO SPORT",
+   "cidade": "Rio Claro",
    "uf": "SP",
-   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/750456394/transform/fl_progressive,f_webp,q_70,w_600",
+   "imagem": "https://image1.mobiauto.com.br/images/api/images/v1.0/651535387/transform/fl_progressive,f_webp,q_70,w_600",
    "imagens": [
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456394/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456433/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456465/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456494/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456512/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456529/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456558/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456582/transform/fl_progressive,f_webp,q_70,w_600",
-    "https://image1.mobiauto.com.br/images/api/images/v1.0/750456605/transform/fl_progressive,f_webp,q_70,w_600"
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535387/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535396/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535404/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535411/transform/fl_progressive,f_webp,q_70,w_600",
+    "https://image1.mobiauto.com.br/images/api/images/v1.0/651535421/transform/fl_progressive,f_webp,q_70,w_600"
    ],
-   "url": "https://www.mobiauto.com.br/comprar/motos/sp-botucatu/bmw/s-1000-r/2017/r/detalhes/33896515",
+   "url": "https://www.mobiauto.com.br/comprar/motos/sp-rio-claro/bmw/s-1000-r/2015/r/detalhes/29091862",
    "veiculo": "bmw-s1000",
    "exato": true,
-   "primeiraVez": "2026-12-31T21:56:17.969Z",
-   "atualizadoEm": "2027-01-01T02:51:07.757Z",
+   "primeiraVez": "2027-01-01T11:23:01.635Z",
+   "atualizadoEm": "2027-01-01T11:23:01.635Z",
    "historicoValor": [
     {
-     "em": "2026-12-31T21:56:17.969Z",
-     "valor": 65000
+     "em": "2027-01-01T11:23:01.635Z",
+     "valor": 50000
     }
    ],
-   "saiuEm": "2027-01-01T11:23:01.635Z"
+   "saiuEm": "2027-01-01T20:00:01.211Z"
   },
   {
    "id": "mobiauto-34489686",
